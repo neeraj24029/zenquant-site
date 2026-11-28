@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T10:50+00:00",
+  "updated": "2026-11-28T21:24+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -355,40 +355,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Sukhjit Starch fined ₹2.23 lakh by BSE and NSE for LODR non-compliance",
+        "title": "Nifty, Sensex snap 4-week rally amid profit booking, higher crude prices",
+        "source": "India Tribune - Chicago",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWENiLUtEZllWNWt3LW1sQmlNOUNvTnoxZGNscEN4WVVIaC13bTRPQ2FnVmpaLTRyZXJoZnRYenoydk56a1BMOWdQODVZcTRJckVHS3poaVl4OHZBMWNIRUI5UzdWZzFmU1I0TXhIb2tQSmFjNjBTbzh6c2hHMVFyNFI3SnIya1NiZkphSDBtVFl2X0VtQXZydEJjcUJvSG96?oc=5",
+        "time": "2026-11-28T20:21+00:00"
+      },
+      {
+        "title": "ONGC fined ₹12.43 lakh by BSE and NSE for governance lapses",
         "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSWJ5d08wb0FpamhfNXhNUjl0NUI4S3ZVcHRwdWw3b0JxOGlnQmtNcDFYb1hDZHF5UElyWWRHT3JiZjZsVkNmcW9qSkt3cURJajJTc3p0VEhRVTRuajhyelBBWExaMnFRTkVJTHRSX3NfZDdDc2l2YktpVFcyOHB3cldlcDdvcVdxWnJjajhHYWg0UkpxRE1rNHdyOERCRS1vV3JEQ2J2R2VHNUF4S0hJaG5RTXllUQ?oc=5",
-        "time": "2026-11-28T10:39+00:00"
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORmRmbVlzQVU3REZSdDk5NktrdXZ5QnNiU3NwRnNGOGRiN0pXV21xTWpoNVhOMjBpMk43QlVOd21TODY5S2xBcHBBM0hleVdOMEt0WmNId281cWtHbUVVVUxYbjJrVUc0Y1NlLUZMZ2MwdnZVTGpaT1E5MURXblVFSDlSbnNIUHg1NzVySF9DWmF1bU0yYlNrQ2FELS1pd2tMQ3BOM1ZDTQ?oc=5",
+        "time": "2026-11-28T16:28+00:00"
       },
       {
-        "title": "MEESHO LIMITED Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1naE1vQjdiUWJSS2xLZ2x6ZE41ZGd2T2UtTWFjTWFzZU5kQ2lBQ3gxOThkeUpJVXFOdWdHeTJnQ1JTUllPN2Qza1BnQ2xZXzhNVDhJUFd4RVh0Qm02UFJsMWtVWQ?oc=5",
-        "time": "2026-11-28T10:19+00:00"
-      },
-      {
-        "title": "BHEL fined ₹14.47 lakh by BSE and NSE for director vacancies",
+        "title": "Oil India fined ₹9.77 lakh each by NSE and BSE for director gaps",
         "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQazdNNTBGNVlpenlJWnZqYlNkSl9kTEhJLW1ldlRzaWxDM2ZqdWZscktSc1R2MEJZaTZXenBlMWt4RHA3U2tkX0xOTmFSaEU1S2lPTzVFOXpKQ2FNZzh1alhkSVJHQUhPWTRNeXoxc1RRdjlRS1ZHbGRrRUtzZDVvWFhOTTh4dUYxamdVXzBJWUFUSmlDU3JiNjNYUlRtclphcHF4VFR1eVc?oc=5",
-        "time": "2026-11-28T09:44+00:00"
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN01ZRFNyWmlKbzM0bGx1anBpak1MUzV5VFpiT19wYVV4RHctSUI3T1JMYVNmTG01eW0zY2FKa1ROR2hCWS1ZbUlDZlllZ2tiendHdlNIXzJDSWg5ZHZIM3cxbWVKOTBRWk5SUjk1WEdpY0dBd2VfOS1yVjdOYlFhLVY4RGFjczF4QjFCNHFsR3NnZTN3ZnFYVFcycFk5NmNLMTJzUW1OUzFWaTlMUWc?oc=5",
+        "time": "2026-11-28T15:05+00:00"
       },
       {
-        "title": "Antelopeus Selan Energy fined ₹3.01 lakh each by BSE and NSE",
+        "title": "GIC Re fined ₹11.92 lakh each by BSE and NSE for governance lapses",
         "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdnVkcFZNWUQyc1ZwRGV6dFNSemtJVklIN0VEOHB4RWtaTWJqQWM0RHEwT1ZzOHE1aFRZRThmMEF5WndYNkFUSFpEVW1KUFpyNFNTSk5FODF4UTVrb2E3eUk1OGdMSXc0WFkzMDdIQWZnWWtRYUdmVG9pMTRkZDgzb0I5ZkcwUmt1bGJTVW9Wb1hBWlc1bnJQRnhrZ2RBY2hJNU01MlZOaUJtN24tc0E?oc=5",
-        "time": "2026-11-28T09:34+00:00"
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYzNJdzFNZThiYU5GWEE3Sk5YbzFkRVRPR0ZrdHdYYXUyOEdXT3AxRER5dS1vVExIa3d5Rk5iVmF5T2VBSUtRZk8yQzAxSnhqbDUxTW1CRTc0V3lYTTloMWE5eXltUWI4dWU2dTJjQVBKZ3BCZnBxTWxiRXo2bkR3M1l1WUNyNXNnTF9jcTlGRm94ckxmendzdmNraGY4ZlVyVElwd2FERzhKUFh6UE1WWA?oc=5",
+        "time": "2026-11-28T14:03+00:00"
       },
       {
-        "title": "Milky Mist Dairy Food Limited Share Price - Live NSE: MILKYMIST Stock Price & Chart",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZXgtZjU3dWl1RnQ3TDhTSmUySkl2V0tHSFdYRUx3VDM2UmtNbnlRMEZueEJlRDNYZV9qd3dhODZ6YlVMWDcwZkpwdkVVcXlMZENPMUlNUzZQSjNlMEFJRnhjc3V3YTlyczhOaDRSVQ?oc=5",
-        "time": "2026-11-28T09:15+00:00"
+        "title": "Sebi weighs separate trading platform for shares of companies eyeing IPOs",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQal9uSkRjWWpoLVV6U3NrR1Z3T0xQWDhHdU9UdlRNMlU0QkVoV19sanNxSTEyQ2xFcGJPMndzSDVPcU1BdlhLcTlELTVTU3NsdzhzTHdOY2phZWRXNHFYSTVtNXRuWWJwdWlrekxQakt2Y0lHb0plYkVDVnI0RTdFUHVZRFVBT0txVmhLSURoMmZsZlVpZnB3c1B6MTdVYzB1QnMxYTFmV09QSjA5b0FkLXoyNWhDeEh2dEx5REV0UWZpN1Y5Z0NhUGQ1VkM2X2xHQzdaOEo4TdIB3AFBVV95cUxPVTF5S2hnMXYzRm9pMHNTQ3hkOVhwS1J2WjIyV0NVQ2RSTGpyNDhxX1dndVA0V1lEUGZHX1RtSDVRVW9JUll0aUJYWVBqWXl1TGR3S2NtZTFFTDFGb0wxRlVEMkR5ai1kWU12TFE2MWx5TDhzVzZTMGJUSjBKZklKLU8yWGs2a3JIeldLRDl4UEFGNkMyaW9iRTF0S3VBYld1VnFUeEF0QmNQOUhsTEFXNlR3WWNRLWt4OWFrb0ItV19yN2N3YjNZMXBUNXNGdHhLVzFyUUZ2bldVN2cw?oc=5",
+        "time": "2026-11-28T13:43+00:00"
       },
       {
-        "title": "Top 3 Sectors Make Up 55% of Nifty 50; Which Stocks Lead in Weightage?",
-        "source": "FlipItMoney",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM3JfY3AtendEWHIzdXdtZWloRGJJamJKWENabE51eGd2NUJmdmhXWTBBUWllT3NhUnBKOXhoMnpHY1pHMktJVl83ZUJvWXprczZBTFRkaFd4RUNRWlhfUnZhUVU0S3lQNGQ0NEs5YVpTYlJIQks1NWZFb0wxVm5tUS1oWHkwUmVCOVJCM0hNenhlZFpZWlEzMGlR?oc=5",
-        "time": "2026-11-28T09:15+00:00"
+        "title": "Nifty Is 'Daal Chawal', Global Stocks Are 'Pizza And Noodles': Edelweiss Mutual Fund CEO Radhika Gupta",
+        "source": "NDTV",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYkl5RTZNa3NfVzV0blhfdUZaOWt4cU5zUDA0U01JZWVFWnlHamlzRWJKRHkzcmhXTEp4Y0h6b0lhSEY4V1BHc2pFYzl5MnNJcWRFOFVkcDlZUFktNkxIOGR6ZTRCWGdqaHZHRDNWam9CUHgyVnNSTnM2Znl5LU5DZkJ4NHFYUDd1dmZtbXdaU0VmbkJBQUtSUGxfMS1NWTZweVNEUTFQWnZHUC1MY1NxZHVkRERSNUc1ejdId25oc2JtbGU3WFhnd0tyYnpySlNWV19rTDk1Z9IB3wFBVV95cUxPY3Ntb0VvVk1HRFJyM1F2ZlR1cVR2Z1NlR3NicEJadGVkVUgtU3JWSUVCYWxwcXZ2SDhLOHhESGFVUmpXcmpJaThHWlRSXzc2aGM4ZDNaY25ibVdIby1RallXVG5jTDZ5ZTlRSVJaVHo1UzJqVVI0Ym9RRWtPMVFuYVdiZlpSMFZDOFQxanNGVk52Q0xLM0lPb0UzT0lIM1ZnVm5TWk41bHZ2RlBGUzdyNlZmTUFfR1NXc3h0OU9RalV3b1Z5amNnTUJ4QzRmRGVFbl9BUk5OX2cwM3U4VGg4?oc=5",
+        "time": "2026-11-28T13:27+00:00"
       }
     ]
   },
