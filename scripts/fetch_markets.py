@@ -9,6 +9,7 @@ Sources (end of day, not real time):
   * Nasdaq-100      - Nasdaq (api.nasdaq.com): index history + the 100 member stocks
   * India headlines - Google News RSS (optional; skipped if unavailable)
 """
+import re
 import csv
 import io
 import json
@@ -168,7 +169,63 @@ def nasdaq100():
     return idx
 
 
+# ------------------------------------- month-end and year-end closes (hero bars)
+def ends_needed(last_date, months=12, years=10):
+    """Finished months before last_date's month, plus each December: 'YYYY-MM' keys."""
+    d, keys = date.fromisoformat(last_date), set()
+    y, m = d.year, d.month
+    for _ in range(months):
+        y, m = (y - 1, 12) if m == 1 else (y, m - 1)
+        keys.add(f"{y}-{m:02d}")
+    keys.update(f"{d.year - k}-12" for k in range(1, years + 1))
+    return sorted(keys)
+
+
+def month_last_day(key):
+    y, m = map(int, key.split("-"))
+    return date(y + m // 12, m % 12 + 1, 1) - timedelta(days=1)
+
+
+def add_ends(m, old):
+    """Attach {'YYYY-MM': last close of that month}. Finished months never change,
+    so ones already saved are reused and only missing ones are fetched."""
+    need = ends_needed(m["date"])
+    ends = {k: old[k] for k in need if k in old}
+    m["ends"] = ends
+    missing = [k for k in need if k not in ends]
+    if not missing:
+        return
+    if m["region"] == "India":
+        for k in missing:
+            d = month_last_day(k)
+            for _ in range(8):  # walk back over weekends/holidays
+                r = nse_index_day(d)
+                if r:
+                    ends[k] = round(r["close"], 2)
+                    break
+                d -= timedelta(days=1)
+    else:
+        q = urllib.parse.urlencode({"assetclass": "index", "fromdate": missing[0] + "-01", "todate": m["date"], "limit": 9999})
+        best = {}
+        for r in json.loads(get(f"https://api.nasdaq.com/api/quote/NDX/historical?{q}"))["data"]["tradesTable"]["rows"]:
+            d = datetime.strptime(r["date"], "%m/%d/%Y").date().isoformat()
+            if d > best.get(d[:7], ("",))[0]:
+                best[d[:7]] = (d, num(r["close"]))
+        ends.update({k: round(best[k][1], 2) for k in missing if k in best})
+    m["ends"] = dict(sorted(ends.items()))
+
+
 # ------------------------------------------------------------------ headlines
+# Routine company filings that crowd out market news
+ROUTINE = re.compile(r"\b(fined|fines?|penalty|penalt(y|ies)|trading window|newspaper advertisement|"
+                     r"regulation \d+|loss of share certificates?|stocks? to (buy|sell|watch)|target price|stop[- ]loss|prediction|compliance certificate)\b", re.I)
+COMMON = {"the", "and", "for", "with", "from", "after", "nifty", "sensex", "nse", "bse", "stock", "stocks", "market", "markets", "india", "indian"}
+
+
+def story_words(title):
+    return {w for w in re.findall(r"[a-z0-9]{3,}", title.lower()) if w not in COMMON} or {title.lower()}
+
+
 def india_news(limit=6):
     import xml.etree.ElementTree as ET
     from email.utils import parsedate_to_datetime
@@ -180,13 +237,20 @@ def india_news(limit=6):
         title = (it.findtext("title") or "").strip()
         if source and title.endswith(" - " + source):
             title = title[: -len(" - " + source)]
-        if not title or title.lower() in seen:
+        if not title or title.lower() in seen or ROUTINE.search(title):
             continue
         seen.add(title.lower())
         items.append({"title": title, "source": source, "url": it.findtext("link"),
                       "time": parsedate_to_datetime(it.findtext("pubDate")).astimezone(timezone.utc).isoformat(timespec="minutes")})
     items.sort(key=lambda x: x["time"], reverse=True)
-    return items[:limit]
+    picked = []
+    for it in items:  # newest first; skip a retelling of a story already picked
+        w = story_words(it["title"])
+        if all(len(w & p) < 0.5 * min(len(w), len(p)) for p in map(story_words, (x["title"] for x in picked))):
+            picked.append(it)
+        if len(picked) == limit:
+            break
+    return picked
 
 
 # ------------------------------------------------------------- latest Short
@@ -218,6 +282,7 @@ def youtube_latest_short():
 
 if __name__ == "__main__":
     import sys
+    sys.stdout.reconfigure(errors="replace")  # a symbol the console lacks must not stop a step
     try:  # last good data, used for any market whose source fails today
         with open("markets.json", encoding="utf-8") as f:
             last = json.load(f)
@@ -241,6 +306,11 @@ if __name__ == "__main__":
     if len(failed) == 2 or len(markets) < 2:
         sys.exit("Both markets failed today; the site keeps its last data" if len(failed) == 2
                  else "A market is unavailable and there is no previous data for it")
+    for m in markets:
+        try:
+            add_ends(m, previous.get(m["region"], {}).get("ends", {}))
+        except Exception as e:  # optional: the hero bars use whatever is saved
+            print(f"month-end history incomplete for {m['name']}: {e}")
     data = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
             "source": "NSE and Nasdaq official end-of-day data",
             "markets": markets}

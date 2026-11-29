@@ -12,6 +12,8 @@ This repository is the ZenQuant website. It is a single static page served by **
 
 | Section | Content | Updates |
 | --- | --- | --- |
+| Hero | Monthly (12 months) and yearly (10 years) return bars for both indices, with the biggest fall shown in one sentence | Automatically |
+| Daily summary | One-line close per market with WhatsApp, Telegram and Copy sharing | Automatically |
 | Markets | NIFTY 50 and Nasdaq-100 official end-of-day open, close, change, up/down badge, 1-month trend, breadth, top 5 gainers and losers | Automatically, twice a day |
 | News | India market headlines, plus a live global feed from TradingView | Headlines automatically; global feed live |
 | From our feed | Newest YouTube Short from [@NeerajPriyadarshi](https://www.youtube.com/@NeerajPriyadarshi), plus LinkedIn, Instagram, Facebook and YouTube follow cards | Short automatically |
@@ -46,6 +48,8 @@ Market data is end of day and informational only, not investment advice.
   - Google News RSS.
   - The YouTube channel feed.
   - No keys or logins needed.
+- **Month-end closes.** Finished months are saved in `markets.json` (`ends`) and fetched only once.
+- **Headlines.** Routine filings, stock tips and near-duplicate stories are dropped.
 - **No live prices.** A market that is trading when a run starts keeps its last close, so live prices are never mixed in.
 - **Failures.** If an exchange refuses a request, the run retries. After that, the market keeps its last good data and the other market still updates. The run fails, and GitHub emails the owner, only when both exchanges fail.
 - **Staleness guard.** If the data becomes 4 or more days old, the Markets and News sections and the ticker strip hide themselves.
