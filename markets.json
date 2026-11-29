@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T10:56+00:00",
+  "updated": "2026-11-29T21:28+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -401,40 +401,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "India Market Surge: November Rally Tops 11% as Options Traders Hedge Heavily",
-        "source": "theopenpress.in",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQVoxYkkzMEs1VExxN2dRRHRqYXdLMEFGUWtaanhvZU9GZnRlOW4yajBIS0JZRGlqNzRJLUFqM2JmOGlSVF9ucHVjNEFTeEhFVklmY3l1WVlWMGwyanhZRnRyTUx4U1l2MnNyTm1nTFZUdDRZNE1ONDNJR0JXQjRtYjltOXV0VGduQTBv?oc=5",
-        "time": "2026-11-29T10:35+00:00"
+        "title": "HEG Lists on BSE and NSE, Plans INR 650 Crore Expansion",
+        "source": "Energetica India Magazine",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDdZb1BJTExUY3BueGtDTjRldmF0SXhYc0FHVmZpS2JadHFoZjRTNGhtMHJ5Q0pzcXRpOVMtZlg1d2VFb1BZWUphUnNobHM3d082dWlCLWEyTjBFem5hdW9wN0pzWUEyV1JFMVJXd1lqSVpoSGVGYjNyV3FyU3JCQTNYSEZmbkl1LVU0OU5aTzFsQQ?oc=5",
+        "time": "2026-11-29T18:49+00:00"
       },
       {
-        "title": "Stock market next week: RBI MPC to US job data - top 5 factors that may dictate Sensex, Nifty movement | Check list",
+        "title": "Oil, inflation and tariffs test Dalal Street’s nerve",
+        "source": "The Hans India",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzhieVBtbmhZOVBoSnZ2WDM4Q2hIakh6ZVl6LVlzNlR0YWdRTjhQeklsTHgzeWpSSUlFbjJVQ0pObHZhbnhibVFPMGF6Zi13NkZCeDJHZ29VNTNUbHQzTzJlRzBIZWhIMDB5Tms0Vzg1cVB1cDJqS0Y5dUVZZFZPc0swR0Y4QTVZSjl0ekR5S0haVVVCWFdRdFFneWVFeUlvQ3VScFlwU2owVUNhTWxHa9IBtgFBVV95cUxNZFZ6OWdGMkQ0WWs1WlVlRVU5d1FIejZXSGdUT2VEN3JvQUJBNF9EcHhHX2l2QXQ3QndIUTd3UUF0YjBtT3hzOWdRZ3YwbHp1M3hvUDJ6LXg1em9mSjRBMzFRb2lILUY5NkRGeG9vc00zRjlTSndCRkdGdlR4b0pNZmNQVU8xRkYyRi16UExGUUlELVRGS2J4MElnQkxGTnQ5MXprMDN1NU1KZHRpWVM2S0NzWS1MQQ?oc=5",
+        "time": "2026-11-29T18:39+00:00"
+      },
+      {
+        "title": "Get set for a Santa Claus rally in Sensex, Nifty this week",
         "source": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQcE03WlM5dml0MF94bHo4cV9iUnhXWmdPOTdoekc1Q2tMdHp2YWluc2dfVmw4RTVpTXVqaXRCRnhXeGVzTmFQQVlYa0xTV0tJckV2eFlWZ3M3TkxES21qcHpqMDBxcFNseUpUd3oxUEdGWklVSEVxcGMyRGVfRHJJN2ZCQmhIbjM5VjlMWUF0WTA2S0N5c0VUVUVwMWlXQjNacGtvby1ETzVBbGk4UWxnY1hlX2psMTVTZ3V5RzRteC1UMVpOQzhGRnd4SW9jdTNYb081ZXh3YlZVR09XVTFRWVBtNmlnWVVIbi1saWFod0NGTkpHMkZFX0xFV2hjMDZ2N055V2pkY2lvanM?oc=5",
-        "time": "2026-11-29T10:04+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJ5eHk5OUtrTzlEMENLMG5BVGdTUC02Mk04cGZKSlctRzBQQVdWT0pzb3RvZkRTclVabG5vMWR0QmdJellJTHZpdkpmN3JxVEhuNmhaaXNSajlMYUl4SGplRzZkd1RGSXhQS21IUjNFeGFSdmhxU2ZfYndsTUFKUElGY3VVRzgxTlRkaDc0NXh4OE5DWmR0SWx4dnNXd29rUzZDZ2NEMU7SAa4BQVVfeXFMTlNFTnNQRGFldzlPTUttSmRxNXhadjdITnhBWWNXcW5IY29oRjVVMjJRcUtDUjlNTmVFMEZ0eHNVNV9JbldLaWYzMkppLW1ncFJORlh4NlNkX3NqWkhlUmZucEJqX2UxOUFRX3phenoydlE4YzlOQXZNZHAyYThPeXBUVDMzMmJQQ1RuMnByZVJBbnh1N0hoNVo2anVQb2RCSzNIVlhOaEpFZmFqRW1R?oc=5",
+        "time": "2026-11-29T16:28+00:00"
       },
       {
-        "title": "Foreign investors, crude oil, RBI policy likely to drive market this week",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRF9tRDJjNE9ZalhTcWZOaUQ1UEZrTUkwRXRsYTNnTEtNQmp4SkhhaVFPYTBqRG1GQTFiQU1UOEltcXJYSEMtdS1pakdFVkNTN2czRTlJLVpTYnItczNMSVd5VXJuVkZfUTduUDBBdDJlWjN0U1lfN3BWUUxJZFVfYnFubl84YjRoZ3ptSHRnUWtVLTZ3bTlzQ1B1Z3lIXzJ4ZHl5dmxmTjA0Wm5lSW1DMVRoNVE5bUZxZ3pVWGc0cm1sS0dJcUxEdXQ3cTdNQ2R6cXRIbdIB2gFBVV95cUxNMHNJdEQ1VXVISU5sUTkyUW1lZUNtZTFKa2hTZzRhNm9PNUdrRVdEcVh5QkpCd1dSaEk0TGs0QWllZUxuYWwtSDlTY3BQaU1sX01YTFREdjR5OHFfSi1zbk9oOXNNVUZoMFV2WXdGdjJDQ3pzYldhQTNNR2pwYnN6Zmc4M2pYaDAwY3RNaC0xbHk5cGgwR3gwd0VqYkFyeVV3bnB2Rl9YNHhwa2JrcWpCTjRSRUNlS0lUYnhRRFZuNVRwQjNDUGpaal8tOVY4bE82MDg5OGlPSVdrZw?oc=5",
-        "time": "2026-11-29T09:22+00:00"
+        "title": "Trade Setup for November 30: Top 15 things to know before the opening bell",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMElKSEV1Nm1GWER3bGh6cFo1clNhTUdJOGtsWVgzQk9TZnJuZTQwenFGWno0eHd0NG1ZeUdfM1NrOUI0d3VRSVdiaUdpWXFHamtfajJPT295RWRDY0NRYVdWVThGRWU2VE1OMkhkOHFodFc1WXFkWVdoelktZk55OUN3QmtZeUZoRHR5WlQ0REZCelppLXE0LVhMMVFzYzZYYWVmRTJWaTFBWWx6WC15ZkFvVTJ6NTZxVUZpd3p0VC02SE5ERVlWUlZyTFpCOXRYaldiYQ?oc=5",
+        "time": "2026-11-29T15:44+00:00"
       },
       {
-        "title": "Stock Market Outlook This Week, Crude Oil, FII Flows & Rupee Among 4 Key Triggers For Sensex & Nifty",
-        "source": "Free Press Journal",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOam9kaGhUVkpSVlJzSEV3YnVfbDFIcWtNMUJSMUdPRTZiRV9aXzFYOVBmQ1RSWGgyWWdUZEk4VTM3Zkx5bmhNMFhKSWlqUGNsWHAxdG9aLUdqTS1XTGF4RnhxdG5rcGx6VnFFa3FTVkFEV1ZZdjhJRW1YM012YzRnTUNEMWdJZnVjOXhCRmdudl81NERxclVrUElObGRvWWt4VVFrQzdmWEtfdXhhUzAtTnVSaXNBVzlkMXRtZEw1RmhteUktWTRZeEpNWkJJejNF0gHWAUFVX3lxTE9BaGw5OTNDWWpBYkxweldDX3I1dElYMVk5ckE0YUxpdDJSUm9JYUUyZ2Y4NjFjMUJ2cEhBa0xldkpFbjBlQjRDaXdYTm5SbDhlZjB0SWNTdnFhLXZkb1FXMjRta3FxNHFtbkNNOXM1aUpjY0ZQdlhwLUEwT3VfNmpLODRfa0sxQjJ3OVhqa0UzSUFQNENwbWFyVG9fOE1PUjBUdmlMVlZ2Y3BZOHc2aXZITkttTGVMTER4LUVqUmFiU1dJWkNVLTR6NzdaNXk2dEgxUHpjb3c?oc=5",
-        "time": "2026-11-29T09:17+00:00"
+        "title": "Weekly Review: Profit-Booking and Rising Crude Oil Prices Weigh on Indian Stock Market",
+        "source": "Hindusthan Samachar English",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGF5Rkx5NmVQaXgzWTRKQWt6amhMaDk5ZC14VlE5UEYwRzdEQnc2RGY4LTI1NDdQZ0RGb21BNzRsc0Vjem9ETm0yNmc3R09JRUZjRDFHdi1oTHk2eE5BTU8wZHN4aXJQc19JU1BWcHZyQ0ZiZWw5MzdlRmE4WVVWNHQtQjM0VXRVeUQyMzg0TU4?oc=5",
+        "time": "2026-11-29T14:10+00:00"
       },
       {
-        "title": "India is world’s most vibrant capital market after US, says Jefferies",
-        "source": "Firstpost",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaTlwSEQ1QXhUbDllQ0FvVEp5SnppZWo5RXB4SjZ4MmNUZFdLQURxaWFJQ0xlZEV6Q280QlBqTjdMMzlGcDhINVhBeDZmUnRTWTNDWnJBcjYzZnBwSGpmLXY1b3pHOW5hOXVaeDNDaGJIYk11R3NIWEFRZU43UzJnVVlxb1BKS2NEZkYyUnRLc2diSk5PZDNackhLUW1MSlF0ZTlGaVBPNWVteWEwYXdqbFhFREpMV2vSAbwBQVVfeXFMUFV0dUt5TGZLZUhtNC1mU3dYbU5lVGU4b0pxYTRWSGRxRGgzM1Jid0N4OHpYM3Q0ZkYxc0pJX2NtTGQ5YTRYUVhHMlp1TWNwZmhMM1g3Nkw1ZG5lQTNPVndPNXJ0R0NGX1ViM0M2enlmeUhIYjY3MzNQYWxXUVVPVkZkeEkxbmJLWllLdktGeV94UVlRcGQzTFhxQjZnOEdoX3lHYko1WUtKUnFVS0pOSTJDc1JITmdNVHFlQ0g?oc=5",
-        "time": "2026-11-29T09:03+00:00"
-      },
-      {
-        "title": "Mega IPOs sell smaller equity stakes as Jio floats just 2.9% to public",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSmRRcWZHV1pOUXVmYm1KZ0hVaHE2ZGpaYW85UWFWN1QyTV9RdkZUbldMckwtTVNXMmdFYlRBdGlQcjdlZGN3Rk1FeHZkVWJoMWRhcDNISW1QSEt5T2lRSGoya2VUdXJnbDdQOUZ5VTd0dlNrd0xyNUE1eGJxTnNWbWtXeXdodC1GbjBJRk43MW9lVnA3MkZPTTdnRzRLejVjNVdmNXcyRjI4aTZoTS15ZkFFXzJ0SWxRUGFSMThOcjJSa0lxSjFmSERidWFxU3lxT2VvM25zSFRaN1hWcXlVa9IB5gFBVV95cUxONENJV0pWVGlITVdEWkpFZnFvNGk0Y2RGdHRISnQ0TlNxOEMtNkJjNlJkbjFaS1VHemdqMHF4V3BxdDVFZmQteVJXYnlxZDB1WDlFNmJlcmhnZkQzWktmZUl5VHFGbEtSd2hRbks1bnVFZlJ2U0hjYl9tU2lQRnkxZDhTNjNRNUc5cndFaUN3QTNqTmw0M3JtMWRvdDBEYkp1N01ENGNjamtDYlQwNG9kWFR5QXFYSVJDaU90TUdPb3ZSQlRlN3ktRTdURmQtRkJ1UTlaT2dtNkRUclZwMlp0TUc2TWkwZw?oc=5",
-        "time": "2026-11-29T07:29+00:00"
+        "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
+        "source": "Hindusthan Samachar English",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
+        "time": "2026-11-29T14:09+00:00"
       }
     ]
   },
