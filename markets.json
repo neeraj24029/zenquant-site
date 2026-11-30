@@ -1,23 +1,19 @@
 {
-  "updated": "2026-11-29T21:28+00:00",
+  "updated": "2026-11-30T12:14+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "closed",
-      "open": 25839.25,
-      "close": 25607.2,
-      "prevClose": 25884.5,
-      "change": -277.3,
-      "changePct": -1.07,
+      "open": 25785.7,
+      "close": 26150.55,
+      "prevClose": 25607.2,
+      "change": 543.35,
+      "changePct": 2.12,
       "history": [
-        {
-          "d": "2026-10-27",
-          "c": 22749.75
-        },
         {
           "d": "2026-10-28",
           "c": 22698.85
@@ -101,76 +97,80 @@
         {
           "d": "2026-11-27",
           "c": 25607.2
+        },
+        {
+          "d": "2026-11-30",
+          "c": 26150.55
         }
       ],
-      "monthPct": 12.56,
+      "monthPct": 15.21,
       "gainers": [
         {
-          "symbol": "BEL",
-          "name": "Bharat Electronics",
-          "close": 411.45,
-          "changePct": 1.72
+          "symbol": "ICICIBANK",
+          "name": "ICICI Bank",
+          "close": 1685.1,
+          "changePct": 5.75
         },
         {
-          "symbol": "JSWSTEEL",
-          "name": "JSW Steel",
-          "close": 1321.2,
-          "changePct": 1.4
+          "symbol": "ETERNAL",
+          "name": "Eternal",
+          "close": 381.8,
+          "changePct": 5.18
         },
         {
-          "symbol": "TITAN",
-          "name": "Titan Company",
-          "close": 4675.3,
-          "changePct": 0.95
+          "symbol": "NTPC",
+          "name": "NTPC",
+          "close": 335.35,
+          "changePct": 4.88
         },
         {
-          "symbol": "HINDALCO",
-          "name": "Hindalco Industries",
-          "close": 923.0,
-          "changePct": 0.82
+          "symbol": "POWERGRID",
+          "name": "Power Grid Corporation of India",
+          "close": 279.75,
+          "changePct": 4.31
         },
         {
-          "symbol": "SBILIFE",
-          "name": "SBI Life Insurance Company",
-          "close": 1856.0,
-          "changePct": 0.74
+          "symbol": "BHARTIARTL",
+          "name": "Bharti Airtel",
+          "close": 2146.3,
+          "changePct": 3.79
         }
       ],
       "losers": [
         {
-          "symbol": "SHRIRAMFIN",
-          "name": "Shriram Finance",
-          "close": 923.5,
-          "changePct": -3.99
+          "symbol": "TECHM",
+          "name": "Tech Mahindra",
+          "close": 950.5,
+          "changePct": -47.6
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "name": "Bajaj Auto",
-          "close": 10485.0,
-          "changePct": -3.36
+          "symbol": "TATACONSUM",
+          "name": "Tata Consumer Products",
+          "close": 1112.2,
+          "changePct": -3.71
         },
         {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1424.1,
-          "changePct": -3.03
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports and Special Economic Zone",
+          "close": 1854.0,
+          "changePct": -1.38
         },
         {
-          "symbol": "INFY",
-          "name": "Infosys",
-          "close": 1151.3,
-          "changePct": -2.68
+          "symbol": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "close": 1366.9,
+          "changePct": -1.07
         },
         {
-          "symbol": "TCS",
-          "name": "Tata Consultancy Services",
-          "close": 2572.5,
-          "changePct": -2.57
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare Institute",
+          "close": 1060.5,
+          "changePct": -1.01
         }
       ],
       "breadth": {
-        "up": 10,
-        "down": 40,
+        "up": 40,
+        "down": 10,
         "unchanged": 0,
         "total": 50
       },
@@ -401,46 +401,46 @@
     "source": "Google News",
     "items": [
       {
-        "title": "HEG Lists on BSE and NSE, Plans INR 650 Crore Expansion",
-        "source": "Energetica India Magazine",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDdZb1BJTExUY3BueGtDTjRldmF0SXhYc0FHVmZpS2JadHFoZjRTNGhtMHJ5Q0pzcXRpOVMtZlg1d2VFb1BZWUphUnNobHM3d082dWlCLWEyTjBFem5hdW9wN0pzWUEyV1JFMVJXd1lqSVpoSGVGYjNyV3FyU3JCQTNYSEZmbkl1LVU0OU5aTzFsQQ?oc=5",
-        "time": "2026-11-29T18:49+00:00"
+        "title": "Sensex, Nifty hit 11-month highs, log strongest Nov in 21 years",
+        "source": "Telangana Today",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZSU5PZWRPdmJ5bEF5SUtSZjFHWjZCRHdqd3MwWnR4c1lSeFhubkpNRlJSeWlMMnpZMDdpeS1LUE5VX2ctSG14NkdldTVWelF6bXdYcTZKTDdqMkZ4Mk01M25mbXZneWZub0RDa3pTejVoN3U4NzBB?oc=5",
+        "time": "2026-11-30T12:02+00:00"
       },
       {
-        "title": "Oil, inflation and tariffs test Dalal Street’s nerve",
-        "source": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzhieVBtbmhZOVBoSnZ2WDM4Q2hIakh6ZVl6LVlzNlR0YWdRTjhQeklsTHgzeWpSSUlFbjJVQ0pObHZhbnhibVFPMGF6Zi13NkZCeDJHZ29VNTNUbHQzTzJlRzBIZWhIMDB5Tms0Vzg1cVB1cDJqS0Y5dUVZZFZPc0swR0Y4QTVZSjl0ekR5S0haVVVCWFdRdFFneWVFeUlvQ3VScFlwU2owVUNhTWxHa9IBtgFBVV95cUxNZFZ6OWdGMkQ0WWs1WlVlRVU5d1FIejZXSGdUT2VEN3JvQUJBNF9EcHhHX2l2QXQ3QndIUTd3UUF0YjBtT3hzOWdRZ3YwbHp1M3hvUDJ6LXg1em9mSjRBMzFRb2lILUY5NkRGeG9vc00zRjlTSndCRkdGdlR4b0pNZmNQVU8xRkYyRi16UExGUUlELVRGS2J4MElnQkxGTnQ5MXprMDN1NU1KZHRpWVM2S0NzWS1MQQ?oc=5",
-        "time": "2026-11-29T18:39+00:00"
+        "title": "Share Market Today: Nifty 50, Bank Nifty | Nov 30, 2026",
+        "source": "Liquide Blog",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQY1FYSGJMVnVYckNGX0hwS3FyZFQ1cUdLS1lSS294eWhpZmpkQmo0YnNhdXliQkIxeVpuU3Jmd283M1I4MUhQZEZYUzVPVHBqNlpzbzRKdW1rS0NPUExuN3pmRzVTNG9Ra0tINk1PalMyY0Y3Q2U3SEhuS0F4X3BCSmRFR2hSMl9lY0dOMmNvQVk5ME1BLXczenRQUXZYLU5SQXl2NWlCckNLSWlPd1RQYWtEdHdzd3ZhRHlsMy0ya1dzbEVtSXpiTmd4MktiYzhKSzEySWczVU5ZSjY3M2MzWktPX0IyY0U?oc=5",
+        "time": "2026-11-30T11:48+00:00"
       },
       {
-        "title": "Get set for a Santa Claus rally in Sensex, Nifty this week",
-        "source": "Livemint",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJ5eHk5OUtrTzlEMENLMG5BVGdTUC02Mk04cGZKSlctRzBQQVdWT0pzb3RvZkRTclVabG5vMWR0QmdJellJTHZpdkpmN3JxVEhuNmhaaXNSajlMYUl4SGplRzZkd1RGSXhQS21IUjNFeGFSdmhxU2ZfYndsTUFKUElGY3VVRzgxTlRkaDc0NXh4OE5DWmR0SWx4dnNXd29rUzZDZ2NEMU7SAa4BQVVfeXFMTlNFTnNQRGFldzlPTUttSmRxNXhadjdITnhBWWNXcW5IY29oRjVVMjJRcUtDUjlNTmVFMEZ0eHNVNV9JbldLaWYzMkppLW1ncFJORlh4NlNkX3NqWkhlUmZucEJqX2UxOUFRX3phenoydlE4YzlOQXZNZHAyYThPeXBUVDMzMmJQQ1RuMnByZVJBbnh1N0hoNVo2anVQb2RCSzNIVlhOaEpFZmFqRW1R?oc=5",
-        "time": "2026-11-29T16:28+00:00"
-      },
-      {
-        "title": "Trade Setup for November 30: Top 15 things to know before the opening bell",
+        "title": "CAS takes Nifty past 26,150 for the first time in 11 months: What lies ahead for markets? Check key levels",
         "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMElKSEV1Nm1GWER3bGh6cFo1clNhTUdJOGtsWVgzQk9TZnJuZTQwenFGWno0eHd0NG1ZeUdfM1NrOUI0d3VRSVdiaUdpWXFHamtfajJPT295RWRDY0NRYVdWVThGRWU2VE1OMkhkOHFodFc1WXFkWVdoelktZk55OUN3QmtZeUZoRHR5WlQ0REZCelppLXE0LVhMMVFzYzZYYWVmRTJWaTFBWWx6WC15ZkFvVTJ6NTZxVUZpd3p0VC02SE5ERVlWUlZyTFpCOXRYaldiYQ?oc=5",
-        "time": "2026-11-29T15:44+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOLUxIZmhJdXM0Y0Y5X2ZsQktkdXZmdExxMlhoRHlmdzBWVjcxOFNLODg0WVJTZDNUcWhPNEpfQzA3Tjg4WTNvcTBCZ0tUd2hxQ052VXJVcnBVQXZjd0d0SXNiYm9CVkdaeXJoWFRBMmlFVS00U3B1YUI1MkdyNV9DT19Sa0JkZ21ETWxfSjkwcGM4aWptdkRQODVSaDJoQk9aVWZsT1FIc044ZE5zdHVSYjM4dFhIQjFHZWlzcjVidnJrcHFaOGJCU3IyWkpvVFRoazV6aGszUDhuOVJ6eDZnZlNBQ09Na3pZdjJDbG5MOXZ5UVpFOEhMSDJhbm4zUQ?oc=5",
+        "time": "2026-11-30T11:44+00:00"
       },
       {
-        "title": "Weekly Review: Profit-Booking and Rising Crude Oil Prices Weigh on Indian Stock Market",
-        "source": "Hindusthan Samachar English",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWGF5Rkx5NmVQaXgzWTRKQWt6amhMaDk5ZC14VlE5UEYwRzdEQnc2RGY4LTI1NDdQZ0RGb21BNzRsc0Vjem9ETm0yNmc3R09JRUZjRDFHdi1oTHk2eE5BTU8wZHN4aXJQc19JU1BWcHZyQ0ZiZWw5MzdlRmE4WVVWNHQtQjM0VXRVeUQyMzg0TU4?oc=5",
-        "time": "2026-11-29T14:10+00:00"
+        "title": "India stocks roar back as foreign cash, earnings revive Nifty",
+        "source": "Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeUViSGJEVURvMm0xcEZNMWExOXlvYnV1a3hyNFJiSG1mUFp4Q1NhOEx3NTlGc2VPdm54TDBPNW5qdEVTTnIzLURRZHpLTFhNcGxxUXNzNG0yek96VU5Yc3U2NGJvNW5qWlpJRmgyTmZhUGZyRUFyRnZ0SUMzODJuLWpodDloTzYwNjQ2Q3I4YV8yb1dURndBTW5QMGNDVnJONExGTE9Od2k?oc=5",
+        "time": "2026-11-30T11:43+00:00"
       },
       {
-        "title": "Weekly Review: Reliance Industries, HDFC Bank and TCS Record Significant Market Cap Gains Despite Market Decline",
-        "source": "Hindusthan Samachar English",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWW9pYlpvbGhpekprZTJMOEViUHk0TmhvSHJxM0txcTdUMk9BRWxPdkVmM2l0ZGttTEs5S0JvdmYyN1VzZEpRaUdPZnBZcWxVTWs3UGt5MDRMdFVNS3o1OHVsN1pTSWNtS2lkb3VaamxVQ3Y1X211UzVVV1RoVVpNTGRkbnZLU1poNE1ZTF9zWQ?oc=5",
-        "time": "2026-11-29T14:09+00:00"
+        "title": "Dalal Street’s last-minute surge: How India became one of the world’s best-performing markets this November",
+        "source": "The Week",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRHJFRWZWcllaT2kxZ1pncHpRUk9CMWNTd3BIY2NSNGdvNTFtU19GR3RRbG1MbHYtOWl6dkI2LUdyV29YVW5CWk5fSUVoa0pVcnExQXdDMnltV29Qa21UX1hiak9qQVJsWTFHakNSX0M2dF9GdDF4UXNkNWg5blhDbTMzUUE2dVRVQk5nZ1UzLXpCbHhReWF0djQtNm1zelpHclYxZ0lFU3RvaUlDYW9ocWxvNklRRnNBVEpDc25DSlllQU9seVFlaFlOeGF2Mk9pOHlaWURFcGtmc0pZbnVsV25aTG1qQTg4TDR0OEZB0gHzAUFVX3lxTE0tQ0NwZi1Qd0ZhOXl1S0NxRFlmeDBJbTRmWjRTeHJzRTNQQ1c2QXRrZFBsb01xNFlBOFFNZmtmYlp6TFRYUlpDcUJZRXUyb2psUDBuN2kxbG5Pcm5rOFlPaVpkNzVxQ0kwNUtvSGFNS25LSXNWQkxJRkhITzY5TGRNMWVvRjkwdnprVElHbDBxVFJwZEJyWGs4Tzk3ZjAxWFJuUWdfa21jOVNTT1czekV2MkV2VVI2cXNtd1c4cnhORnhfOTE4RGdLTGNlcUZMd3ItOUtfT3FkX184VkZSV3hxSzlNZGJvamNNTGpnQ2ZuN0EwQQ?oc=5",
+        "time": "2026-11-30T11:38+00:00"
+      },
+      {
+        "title": "Green Energy Stocks Trade Mixed As Sensex Surges 2% To 85,021 On November 30",
+        "source": "SolarQuarter",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUxxNkxIejN2bE45RmptYWsyRUxJb0d5SHJvdWhwRld1N21qdzhVcXRpVE1WNHlLZmJBWW5hVHBueXNSLVNxa0xUZzNTTkp0VGI3ZFZpOVdsOERsRDA1Vkt5WVVCTl9odDAwVVJ0bUpTb1BFUlp5UHpZbmNsTXBFNHdvcGdJZFJ0aUtubFp2NWZOUVk0Z1BwS3hydlE5ckNlcElHY0VCeUxNa295dm9fQQ?oc=5",
+        "time": "2026-11-30T11:29+00:00"
       }
     ]
   },
   "short": {
-    "id": "nQd3m-m4KMw",
-    "title": "Oil +0.8%, Sensex −989? Here's the link | Lesson #1",
-    "published": "2026-11-27"
+    "id": "yb051UgJe9E",
+    "title": "I didn't click Buy. My system did. 🤖 Lesson #2",
+    "published": "2026-11-30"
   }
 }
