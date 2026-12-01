@@ -56,7 +56,7 @@ def summary(name, market, currency, rows):
     change = last["close"] - prev["close"]
     return {
         "name": name, "market": market, "currency": currency, "date": last["date"], "status": "closed",
-        "open": round(last["open"], 2), "close": round(last["close"], 2), "prevClose": round(prev["close"], 2),
+        "open": None if last["open"] is None else round(last["open"], 2), "close": round(last["close"], 2), "prevClose": round(prev["close"], 2),
         "change": round(change, 2), "changePct": pct(last["close"], prev["close"]),
         "history": [{"d": r["date"], "c": round(r["close"], 2)} for r in rows[-SESSIONS:]],
         "monthPct": pct(last["close"], rows[-SESSIONS]["close"]) if len(rows) >= SESSIONS else None,
@@ -152,6 +152,15 @@ def nasdaq100():
     rows = [{"date": datetime.strptime(r["date"], "%m/%d/%Y").date().isoformat(),
              "open": num(r["open"]), "close": num(r["close"])} for r in hist]
     rows.sort(key=lambda r: r["date"])
+    # The history list can lag the close by hours, while the stock list below never does.
+    # Take the newest close from the index quote so both always describe the same day.
+    q = json.loads(get("https://api.nasdaq.com/api/quote/NDX/info?assetclass=index"))["data"]
+    quote_day = datetime.strptime(q["primaryData"]["lastTradeTimestamp"], "%b %d, %Y").date().isoformat()
+    prev = num(q["keyStats"]["previousclose"]["value"])
+    if quote_day > rows[-1]["date"] and abs(prev - rows[-1]["close"]) < 0.01:
+        rows.append({"date": quote_day, "open": None, "close": num(q["primaryData"]["lastSalePrice"])})
+    if rows[-1]["date"] != quote_day:
+        raise RuntimeError(f"Nasdaq history ends {rows[-1]['date']} but the quote is for {quote_day}")
     idx = summary("Nasdaq-100", "Nasdaq · US", "USD", rows)
 
     lst = json.loads(get("https://api.nasdaq.com/api/quote/list-type/nasdaq100"))["data"]["data"]["rows"]
@@ -332,6 +341,6 @@ if __name__ == "__main__":
         f.write("window.ZQ_MARKETS = " + json.dumps(data, ensure_ascii=False).replace("</", "<\\/") + ";\n")
     for m in data["markets"]:
         b = m["breadth"]
-        print(f'{m["name"]:<11} {m["date"]} open {m["open"]:>10,.2f} close {m["close"]:>10,.2f} {m["changePct"]:+.2f}%  '
+        print(f'{m["name"]:<11} {m["date"]} close {m["close"]:>10,.2f} {m["changePct"]:+.2f}%  '
               f'breadth {b["up"]}/{b["total"]} up  top {m["gainers"][0]["symbol"]} {m["gainers"][0]["changePct"]:+.2f}%  '
               f'bottom {m["losers"][0]["symbol"]} {m["losers"][0]["changePct"]:+.2f}%')

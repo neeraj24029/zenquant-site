@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-01T04:16+00:00",
+  "updated": "2026-12-01T14:30+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "status": "closed",
-      "open": 25785.7,
-      "close": 26150.55,
-      "prevClose": 25607.2,
-      "change": 543.35,
-      "changePct": 2.12,
+      "open": 26032.95,
+      "close": 25893.25,
+      "prevClose": 26150.55,
+      "change": -257.3,
+      "changePct": -0.98,
       "history": [
-        {
-          "d": "2026-10-28",
-          "c": 22698.85
-        },
         {
           "d": "2026-10-29",
           "c": 22936.75
@@ -101,77 +97,81 @@
         {
           "d": "2026-11-30",
           "c": 26150.55
+        },
+        {
+          "d": "2026-12-01",
+          "c": 25893.25
         }
       ],
-      "monthPct": 15.21,
+      "monthPct": 12.89,
       "gainers": [
         {
-          "symbol": "ICICIBANK",
-          "name": "ICICI Bank",
-          "close": 1685.1,
-          "changePct": 5.75
+          "symbol": "TMPV",
+          "name": "Tata Motors Passenger Vehicles",
+          "close": 269.85,
+          "changePct": 3.45
         },
         {
-          "symbol": "ETERNAL",
-          "name": "Eternal",
-          "close": 381.8,
-          "changePct": 5.18
-        },
-        {
-          "symbol": "NTPC",
-          "name": "NTPC",
-          "close": 335.35,
-          "changePct": 4.88
-        },
-        {
-          "symbol": "POWERGRID",
-          "name": "Power Grid Corporation of India",
-          "close": 279.75,
-          "changePct": 4.31
-        },
-        {
-          "symbol": "BHARTIARTL",
-          "name": "Bharti Airtel",
-          "close": 2146.3,
-          "changePct": 3.79
-        }
-      ],
-      "losers": [
-        {
-          "symbol": "TECHM",
-          "name": "Tech Mahindra",
-          "close": 950.5,
-          "changePct": -47.6
+          "symbol": "BEL",
+          "name": "Bharat Electronics",
+          "close": 419.55,
+          "changePct": 2.17
         },
         {
           "symbol": "TATACONSUM",
           "name": "Tata Consumer Products",
-          "close": 1112.2,
-          "changePct": -3.71
+          "close": 1133.4,
+          "changePct": 1.91
         },
         {
-          "symbol": "ADANIPORTS",
-          "name": "Adani Ports and Special Economic Zone",
-          "close": 1854.0,
-          "changePct": -1.38
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 519.7,
+          "changePct": 1.59
         },
         {
-          "symbol": "DRREDDY",
-          "name": "Dr. Reddy's Laboratories",
-          "close": 1366.9,
-          "changePct": -1.07
+          "symbol": "ASIANPAINT",
+          "name": "Asian Paints",
+          "close": 2586.4,
+          "changePct": 1.58
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "close": 10234.0,
+          "changePct": -3.0
         },
         {
-          "symbol": "MAXHEALTH",
-          "name": "Max Healthcare Institute",
-          "close": 1060.5,
-          "changePct": -1.01
+          "symbol": "POWERGRID",
+          "name": "Power Grid Corporation of India",
+          "close": 271.55,
+          "changePct": -2.93
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "close": 1913.4,
+          "changePct": -2.87
+        },
+        {
+          "symbol": "TECHM",
+          "name": "Tech Mahindra",
+          "close": 924.45,
+          "changePct": -2.74
+        },
+        {
+          "symbol": "GRASIM",
+          "name": "Grasim Industries",
+          "close": 3153.6,
+          "changePct": -2.64
         }
       ],
       "breadth": {
-        "up": 40,
-        "down": 10,
-        "unchanged": 0,
+        "up": 16,
+        "down": 32,
+        "unchanged": 2,
         "total": 50
       },
       "region": "India",
@@ -185,7 +185,6 @@
         "2022-12": 18105.3,
         "2023-12": 21731.4,
         "2024-12": 23644.8,
-        "2025-11": 26202.95,
         "2025-12": 26129.6,
         "2026-01": 25320.65,
         "2026-02": 25178.65,
@@ -196,25 +195,22 @@
         "2026-07": 24383.6,
         "2026-08": 24080.4,
         "2026-09": 22620.45,
-        "2026-10": 23053.1
+        "2026-10": 23053.1,
+        "2026-11": 26150.55
       }
     },
     {
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "status": "closed",
-      "open": 26479.97,
-      "close": 26726.39,
-      "prevClose": 26046.9,
-      "change": 679.49,
-      "changePct": 2.61,
+      "open": 26890.69,
+      "close": 27065.43,
+      "prevClose": 26726.39,
+      "change": 339.04,
+      "changePct": 1.27,
       "history": [
-        {
-          "d": "2026-10-28",
-          "c": 29813.16
-        },
         {
           "d": "2026-10-29",
           "c": 29402.51
@@ -298,9 +294,13 @@
         {
           "d": "2026-11-27",
           "c": 26726.39
+        },
+        {
+          "d": "2026-11-30",
+          "c": 27065.43
         }
       ],
-      "monthPct": -10.35,
+      "monthPct": -7.95,
       "gainers": [
         {
           "symbol": "STX",
@@ -401,40 +401,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "4 in 5 IPOs list at divergent prices on NSE, BSE in 2 yrs: Cause for worry?",
+        "title": "Form 25-NSE Distribution Solutions Filed by: Nasdaq Stock Market LLC",
+        "source": "StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNd3FmclJNUlRwNWFCcm9ma1IxN1I3a3VDdUlVM0Z2WW95T1MzQTUySTdkVzdhZHFUWjRnX196ZVg2RFBCSEZYQUExdU9yb2ZFeHp1Y21hbm83UmpvcXpGamhtMW1HUEhkR3BMbXowM1lLS3NRR2lSMEZfZDA0X19iNlVSMlVXTkF4R3RNQS1lWDgzb3lWRlhka2oyb3Vid0F5MnhEejg3TFlIVXV6SDJXcXdBYVlyVndUZUdHRm5mM29aaUFU?oc=5",
+        "time": "2026-12-01T14:07+00:00"
+      },
+      {
+        "title": "Nifty Outlook for December 2: Index faces resistance at higher levels ahead of expiry, RBI policy",
+        "source": "CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQR1JWOWwtUld0a0JiUEw0a0VJbjV3eE5PX1pvNVVxTlYxY1E2akk0VEgyV0RuS0tqT200dTVrVlZpYnBJb0FWTU12RjZtZUhUcFpIZHowRThzcnNpTDlGZkNPbWtKOEpYNm9YYVVfWVRFQkFYZ0FKN2ZRYjVzLUllV09MVFo2LVhTaGNCNDJzWHpFay1EU3YxbU9YZ0dRQ2RheWZOZlpJZmJpZnRDS1VIVURwYUh5ejJLbUkyc1JJT05LTUNZalhLZjBfV0x4X3hoR2R2UGpDUGNKZEl2TGRJ0gHkAUFVX3lxTE9wUC12aXdZWmg5TG9TbU11bW9MSktKZEs1RVh4bTNudVdyNk5QU0d5MFRfM0R5V1NlLWN4RnJ2NXBLc3Y3MHlnNVZRbHJOUVA1azN4LWJJQjNhQXBKazRsSlN3VXU4cU9QXzBucXNCR25jb1ltdVBVQ3czMGpIRDFxcmN3ck02dFNPbGhxeF9qd1BFTDBIcDFjWmxqMWNFSmFseFBMVlYwMVZRTWZ4SlR5ZWR2MUIwR25TT3BEcDFmbE8xd2EwRmpWTF9PUTNvMTdpMzlkSC1Mem1ZSlBvTjRLcUxCUA?oc=5",
+        "time": "2026-12-01T14:06+00:00"
+      },
+      {
+        "title": "Nifty's expiry-day swings deliver sixfold gains to put buyers",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX0lMcy1hNVg3RWU0VFp3Y29JUlNUMGE4SHphU1E2NTcxQkhCMWF3cFhqT09IWXIyLThsLU5kTlRmVXF5aDhyaXdoQlplOEdDWDhJT1RCaF96ZUIteU5NUHUwN1NrRFV4cnVZZkZoRDIzUHFFbGJ3R3dIemlwdExOcTRTZC1jQmc0ejhOZlJZckpqTXRpQmFUUUFGT2E1S192LVdvejhfTkJ3VVM5VDM3MlgzUkxUVzdEZkhFSlNmNzJFN0VPTHBvNXZn0gHPAUFVX3lxTE5HR0JEY0h2d0JqRE9pb3A4VENPNGgyVzF1UXRabmxqbkN0RzVpcU1MX2duSkhMMGlMSTJjeElydDEwc19fSTRsUDRRVVlGaDdsaXNUb01QRnZ2d2RlRlFzY0xnQ3JkMXQ3VGs5VlJ6QjZIR05KT3Z4OEtMcUx4V1l4RUVndjIzem1BT1owQm1VUjdXYjRKLWdfbzRLTkxBRG03YThkUVNlSzRVT2h6X2x0N1BEdlpLdmZZcUxHY2pGS3ktWFpFcVZ3Sm9HN1diYw?oc=5",
+        "time": "2026-12-01T13:51+00:00"
+      },
+      {
+        "title": "Domestic Stock Market Ends in Red as Profit Booking Drags Sensex Down 538 Points",
+        "source": "Hindusthan Samachar English",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNi1mTlZTalRkYzR0azBycGxMOGhHQ0EzSXlFRFVVMXltd2FJWTI1LVV1VlIwTWZ3b0ZjRDVBYUJRVUV4ZHVrSWZoTDVVTjhYMkxwbVhfNFpwOG9sWHVmWXN6cXNPU1VnWU5mbnE1NFBuUHh4cnJNSjJ5eGktRHRzd1phZnBUZlZLdWR6R0k2dEt3dw?oc=5",
+        "time": "2026-12-01T13:46+00:00"
+      },
+      {
+        "title": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWTUtM25VeXlXWjRUemMyVUUzdjU1RVQ3bFJKTy1vOVpPdG5iTDJaUG9WUEF2ZUdoVkVDblBjM2dDM3ZTT2kzaXMwR1BKMWFyUzZBbEdLWnF3OGt1NXptcVFTY1MxSWhTTl9xeEFYZVE2NE1QcDJkT1pEVnkxWTlOdWR6WlMxd1kxbkRrSzhlcTEwVzR4MHZEY2xILVBERXdSUFhnclVTaXFIOGdiWm5KN1VfWk5WYlBXcTJkLUR2WW5FWHNieWQ5ZUN6SS0wbUdBcTltRkVB0gHbAUFVX3lxTE5IZjg1MzN6TmZWOUhnZ3FZNnNjX0F6LXZ2N1JVdWtBOTlmMDVCVHdPMHNTZ3A4cXllaHFtcmtxaVZkUzE1bzR6U28wa0NyV1pIM25Kdl8zNVFfYW03dDgxbGxSTXV1eFc2NXh4eXdjMTZaY0wzNzRnR0tBUURVQW0teWxfclJzMUNnbGZieENvZWVqZ29XNVVjRUJIVnBEZXJTMDNuYkRMZ3JOZFppanpOUXp3dXVtcnZMRmtpd1NtVUE2TlpRUlhSNWNMTnBpLTZMbUgwZ1MxLW5uYw?oc=5",
-        "time": "2026-12-01T04:09+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZWQzTFZXOElrcGdFZU9wOWdTd3l3UkhnTUFPQkxpVXprdDlYZ0xQNHRvbC1xbm5CbFNEOWtkUGhIVlBNWUlDSjNPcHowQko1bUhPSHlaRFY5MnBHWUJiTUxsVUhOVm5YVlh3SkRFaFhEd1pCLW5JdWtXbG1fY05lbk02VTZvWlhGZElMOVV2bF9ZTjVnb01EUV91Qml2M09CMG5aelJ5UkxFODdkTHNqQXd5T3hPR1lSSmRFZGV0MW5yeXZlbWVvTW82bTVleXlqQm9lTNIB2gFBVV95cUxPaTNFSlhyMjBWcnNVLXh3SEIwYmFER0JQRUhONFhBeHJSXzJCdjROQUtBWkQyVWxsNkRHUzFraDRPelZOOGNYVkZtNVlqQ3BVRzR0cEE0V3Rrc1pWdl9pSF9RXzdQY2RwOXJLbE1EVmFhWlVpdmtzM1drNDkydzEzSE1DS2hKSTBJYVhDdkpNUDlEWXJrTDRKRm52ZjQweUZ3bGRzUWgyUnZVeTR5dmFnT0xDd3ppS1laZGVub2hSSzBaOGc0ZlVEc0ZnNzNWUEJJei1oUmZsLWVHUQ?oc=5",
+        "time": "2026-12-01T13:30+00:00"
       },
       {
-        "title": "Sensex falls 200 pts, Nifty near 26,000: Profit booking among key factors behind market decline",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPazF0QWI0dGpEMC1ZUTRfd2R1dDZmYVNkSndMX0lnU2tYQktZU01VN245MEl4cUlJenFGSnRMRTVCTl8wOVNOMkcxVXJsM3lyanFTZURVbnNNWGl6dy1Kc09iN2RMWGhDb0l5eUtZME42aWU2dWthNUdWdzVWN0pZdGlXTkRDQ0RJUldDM0dRTk9PZlB4M0drTWp6LVZKRERmVVo5Wmo1OV9aQ0hTNjFwdzF1V0FZdFJMT2dUWk1HaFUyM0dCbndNd2l4NkR5VGtOQlNzeHNsci1qM2p3bjhtWk8xODVXVjhQRUUxMlIwY9IB9AFBVV95cUxQZzYzUUlCSkFVUUxnUGh2Q3Z0VGpGS19sR28tbHNHanpIbUYza0Y0WGcyMVJxNzJ3SE9fSndqdzJNRkpRQ2J6TzhCM1hzTUpiS1AzdWR3VUlsYnhWbHczTXp5Skc5eFY1YWxURmo4VWdTUDFFbVE4bk9vN21QUXhZc3QtMU5uOFRHTzlLeEl0N0gzRFYyU0E4NURReGcyZE1XeExnWGtXNGx5TEk3MDhpSUFzWXdoZTg0UVh2YmREZlhHSURjWmRUVGJuazFJcEV6WWlkaVduTUdIaDd5TkVoMXlxYjg4OFJ3NUxNVWpXY2NERDFU?oc=5",
-        "time": "2026-12-01T04:09+00:00"
-      },
-      {
-        "title": "Stock Market Update 1 December 2026: Sensex, Nifty 50 Trade Lower After Market Opening",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaUcyTFQxV05VT3lxUWo4MjVNX1MySnp1Z1BQUTA5WDZvc0xFQ3ZvR1lqN1c0UUxJX2tjeGRkYUFnbF91Nzg1MWtYU0Vydy0xY0pJTXFrMVk2WWl4VVV6XzA5aXVWODZGcVA2T2I4X3dzSHYzcVVwa0dOZF9XTWM5b2VyX09Id0F4RXB5bld0X2RaNk83WWc?oc=5",
-        "time": "2026-12-01T04:08+00:00"
-      },
-      {
-        "title": "Nifty 50 and Sensex Open Lower on Higher Crude Oil Prices; Rupee Gains",
-        "source": "Investing.com India",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSE45WkV1U2tOb2tOVUFOejBDX2pyazQ1ZXBfWUY4Wmx2VmZ5OWFGQ01XR19NX2hfWS1mZXZPeXlSajd2ckdhMFNkMGZfOU5zZ1NQem9IRzJadVFoZ0ZrY3hhTi10M3ZaaDdRVk5Xc2NwT1pYUGl1Rlk0UXFNYWdSTEh1eVppV1lzYVhRV0FQZlB3RUtEbFp3Q2ZuNkp0SWpiRjEzelRjaVJvcnJ0eHZ0VzZRMXRpQlZBdUgzU3FGVVJGTU0?oc=5",
-        "time": "2026-12-01T04:04+00:00"
-      },
-      {
-        "title": "Sensex Dips 0.41% as Realty Leads Gains Amid Mixed Sector Performance",
-        "source": "MarketsMojo",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUmNtWXU0aGhUN3VvMjhhdWItcUtRM3pkdFo2NzZ5UVN4ckEteW9iUmRUdkhGX2h1REk1Q1ZPc3U4TEUyazFuckloenJLb2ZyZFJkM2dLS01kNlcwUEowTjhPcTNSNzJMZUgxcUlRS0lIeTNSampEcHM3bGkzZTlXY3FvRzEzZXYwc0pCWDlnNHVSa19VNHUzM3pTblRqRDJKU09ocFJFYUE0Z1pGQW02cGhob01JdGI5Qm5vVmV3TjhPaXVL?oc=5",
-        "time": "2026-12-01T03:52+00:00"
-      },
-      {
-        "title": "FIIs raise stakes in 116 Nifty 500 stocks for two straight quarters; 10 rally over 100%",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdmtmbV9fQ3NCTkFDNUZSc2hGZlZJYldkTnZBS29fYXAxRkFfOGdDdDBKaTFsNFZ6YzhUWnhIeDFibXhyaE5vc0RvUjB5d1FublpUc2c1ZThoOXk1U2NqdHpWWkJ4Q3BfOWRNVkk3NjE4aVpNSUpJR0tOam1iaTRUdFN6QXhMc1lnZHA0VnNtaDVNR0wtS095dlV5QVVNTnhtVFo5UXVlVEhxWThITGdJeWstY2VaUjhIREhlX3hVZlAzWkh5TXhzczZoZ010MDUxZ190cEVPZFZlcHlkNk54OVBfTkrSAeoBQVVfeXFMTUd6YUVrOV9CdXMwNHdmZHF6TXB2dDJ0NElZR2R5VXRtcVRGcGRJOV9SZG9lMjN0R21ROHNOazFtSXJNZHlHMUdHOHZtd1FwR3R3cDF6UDBLaG1TSnY0ZXFnMnhCYTlaMVFyMi1yUjk3RzFTUGxrdEZPb2ZCa1JPb0dSVi03cFVsdU9OY0VnQTd0ZEp0LTVhU01HNEZWRTRLOVlFTjVpcXQ4ZWw5NG1CTXBJemNSRWJKN1R2TXJWZDJoYUZpOU9kNE5jVk5BT1dSd3BIVzk4WjhXREpXMzdkTU4yd0tqNlk3VHZR?oc=5",
-        "time": "2026-12-01T03:43+00:00"
+        "title": "Sebi chief flags risks of financial firms relying on common tech providers",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPS3Q0SmFwSVk2VWVSdUdXUEM0UlNvMGFrM09vZ0h0VkJsbjQwTDFkUnVVSHp0MTYtQkVNTW16aEJEYm85ZXlzRDVDRENMb1FvYkdRVzgwc09udHBJTk11WlFwVkJqaTdydE5aX3hnNzlmZ29SbEI0S255RjRLc3pqc0FaYU1jclFzVndIRktEME1mYVhuWlBmWlk5aDF2RENXcVc0M1dOTkl2RmxqSjFhRURqT1Z5RGZMRDhkR01kanQ2bndsX3dRaW45YUI1U21odUNSYlNhSEvSAd4BQVVfeXFMTnAtdmFNY3RXdU1lOFRQR0VWb1lZbjZBd2N4RWVvM1VPQzJvS01yZHBaU0RYNXhqNUtPQnJMSC0tdUctSXFUZmNJUTBwMDE0bGRCQVBzRmtYUHh0dE01dFNKeVlVOUx4MlB4eUtJTF83NHd5YXVmUXUwaTBsNnE4akgyZTRwWWxZNWFTejBGR09MazBLMS1MWkM0RzJDel9UYm5BUTBhZndCTzJ0bWktTE5jYkIwRmRkajFvVldEU1l6ZWZ0djVCTnhubmtjQ29FSXJFM1FKM1Y5b1VZbHRR?oc=5",
+        "time": "2026-12-01T13:07+00:00"
       }
     ]
   },

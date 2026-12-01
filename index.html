@@ -595,7 +595,7 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
           '<div class="asof">Close · '+dateLabel(i.date)+'</div></div>'+
           '<span class="badge '+cls+'">'+arrow+' Market '+(up?'up':'down')+'</span></div>'+
         '<div class="ix-price"><span class="v">'+fmt(i.close)+'</span><span class="c '+cls+'">'+signed(i.change)+' ('+signed(i.changePct,'%')+')</span></div>'+
-        '<div class="ix-row"><div><div class="k">Open</div><div class="n">'+fmt(i.open)+'</div></div>'+
+        '<div class="ix-row"><div><div class="k">Open</div><div class="n">'+(i.open==null?'–':fmt(i.open))+'</div></div>'+
           '<div><div class="k">Close</div><div class="n">'+fmt(i.close)+'</div></div>'+
           '<div><div class="k">Prev close</div><div class="n">'+fmt(i.prevClose)+'</div></div></div>'+
         spark(i)+
