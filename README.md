@@ -14,7 +14,7 @@ This repository is the ZenQuant website. It is a single static page served by **
 | --- | --- | --- |
 | Hero | Monthly (12 months) and yearly (10 years) return bars for both indices, with the biggest fall shown in one sentence | Automatically |
 | Daily summary | One-line close per market with WhatsApp, Telegram and Copy sharing | Automatically |
-| Markets | NIFTY 50 and Nasdaq-100 official end-of-day open, close, change, up/down badge, 1-month trend, breadth, top 5 gainers and losers | Automatically, twice a day |
+| Markets | NIFTY 50 and Nasdaq-100 official end-of-day open, close, change, up/down badge, 1-month trend, breadth, top 5 gainers and losers | Automatically, once a day |
 | News | India market headlines, plus a live global feed from TradingView | Headlines automatically; global feed live |
 | From our feed | Newest YouTube Short from [@NeerajPriyadarshi](https://www.youtube.com/@NeerajPriyadarshi), plus LinkedIn, Instagram, Facebook and YouTube follow cards | Short automatically |
 | Approach, Risk | How decisions are made, risk controls, disclosure | Manually (edit `index.html`) |
@@ -37,10 +37,7 @@ Market data is end of day and informational only, not investment advice.
 
 ## Automatic refresh
 
-| Run (IST, approx.) | What it updates |
-| --- | --- |
-| 19:17 daily | NIFTY 50 close and movers (after NSE publishes its files), headlines, newest Short |
-| 08:07 daily | Nasdaq-100 close and movers (after US after-hours trading ends), headlines, newest Short |
+The site updates **once a day**, normally between 06:30 and 13:30 IST, with the latest NIFTY 50 and Nasdaq-100 closes, headlines and newest Short. GitHub often starts scheduled runs hours late, so the workflow tries four times (23:07, 02:07, 06:47 and 10:17 IST). Once the day's update is done, the other tries stop without changing anything. If every try lands while US shares are trading, NIFTY still updates and Nasdaq keeps its last close.
 
 - **Sources.**
   - NSE archives: index close file, NIFTY 50 list, bhavcopy.

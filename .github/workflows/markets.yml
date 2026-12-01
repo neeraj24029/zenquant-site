@@ -2,10 +2,13 @@ name: Refresh market data
 
 on:
   schedule:
-    - cron: "47 13 * * *"  # 19:17 IST: after NSE publishes the day's close files
-    - cron: "37 2 * * *"   # 08:07 IST: after Nasdaq after-hours trading ends
-    # Odd minutes on purpose: GitHub delays runs scheduled on the hour the most.
-    # A market that is trading when a run starts keeps its last close.
+    # One update a day. GitHub often starts runs hours late, so there are four tries;
+    # once today's update is done, the others stop without changing anything.
+    # Both closes are final between 01:00 and 08:00 UTC (06:30-13:30 IST).
+    - cron: "37 17 * * *"  # 23:07 IST: useful when GitHub is 8 or more hours late
+    - cron: "37 20 * * *"  # 02:07 IST: useful when GitHub is 5 or more hours late
+    - cron: "17 1 * * *"   # 06:47 IST: on time or a few hours late
+    - cron: "47 4 * * *"   # 10:17 IST: last try
   workflow_dispatch:        # "Run workflow" button for a manual refresh
 
 permissions:

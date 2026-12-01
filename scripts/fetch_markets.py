@@ -2,7 +2,7 @@
 
     python fetch_markets.py
 
-Run once a day after both markets close (e.g. 07:00 IST, after the US close).
+Updates the site once a day, after both markets close (06:30-13:30 IST).
 Sources (end of day, not real time):
   * NIFTY 50 index  - NSE archives, daily index close file (ind_close_all_DDMMYYYY.csv)
   * NIFTY 50 stocks - NSE archives, constituent list + daily bhavcopy (close vs previous close)
@@ -13,6 +13,7 @@ import re
 import csv
 import io
 import json
+import os
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -108,10 +109,25 @@ def trading_now(region, now=None):
     return start <= now.hour * 60 + now.minute < end
 
 
+def skip_scheduled(last, now=None):
+    """One automatic update a day. The workflow tries a few times because GitHub starts
+    runs late; returns why this try should do nothing, or None to go ahead."""
+    now = now or datetime.now(timezone.utc)
+    if last.get("complete") == now.date().isoformat():
+        return "today's update is already done"
+    try:
+        hours = (now - datetime.fromisoformat(last["updated"])).total_seconds() / 3600
+    except (KeyError, ValueError):
+        return None
+    if trading_now("US", now) and hours < 20:
+        return "US shares are still trading and the site was updated in the last 20 hours"
+    return None
+
+
 def nifty():
-    if trading_now("India"):
-        raise MarketOpen("NSE is trading; keeping the last close")
     rows, d = [], datetime.now(IST).date()
+    if trading_now("India"):  # today is unfinished: use the last finished day (NSE files are end of day)
+        d -= timedelta(days=1)
     for _ in range(50):  # walk back over weekends/holidays until we have ~1 month
         if d.weekday() < 5:
             r = nse_index_day(d)
@@ -297,13 +313,19 @@ if __name__ == "__main__":
             last = json.load(f)
     except (OSError, ValueError):
         last = {}
+    if os.environ.get("GITHUB_EVENT_NAME") == "schedule":  # manual runs always refresh
+        why = skip_scheduled(last)
+        if why:
+            print("Nothing to do:", why)
+            sys.exit(0)
     previous = {m.get("region"): m for m in last.get("markets", [])}
-    markets, failed = [], []
+    markets, failed, kept = [], [], []
     for region, fetch in (("India", nifty), ("US", nasdaq100)):
         try:
             markets.append(dict(fetch(), region=region))
         except MarketOpen as e:
             print(f"{region}: {e}")
+            kept.append(region)
             if region in previous:
                 markets.append(previous[region])
             continue
@@ -323,6 +345,11 @@ if __name__ == "__main__":
     data = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"),
             "source": "NSE and Nasdaq official end-of-day data",
             "markets": markets}
+    # Both markets fetched fresh: later scheduled tries today can stop early
+    if not failed and not kept:
+        data["complete"] = datetime.now(timezone.utc).date().isoformat()
+    elif last.get("complete"):
+        data["complete"] = last["complete"]
     try:
         data["news"] = {"source": "Google News", "items": india_news()}
     except Exception as e:  # headlines are optional
