@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-05T02:37+00:00",
+  "updated": "2026-12-05T09:09+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "status": "closed",
-      "open": 25779.85,
-      "close": 25648.5,
-      "prevClose": 25670.0,
-      "change": -21.5,
-      "changePct": -0.08,
+      "open": 25677.65,
+      "close": 25698.9,
+      "prevClose": 25648.5,
+      "change": 50.4,
+      "changePct": 0.2,
       "history": [
-        {
-          "d": "2026-11-02",
-          "c": 23440.8
-        },
         {
           "d": "2026-11-03",
           "c": 23810.85
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-03",
           "c": 25648.5
+        },
+        {
+          "d": "2026-12-04",
+          "c": 25698.9
         }
       ],
-      "monthPct": 9.42,
+      "monthPct": 7.93,
       "gainers": [
         {
-          "symbol": "MAXHEALTH",
-          "name": "Max Healthcare Institute",
-          "close": 1110.0,
-          "changePct": 5.92
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1438.8,
+          "changePct": 4.37
         },
         {
-          "symbol": "APOLLOHOSP",
-          "name": "Apollo Hospitals Enterprise",
-          "close": 9384.0,
-          "changePct": 3.03
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "close": 1443.0,
+          "changePct": 2.52
         },
         {
-          "symbol": "DRREDDY",
-          "name": "Dr. Reddy's Laboratories",
-          "close": 1405.0,
-          "changePct": 2.87
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 529.95,
+          "changePct": 2.44
         },
         {
-          "symbol": "BSE",
-          "name": "BSE",
-          "close": 4078.6,
-          "changePct": 2.74
+          "symbol": "TECHM",
+          "name": "Tech Mahindra",
+          "close": 913.9,
+          "changePct": 2.0
         },
         {
-          "symbol": "CIPLA",
-          "name": "Cipla",
-          "close": 1464.0,
-          "changePct": 2.15
+          "symbol": "TCS",
+          "name": "Tata Consultancy Services",
+          "close": 2546.0,
+          "changePct": 1.84
         }
       ],
       "losers": [
         {
-          "symbol": "GRASIM",
-          "name": "Grasim Industries",
-          "close": 3037.8,
-          "changePct": -2.38
-        },
-        {
-          "symbol": "HDFCLIFE",
-          "name": "HDFC Life Insurance Company",
-          "close": 574.4,
-          "changePct": -1.89
-        },
-        {
-          "symbol": "SBIN",
-          "name": "State Bank of India",
-          "close": 1116.0,
-          "changePct": -1.54
-        },
-        {
-          "symbol": "ITC",
-          "name": "ITC",
-          "close": 299.0,
-          "changePct": -1.48
-        },
-        {
           "symbol": "ULTRACEMCO",
           "name": "UltraTech Cement",
-          "close": 12223.0,
-          "changePct": -1.43
+          "close": 11869.0,
+          "changePct": -2.9
+        },
+        {
+          "symbol": "BAJFINANCE",
+          "name": "Bajaj Finance",
+          "close": 1060.5,
+          "changePct": -2.8
+        },
+        {
+          "symbol": "TRENT",
+          "name": "Trent",
+          "close": 3354.3,
+          "changePct": -2.63
+        },
+        {
+          "symbol": "BAJAJFINSV",
+          "name": "Bajaj Finserv",
+          "close": 1776.6,
+          "changePct": -2.28
+        },
+        {
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare Institute",
+          "close": 1087.8,
+          "changePct": -2.0
         }
       ],
       "breadth": {
-        "up": 23,
-        "down": 27,
+        "up": 19,
+        "down": 31,
         "unchanged": 0,
         "total": 50
       },
@@ -205,7 +205,7 @@
       "currency": "USD",
       "date": "2026-12-04",
       "status": "closed",
-      "open": null,
+      "open": 27119.58,
       "close": 26895.39,
       "prevClose": 27610.99,
       "change": -715.6,
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-04",
+  "complete": "2026-12-05",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Banking and financial stocks lead record $16 billion FPI inflows in November",
+        "title": "LALITHAA JEWELLERY MART L Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
+        "time": "2026-12-05T07:41+00:00"
+      },
+      {
+        "title": "Indian stocks set for strong 2027 rebound? Nifty could touch at 28,500, says Goldman Sachs",
+        "source": "The Times of India",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2I3SE9NakVBUFRBbnpKSGE3UFJ4aDZyVnN3Y2UzU3RsM2sxSFlFbml4Z2FLX2dQazhiQkt5WUxINTBMSEloRXZmblhWaHpmYXIxLVhNM2lCa25lYjJ0b3VIaGt1NzhnTzRCb0xtTHNMNUF1M1lDZVFzWEtCVHhjQUdSaTZ5dWl2NHQzUDA0b3F4c3FLM1VJQ3VtQnFUbUhnd3VyMUR1djRNM1pPX1FjV1lBVjUxcHRmLVpOTDJRcWpPLU1NMTJtZlVfUkpYZkhUUWdhZTdiTmd3dVZFZ0VOWjFpdUtCbEo0c1VZcjVSNTNSUXUxY3JSNF9QYUkzOUliRnBz0gGIAkFVX3lxTE5fRUlLMHV0dzBIdnM3TlcxbzB2cUljWko1cXRsVm00ejhnVmVobk5YMjN1WU5ncnNyWncyNmRiWUtKNFEyRk5PbU5va0JNeWVFMlBMVGpSb014V2RxajF3RXZfNWktS1NJRTNuSl9MeHVsd3hWUDF5YTlvRmlSU2k2OTJsdXBDdDhjbUFFMHVOcUo0UXJzbkJlemo1WTBiRlVuU0RSTFNBY2thaWVBUFktZkludkY4Q2lDaXVTUGNkMFNpYmNUa05XWDcyeXJEZ0ZLX0NGVGIyQjZGaDEtVXBhVm1wNnpjQnFDV180NGJhZUVmT0NPWWp4UE5KQzRhcDNLWVpGa1pyRA?oc=5",
+        "time": "2026-12-05T07:15+00:00"
+      },
+      {
+        "title": "Shalimar Paints Gets BSE, NSE Nod For Infra.Market Share Swap",
+        "source": "BW Businessworld",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmJuVlVTQ1Y3b1dhdmNnb2JlNWdwT3FzY1E5Q1FGX0J5YWUxV09reHBGSUFHY280OGdVTHZiNldxYWJCMEhLd0piWWZDeHFSMTl1S0NjS1d4aVN2U3g4V2ZiQjdIWG1jZEIwV2lkelVPamRUbGVrZXlWMXRPVFlJVGFia0xZYlJUemVBbk1yeUJRcjV1YzdZODN3V2oxQ0xiV0gtZy1KUQ?oc=5",
+        "time": "2026-12-05T06:52+00:00"
+      },
+      {
+        "title": "Can Nifty’s RBI-day rebound last? Vatsal Bhuva flags 26,000 test, bets on Prestige and Petronet",
         "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZlZLQVY4d2oxc2I3UUczbUJXdjVzd3dQU3h6WGtLNzBXbDFVc19laEF3aVlTYjBqbm8zaWhNUlVHcURDTWhmX0xZamRRQzl5ajEtYlg0WFFnTi1Rd3czTUlYM2J6MGdlZk1lbWhuT1IxZlFkZlBDOGNsQncxTm5ObHBBVmNseXhuVUJ4Tzh4TG1EdEJHT0RleWtvSkppR3otRThwb1hObDNkZmFweUwyNG5zM0dENXVHTDJSQmtGcFNyb3pVM0k3OXVPYy1teHkxU3R3aWR1Wld4MkExdlVYYkNoMNIB6AFBVV95cUxNUmdGRnlWMnlMcks5cmxuclNnRDNLZDFyTVBmTWpDYWprLWdKM1B1ckxTMjB0all0RkZ4ZmYyd3NjODFBQ1dtYmdZMmZKX3hFQ04zeEhwUnFxSkctWFBPVzVoWDlrVDNjbWFrb2pqNHM5VzlQRG1kaVNWNEZBUmk2S2lJWUdQUUdlVW9od05tTGRkdE9OQ1FmZ2lFTXlxRVVQbEdNYzhCb1otalJKM3l0TGxER2FkM3R2QnA1bXQ5ajRXT19lY0NLZS1ieWtEZXhaODZMUVN3S3dFWVNQOEUtNUtlYTdxbUdk?oc=5",
-        "time": "2026-12-05T02:13+00:00"
-      },
-      {
-        "title": "SBI FUNDS MANAGEMENT LTD Share Price - Live NSE: SBIFUNDS Stock Price & Chart",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
-        "time": "2026-12-05T00:59+00:00"
-      },
-      {
-        "title": "Milky Mist Dairy Food Limited Share Price - Live NSE: MILKYMIST Stock Price & Chart",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZXgtZjU3dWl1RnQ3TDhTSmUySkl2V0tHSFdYRUx3VDM2UmtNbnlRMEZueEJlRDNYZV9qd3dhODZ6YlVMWDcwZkpwdkVVcXlMZENPMUlNUzZQSjNlMEFJRnhjc3V3YTlyczhOaDRSVQ?oc=5",
-        "time": "2026-12-05T00:15+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQelczZDFqTks4OGJ3OVhJSFVEdHhBOXNTZFREZ0hLTnZ3anp0QmkzaVBMYjI3S1FHWjJjdU1RTkJCbjNQbEE4VC1GZnZZMEZTaWNveUdXU0ZUalZxX1hobXBzNHZGWjFubHo5SjdjZVYycXBMOEIzU01ZNkNKeWdaQWdJX0xoQ1NWRjFidFQ4MGtHOU41Uy1ibG5ScVQya2VFYlNyZm92NENiYUh2bDZoUjV3elQyU19qcnBaOG5aSUZxR3E0aDZnSnhrckhOY3ZGOXpPWlQwUjVyTkpNNVdGREFnU0hiMG1iYTlPbFRMa05FMXFYbVUtT9IB_gFBVV95cUxNRnNvb2ZiZDA1SXhXczJKNlhNblJ0MS1DaWFQTnUwRlYzWWJ1WFJxOHMxbERTWk9NemJ2TkdwbHVMdDRTOTBwd2FFRktQUTF6Y0J2SHF6eW5pQTJwQjFFX1lURzNuZktqNFZqNm9CYVBpM1VQSkRmYk9MSW9TVGZVTEo4dC0tUGdjSVBQMHdyWm5HNzhCWTVkOTVRSzdPTGhuYVRCY1dET3FaWXpQVmxCa2JiSVE5dkVRaktCcmFtRi0tT2h0dmpJYzJBMFJqNEIzcU9scUp6eXVsbzlNUHdCclQ4aXh3cFRLcUdZUW1ZNHo2dk5uaWp4elRjdGh2QQ?oc=5",
+        "time": "2026-12-05T06:25+00:00"
       },
       {
         "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750",
         "source": "Kotak Neo",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-        "time": "2026-12-04T22:25+00:00"
+        "time": "2026-12-05T06:21+00:00"
       },
       {
-        "title": "Nifty Capital Market Live | NSE Nifty Capital Market Index Today - S&P CNX Nifty Capital Market",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQaVJ3cFJTVlNSamR4NVJDZ3dTODB6SVNzM1JIeU1TSkZIMDVFQm0tQmxzMF91dE5qeXpFbkxTd2lkQ3UyNW10WXdxVk1MMi10LU5uc1JsYmgwV0ZPd0VpbzlNMUtzZDFvNjZhWWFEUGxuRXl4U1V5NWQ4TklIdEdMMA?oc=5",
-        "time": "2026-12-04T20:04+00:00"
-      },
-      {
-        "title": "Nifty 50 Today: Midday Market Update, 4 December",
-        "source": "Univest",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Mms0eXcwUWktNkxiTDF3Zms4ZnEtY1VoOHAyS1pLYm5STlN4RDRYTTFmaUJSR2I0Q2VYWl9qQkxHdV9CT2JrZWpUR0x4WXpXUVp2aWZGTjdhMjkyMHM5SEFhMGx3MzJURUE?oc=5",
-        "time": "2026-12-04T18:29+00:00"
+        "title": "METALIC TECHNOFORGE LTD Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMXZ5aWdNel8zdHFUZjhsQTM1bi1SUmstcGlhZTU1UHlIQTd3YnBOY3c4SC1FN0J5MWU5YTdPa2dvMHNLcEJPMWVPS0J5Y0QwTUpSdUNvSTdZNE0ydFg2UkxZd2liYmM0c2ZJTkVZRQ?oc=5",
+        "time": "2026-12-05T06:06+00:00"
       }
     ]
   },
