@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T09:09+00:00",
+  "updated": "2026-12-06T01:51+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-05",
+  "complete": "2026-12-06",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "LALITHAA JEWELLERY MART L Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
-        "time": "2026-12-05T07:41+00:00"
-      },
-      {
-        "title": "Indian stocks set for strong 2027 rebound? Nifty could touch at 28,500, says Goldman Sachs",
-        "source": "The Times of India",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOU2I3SE9NakVBUFRBbnpKSGE3UFJ4aDZyVnN3Y2UzU3RsM2sxSFlFbml4Z2FLX2dQazhiQkt5WUxINTBMSEloRXZmblhWaHpmYXIxLVhNM2lCa25lYjJ0b3VIaGt1NzhnTzRCb0xtTHNMNUF1M1lDZVFzWEtCVHhjQUdSaTZ5dWl2NHQzUDA0b3F4c3FLM1VJQ3VtQnFUbUhnd3VyMUR1djRNM1pPX1FjV1lBVjUxcHRmLVpOTDJRcWpPLU1NMTJtZlVfUkpYZkhUUWdhZTdiTmd3dVZFZ0VOWjFpdUtCbEo0c1VZcjVSNTNSUXUxY3JSNF9QYUkzOUliRnBz0gGIAkFVX3lxTE5fRUlLMHV0dzBIdnM3TlcxbzB2cUljWko1cXRsVm00ejhnVmVobk5YMjN1WU5ncnNyWncyNmRiWUtKNFEyRk5PbU5va0JNeWVFMlBMVGpSb014V2RxajF3RXZfNWktS1NJRTNuSl9MeHVsd3hWUDF5YTlvRmlSU2k2OTJsdXBDdDhjbUFFMHVOcUo0UXJzbkJlemo1WTBiRlVuU0RSTFNBY2thaWVBUFktZkludkY4Q2lDaXVTUGNkMFNpYmNUa05XWDcyeXJEZ0ZLX0NGVGIyQjZGaDEtVXBhVm1wNnpjQnFDV180NGJhZUVmT0NPWWp4UE5KQzRhcDNLWVpGa1pyRA?oc=5",
-        "time": "2026-12-05T07:15+00:00"
-      },
-      {
         "title": "Shalimar Paints Gets BSE, NSE Nod For Infra.Market Share Swap",
         "source": "BW Businessworld",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSmJuVlVTQ1Y3b1dhdmNnb2JlNWdwT3FzY1E5Q1FGX0J5YWUxV09reHBGSUFHY280OGdVTHZiNldxYWJCMEhLd0piWWZDeHFSMTl1S0NjS1d4aVN2U3g4V2ZiQjdIWG1jZEIwV2lkelVPamRUbGVrZXlWMXRPVFlJVGFia0xZYlJUemVBbk1yeUJRcjV1YzdZODN3V2oxQ0xiV0gtZy1KUQ?oc=5",
-        "time": "2026-12-05T06:52+00:00"
+        "time": "2026-12-05T18:52+00:00"
       },
       {
-        "title": "Can Nifty’s RBI-day rebound last? Vatsal Bhuva flags 26,000 test, bets on Prestige and Petronet",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQelczZDFqTks4OGJ3OVhJSFVEdHhBOXNTZFREZ0hLTnZ3anp0QmkzaVBMYjI3S1FHWjJjdU1RTkJCbjNQbEE4VC1GZnZZMEZTaWNveUdXU0ZUalZxX1hobXBzNHZGWjFubHo5SjdjZVYycXBMOEIzU01ZNkNKeWdaQWdJX0xoQ1NWRjFidFQ4MGtHOU41Uy1ibG5ScVQya2VFYlNyZm92NENiYUh2bDZoUjV3elQyU19qcnBaOG5aSUZxR3E0aDZnSnhrckhOY3ZGOXpPWlQwUjVyTkpNNVdGREFnU0hiMG1iYTlPbFRMa05FMXFYbVUtT9IB_gFBVV95cUxNRnNvb2ZiZDA1SXhXczJKNlhNblJ0MS1DaWFQTnUwRlYzWWJ1WFJxOHMxbERTWk9NemJ2TkdwbHVMdDRTOTBwd2FFRktQUTF6Y0J2SHF6eW5pQTJwQjFFX1lURzNuZktqNFZqNm9CYVBpM1VQSkRmYk9MSW9TVGZVTEo4dC0tUGdjSVBQMHdyWm5HNzhCWTVkOTVRSzdPTGhuYVRCY1dET3FaWXpQVmxCa2JiSVE5dkVRaktCcmFtRi0tT2h0dmpJYzJBMFJqNEIzcU9scUp6eXVsbzlNUHdCclQ4aXh3cFRLcUdZUW1ZNHo2dk5uaWp4elRjdGh2QQ?oc=5",
-        "time": "2026-12-05T06:25+00:00"
+        "title": "NSE Nifty 50 closes December trading with modest gains",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEJNMHE0ejRkeVVoSDFOMXdFT1M3WkEwa1h4RXY2dkFIaUZwV2VGdEZpTUcxakNvZ3VyMW82cEZyeW1GLTZ3dk5OYU1wcmhoc1hFU1dWM2dvV1VQQjk5a2xPZlY2Y2ZKclZpbHFVeVkxM252ZG5WaGxBV3NJeXRkVk1IZjlXUFU?oc=5",
+        "time": "2026-12-05T18:22+00:00"
       },
       {
-        "title": "Why is the Stock Market Up Today? BSE Sensex Soars Over 550 Points; Nifty 50 Nears 25,750",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-        "time": "2026-12-05T06:21+00:00"
+        "title": "PATANJALI Share Price Today - Patanjali Foods on NSE/BSE",
+        "source": "scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12Q3h4c211UUVCS3g1NEFTcGkzMXZBQkswRGU3OFhvQnhQa1pQMW1RMUhwODYxMHZoQS1TbHotUHh5b3A0bVFqeGU3VHJ5MS1fZjJnUUQ1ZlRnb1V2NWdxdVhDSQ?oc=5",
+        "time": "2026-12-05T14:06+00:00"
       },
       {
-        "title": "METALIC TECHNOFORGE LTD Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAwMXZ5aWdNel8zdHFUZjhsQTM1bi1SUmstcGlhZTU1UHlIQTd3YnBOY3c4SC1FN0J5MWU5YTdPa2dvMHNLcEJPMWVPS0J5Y0QwTUpSdUNvSTdZNE0ydFg2UkxZd2liYmM0c2ZJTkVZRQ?oc=5",
-        "time": "2026-12-05T06:06+00:00"
+        "title": "PNGS Gargi Fashion Jewellery to seek BSE Main Board migration, NSE listing",
+        "source": "scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSFBudTNmdVZXbnY3aDJvYmFkbWRTUzg0QURhRUlpTjU2UGVuZG5keHBSTy1jWEJwamR5eFZRcm9yX0htbzNtRUdvemRyY3RCclJOZDlkVllPVVNwcVpRd3Fkd0xHeDJEbzBBVHFpNGVCYmZPNjdpZENLR2d0THNRclFHbFpaMldYbWdZdUhMQkFCWVhCVGN2T1NsOVNlYzV1b19wTjFTN2tCUk8wVWhScHZjV3V5bWd0bXh5QzRRbFZHUll6Vnc?oc=5",
+        "time": "2026-12-05T13:34+00:00"
+      },
+      {
+        "title": "FII DII Data: FIIs Net Sell ₹1,552 Crore in Two Days; 6-Week Buying Streak Holds",
+        "source": "NiftyTrader",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVm5ZNGlfRUJRaXZ1Q1M2Mng3RV8yODFBQW84N1pkbG96bkU1UlNJT09lMVVGUFhfbFBGb08xMzE3czZsWWdTWXpLSVFFdGduOTZiX1Y2T3ZadlFneWVZUzdJcERvQk5rTVA3STkzZ3VTZ3NaMDItM3REdzlJVEMwekk4dFc?oc=5",
+        "time": "2026-12-05T09:33+00:00"
+      },
+      {
+        "title": "SEBI CAS 2.0 From Dec 7: New F&O Timings, 3:30 PM Expiry Cut-Off and Settlement Rules",
+        "source": "NiftyTrader",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUHhfSDdmbVdvaHN2a0pwaGFQVV9iU3IwdGNPRGJsMjRTZGdsczVzSWh0c2Z0S0xTR2tvajlFNWVsMEhSNWN0Q0kyTkhrc2NWbDFCVmJjOHBDc3plQ0FwYVYwMTRnYk9qYkNMWlBvX3hXWXl6cjdpbjd6VXNWVFFTT1ZR?oc=5",
+        "time": "2026-12-05T08:28+00:00"
       }
     ]
   },
