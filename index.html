@@ -250,7 +250,9 @@ section.s{scroll-margin-top:48px}section.s[style]{scroll-margin-top:136px}
 .algo-list li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
 .algo-list b{font:600 18px/24px 'Instrument Sans',sans-serif}.algo-list span{color:var(--ink-muted);font-size:15px;line-height:22px}
 .aq{margin-top:24px;padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface-0);scroll-margin-top:136px}
-.aq-head h3{margin:0 0 4px;font-size:28px;line-height:34px}.aq-head p{margin:0 0 24px;color:var(--ink-muted)}
+.aq-head{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}.aq-head h3{margin:0 0 4px;font-size:28px;line-height:34px}.aq-head p{margin:0;color:var(--ink-muted)}
+.aq.open .aq-head{margin-bottom:24px}.aq.open #aopen{display:none}
+.aq{padding:24px 32px}
 .aq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}.aq-grid .full{grid-column:1/-1}
 #aform label{display:grid;gap:6px;font:600 14px/20px Inter,sans-serif;color:var(--ink)}
 #aform input:not([type=checkbox]),#aform select,#aform textarea{font:400 16px/24px Inter,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface-100);color:var(--ink);width:100%}
@@ -422,8 +424,8 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 </form>
 </div>
 <div class="aq" id="algo-enquiry" hidden>
-<div class="aq-head"><h3 class="display">Algo enquiry</h3><p>Tell us about the rules you want built. We reply by email or WhatsApp.</p></div>
-<form id="aform" novalidate>
+<div class="aq-head"><div><h3 class="display">Algo enquiry</h3><p>Tell us about the rules you want built. We reply by email or WhatsApp.</p></div><button class="btn btn-p" type="button" id="aopen" aria-expanded="false" aria-controls="aform">Start an enquiry</button></div>
+<form id="aform" novalidate hidden>
   <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="aq-grid">
   <label>Name<input name="name" required autocomplete="name"></label>
@@ -504,6 +506,11 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
     var fsOk=/^[A-Za-z0-9]{6,12}$/.test(ALGO_FORM.formspree),shOk=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(ALGO_FORM.sheet);
     if(!fsOk&&!shOk){document.querySelectorAll('a[href="#algo-enquiry"]').forEach(function(a){a.href='#contact'});return}
     box.hidden=false;
+    var ob=document.getElementById('aopen');
+    function openForm(scroll){if(!f.hidden)return;f.hidden=false;box.classList.add('open');ob.setAttribute('aria-expanded','true');if(scroll)box.scrollIntoView({block:'start'});f.name.focus({preventScroll:true})}
+    ob.addEventListener('click',function(){openForm(false)});
+    document.querySelectorAll('a[href="#algo-enquiry"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();openForm(true);history.replaceState(null,'','#algo-enquiry')})});
+    if(location.hash==='#algo-enquiry')openForm(true);
     f.addEventListener('submit',function(e){
       e.preventDefault();
       [].forEach.call(f.elements,function(el){if(el.willValidate)el.setAttribute('aria-invalid',!el.checkValidity())});
