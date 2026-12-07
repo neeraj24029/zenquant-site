@@ -496,7 +496,7 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 
   // Algo enquiry: Formspree emails each enquiry; a Google Apps Script web app adds it to a Sheet.
   // Paste the IDs below; the form stays hidden until at least one is set, so it never fails silently.
-  var ALGO_FORM={formspree:'',sheet:''}; // formspree: the form ID from formspree.io/f/<ID>; sheet: the Apps Script /exec URL
+  var ALGO_FORM={formspree:'',sheet:'https://script.google.com/macros/s/AKfycbzoHKpWK2JCnCFqm80G_Fj7Rncjhlv_yqktigi7UE8Si59fvKS8P9QBcOCBkyn0ZFcNQA/exec'}; // formspree: the form ID from formspree.io/f/<ID>; sheet: the Apps Script /exec URL
   (function(){
     var box=document.getElementById('algo-enquiry'),f=document.getElementById('aform'),st=document.getElementById('astatus');
     var fsOk=/^[A-Za-z0-9]{6,12}$/.test(ALGO_FORM.formspree),shOk=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(ALGO_FORM.sheet);
