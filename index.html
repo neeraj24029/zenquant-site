@@ -243,6 +243,26 @@ section.s{scroll-margin-top:48px}section.s[style]{scroll-margin-top:136px}
 .dshare{display:grid;grid-template-columns:repeat(3,auto);gap:8px}.dshare>span{grid-column:1/-1;font-size:13px;color:var(--ink-subtle)}
 .dshare .btn{min-height:44px;padding:11px 14px;cursor:pointer;text-align:center}
 @media (max-width:860px){.daily{flex-direction:column;align-items:stretch;margin:0 0 32px}.mtabs{margin-top:0}.dshare{grid-template-columns:repeat(3,1fr)}}
+/* algo solutioning */
+.algo{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.algo .intro{margin-bottom:28px}
+.algo-list{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.algo-list li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
+.algo-list b{font:600 18px/24px 'Instrument Sans',sans-serif}.algo-list span{color:var(--ink-muted);font-size:15px;line-height:22px}
+.aq{margin-top:24px;padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface-0);scroll-margin-top:136px}
+.aq-head h3{margin:0 0 4px;font-size:28px;line-height:34px}.aq-head p{margin:0 0 24px;color:var(--ink-muted)}
+.aq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px}.aq-grid .full{grid-column:1/-1}
+#aform label{display:grid;gap:6px;font:600 14px/20px Inter,sans-serif;color:var(--ink)}
+#aform input:not([type=checkbox]),#aform select,#aform textarea{font:400 16px/24px Inter,sans-serif;padding:10px 12px;min-height:44px;border-radius:10px;border:1px solid var(--line-strong);background:var(--surface-100);color:var(--ink);width:100%}
+#aform input:focus,#aform select:focus,#aform textarea:focus,#aform .btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#aform [aria-invalid=true]{border-color:var(--negative)}
+#aform .aq-ok{display:flex;gap:12px;align-items:flex-start;margin:20px 0;font-weight:400;color:var(--ink-muted)}
+#aform .aq-ok input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:var(--gold)}
+#aform .btn{cursor:pointer;min-height:44px}#aform .btn[disabled]{opacity:.6;cursor:wait}
+#aform .hp{position:absolute;left:-9999px}
+.aq-status{margin:12px 0 0;min-height:24px;color:var(--ink-muted)}.aq-status.err{color:var(--negative)}
+.aq-done{padding:8px 0}.aq-done h3{margin:0 0 8px;font-size:28px;line-height:34px}.aq-done p{margin:0;color:var(--ink-muted);max-width:56ch}
+@media (max-width:860px){.algo{grid-template-columns:1fr;gap:32px}.aq{padding:20px}.aq-grid{grid-template-columns:1fr}}
 /* process */
 .proc{display:grid;grid-template-columns:280px 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .ptabs{display:grid;border-right:1px solid var(--line)}
@@ -281,10 +301,10 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 <body>
 <header><div class="wrap"><nav>
 <a class="logo" href="#"><img src="zenquant-logo-gold.webp" alt=""><span>ZenQuant<small>Zen in Mind. Quant in Action.</small></span></a>
-<div class="links"><a href="#markets">Markets</a><a href="#news">News</a><a href="#feed">Feed</a><a href="#approach">Approach</a><a href="#risk">Risk</a><a href="#contact">Contact</a><a class="btn btn-p btn-sm" href="#contact">Get started</a>
+<div class="links"><a href="#markets">Markets</a><a href="#news">News</a><a href="#feed">Feed</a><a href="#approach">Approach</a><a href="#risk">Risk</a><a href="#algo">Algo solutions</a><a href="#contact">Contact</a><a class="btn btn-p btn-sm" href="#contact">Get started</a>
 <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
 </nav></div>
-<nav class="mnav" id="mnav" aria-label="Mobile"><a href="#markets">Markets</a><a href="#news">News</a><a href="#feed">Feed</a><a href="#approach">Approach</a><a href="#risk">Risk</a><a href="#contact">Contact</a></nav>
+<nav class="mnav" id="mnav" aria-label="Mobile"><a href="#markets">Markets</a><a href="#news">News</a><a href="#feed">Feed</a><a href="#approach">Approach</a><a href="#risk">Risk</a><a href="#algo">Algo solutions</a><a href="#contact">Contact</a></nav>
 <div class="tape" id="tape"></div>
 </header>
 
@@ -367,6 +387,21 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 </div>
 </div></section>
 
+<section class="s" id="algo" style="padding-top:0"><div class="wrap algo">
+<div>
+<div class="eyebrow">Algo solutioning</div>
+<h2 class="display">Your logic. Our build.</h2>
+<p class="intro">We code, backtest, connect and monitor your trading rules in Python, AmiBroker (AFL) and Pine Script, linked to your broker's API with risk controls (max loss, position caps, kill switch). ZenQuant does not sell strategies, signals or tips; you own your logic.</p>
+<a class="btn btn-p" href="#algo-enquiry">Enquire about algo solutioning</a>
+</div>
+<ul class="algo-list">
+<li><b>Code</b><span>Python, AmiBroker (AFL), Pine Script</span></li>
+<li><b>Backtest</b><span>Your rules on historical data</span></li>
+<li><b>Connect</b><span>Your broker's API</span></li>
+<li><b>Monitor</b><span>Max loss, position caps, kill switch</span></li>
+</ul>
+</div></section>
+
 <section class="s" id="contact" style="padding-top:0"><div class="wrap">
 <div class="contact mark">
 <div style="flex:1 1 280px"><h2 class="display" style="color:var(--gold)">Zen in Mind. Quant in Action.</h2><p style="color:#fff">Interested in early access or a demo? Get in touch and we'll get back to you.</p>
@@ -383,6 +418,23 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
   <label>Message<textarea name="message" rows="3" required></textarea></label>
   <button class="btn" type="submit">Send message →</button>
   <p class="cstatus" id="cstatus" role="status"></p>
+</form>
+</div>
+<div class="aq" id="algo-enquiry" hidden>
+<div class="aq-head"><h3 class="display">Algo enquiry</h3><p>Tell us about the rules you want built. We reply by email or WhatsApp.</p></div>
+<form id="aform" novalidate>
+  <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="aq-grid">
+  <label>Name<input name="name" required autocomplete="name"></label>
+  <label>Email<input name="email" type="email" required autocomplete="email"></label>
+  <label>WhatsApp number<input name="whatsapp" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+91 98765 43210" pattern="\+?[0-9][0-9 ]{7,19}"></label>
+  <label>Platform<select name="platform" required><option value="">Choose one</option><option>Python</option><option>AmiBroker</option><option>Pine Script</option><option>Not sure</option></select></label>
+  <label class="full">Broker<input name="broker" required placeholder="e.g. Zerodha, Fyers, Interactive Brokers"></label>
+  <label class="full">Your strategy logic, in short<textarea name="logic" rows="4" required maxlength="2000" placeholder="Entry, exit, position size and stop rules in plain words. No passwords or API keys."></textarea></label>
+  </div>
+  <label class="aq-ok"><input type="checkbox" name="consent" value="yes" required><span>I agree to be contacted; ZenQuant provides technology services only, not investment advice.</span></label>
+  <button class="btn btn-p" type="submit">Send enquiry</button>
+  <p class="aq-status" id="astatus" role="status" aria-live="polite"></p>
 </form>
 </div>
 </div></section>
@@ -441,6 +493,32 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
   var mb=document.getElementById('menuBtn'),mn=document.getElementById('mnav');
   mb.addEventListener('click',function(){var o=mn.classList.toggle('open');mb.setAttribute('aria-expanded',o);mb.setAttribute('aria-label',o?'Close menu':'Open menu')});
   mn.addEventListener('click',function(e){if(e.target.tagName==='A'){mn.classList.remove('open');mb.setAttribute('aria-expanded','false')}});
+
+  // Algo enquiry: Formspree emails each enquiry; a Google Apps Script web app adds it to a Sheet.
+  // Paste the IDs below; the form stays hidden until at least one is set, so it never fails silently.
+  var ALGO_FORM={formspree:'',sheet:''}; // formspree: the form ID from formspree.io/f/<ID>; sheet: the Apps Script /exec URL
+  (function(){
+    var box=document.getElementById('algo-enquiry'),f=document.getElementById('aform'),st=document.getElementById('astatus');
+    var fsOk=/^[A-Za-z0-9]{6,12}$/.test(ALGO_FORM.formspree),shOk=/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(ALGO_FORM.sheet);
+    if(!fsOk&&!shOk){document.querySelectorAll('a[href="#algo-enquiry"]').forEach(function(a){a.href='#contact'});return}
+    box.hidden=false;
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      [].forEach.call(f.elements,function(el){if(el.willValidate)el.setAttribute('aria-invalid',!el.checkValidity())});
+      if(!f.checkValidity()){st.className='aq-status err';st.textContent='Please complete every field and tick the consent box.';var bad=f.querySelector(':invalid');if(bad)bad.focus();return}
+      if(f._gotcha.value)return;
+      var d=Object.fromEntries(new FormData(f));delete d._gotcha;
+      d._subject='Algo enquiry from zenquantllp.com';d.submitted=new Date().toISOString();
+      var b=f.querySelector('button');b.disabled=true;st.className='aq-status';st.textContent='Sending…';
+      var jobs=[];
+      if(fsOk)jobs.push(fetch('https://formspree.io/f/'+ALGO_FORM.formspree,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0}));
+      if(shOk){var sj=fetch(ALGO_FORM.sheet,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)});jobs.push(fsOk?sj.catch(function(){}):sj)}
+      Promise.all(jobs).then(function(){
+        box.innerHTML='<div class="aq-done" tabindex="-1"><h3 class="display">Thank you, '+esc(d.name.split(' ')[0])+'.</h3><p>We have your algo enquiry and will reply by email or WhatsApp. ZenQuant provides technology services only, not investment advice.</p></div>';
+        box.querySelector('.aq-done').focus();
+      },function(){st.className='aq-status err';st.textContent='That didn’t send. Please try again, or message us on Telegram.';b.disabled=false});
+    });
+  })();
 
   // Contact form -> Web3Forms (forwards to the inbox registered with the access key)
   var form=document.getElementById('cform'),status=document.getElementById('cstatus');
