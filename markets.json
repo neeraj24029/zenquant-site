@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-07T02:01+00:00",
+  "updated": "2026-12-07T21:20+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "status": "closed",
-      "open": 25677.65,
-      "close": 25698.9,
-      "prevClose": 25648.5,
-      "change": 50.4,
-      "changePct": 0.2,
+      "open": 25726.9,
+      "close": 25921.2,
+      "prevClose": 25698.9,
+      "change": 222.3,
+      "changePct": 0.87,
       "history": [
-        {
-          "d": "2026-11-03",
-          "c": 23810.85
-        },
         {
           "d": "2026-11-04",
           "c": 23960.6
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-04",
           "c": 25698.9
+        },
+        {
+          "d": "2026-12-07",
+          "c": 25921.2
         }
       ],
-      "monthPct": 7.93,
+      "monthPct": 8.18,
       "gainers": [
-        {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1438.8,
-          "changePct": 4.37
-        },
-        {
-          "symbol": "AXISBANK",
-          "name": "Axis Bank",
-          "close": 1443.0,
-          "changePct": 2.52
-        },
-        {
-          "symbol": "KOTAKBANK",
-          "name": "Kotak Mahindra Bank",
-          "close": 529.95,
-          "changePct": 2.44
-        },
         {
           "symbol": "TECHM",
           "name": "Tech Mahindra",
-          "close": 913.9,
-          "changePct": 2.0
+          "close": 963.05,
+          "changePct": 5.38
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1512.0,
+          "changePct": 5.09
         },
         {
           "symbol": "TCS",
           "name": "Tata Consultancy Services",
-          "close": 2546.0,
-          "changePct": 1.84
+          "close": 2664.6,
+          "changePct": 4.66
+        },
+        {
+          "symbol": "INFY",
+          "name": "Infosys",
+          "close": 1221.9,
+          "changePct": 4.32
+        },
+        {
+          "symbol": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "close": 1437.0,
+          "changePct": 3.86
         }
       ],
       "losers": [
         {
-          "symbol": "ULTRACEMCO",
-          "name": "UltraTech Cement",
-          "close": 11869.0,
-          "changePct": -2.9
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 522.4,
+          "changePct": -1.42
         },
         {
-          "symbol": "BAJFINANCE",
-          "name": "Bajaj Finance",
-          "close": 1060.5,
-          "changePct": -2.8
+          "symbol": "BSE",
+          "name": "BSE",
+          "close": 4078.9,
+          "changePct": -1.03
         },
         {
           "symbol": "TRENT",
           "name": "Trent",
-          "close": 3354.3,
-          "changePct": -2.63
+          "close": 3321.1,
+          "changePct": -0.99
         },
         {
-          "symbol": "BAJAJFINSV",
-          "name": "Bajaj Finserv",
-          "close": 1776.6,
-          "changePct": -2.28
+          "symbol": "ASIANPAINT",
+          "name": "Asian Paints",
+          "close": 2553.0,
+          "changePct": -0.9
         },
         {
-          "symbol": "MAXHEALTH",
-          "name": "Max Healthcare Institute",
-          "close": 1087.8,
-          "changePct": -2.0
+          "symbol": "ICICIBANK",
+          "name": "ICICI Bank",
+          "close": 1652.2,
+          "changePct": -0.65
         }
       ],
       "breadth": {
-        "up": 19,
-        "down": 31,
+        "up": 42,
+        "down": 8,
         "unchanged": 0,
         "total": 50
       },
@@ -402,46 +402,46 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Zee Business. . अगर आप ट्रेडर्स हैं तो ध्यान दें आज से CAS में एक और बदलाव CAS का नया नियम होगा लागू क्या होंगे आज से नए बदलाव? कैसे होगी F&O वाले शेयरों में ट्रेडिंग? #CAS #ClosingAuctionSession #SEB",
-        "source": "Facebook",
-        "url": "https://news.google.com/rss/articles/CBMiwwZBVV95cUxQS3lMSGlfV2FoR0hKQ0R4ZjVhZFRQc1RiOTJlSmJtYUtWc2o4ZzRjLWZ1dF9ycmprQkJZSGFsT3BhVE5BeHl1VFJ0MVQwdTh4V0wwZk8tTjM2RjAtYzZ4Z0F1VXVqN1M1emF3bDF2X2RYQW5pVWViVnQ1LVk4VW90aDRVTlZrTHpWeFViTlI1OE9XdllPMGVoSmthVm80Q3ZCZld2NjBUQlIwYzRsNHNnUUxHMGxiZzAtcGZRTHgtUmw4YVZYVk5OOWZFRnJrYkZCaGk4NzU4V1ZHb21oTUxUcjAxb1JiYld2Q3ctcHpwN3lpSUp4bEl2eDdCRnZvRmh2bWx3Yk1Kc01YUnZZNEVXdXdJQm9leDllU25KM3laMFh6MEo2MU1LN0ozWktPYndVNnJVV2cyQ21aWDZ4cmlYRTRMYTNZbUdmeW5JNnlrQ19jSld4Z2xic25WeUFVT1E3U2ZMTVJ1Q3hPOUpqc1VhYmJoelo4NDVSS2hNLUlNcEJheTVwQmNVUWFRVUdEVVcyMlEtWmpQTFhnUXNDN29WUUZhOHFQOUZXQkJOT3VQbVh0aDJ4NmVkYXNsajV1MzhENW4wMGYxa29Yd2h6R3pwdTZuNEdTekZyS1VIMENZX3BpS0xHR29LdklqTWNOeThhc1hGcC1PRHVQY0xqZXZtd2ZLMmZ3NDJWZHdPWmYxMXljaVdVN1Y2VVBVZFA5N2VlMXhMRWF2NGUxdXZfY1J0NGgxYXZNZ1JGSTFPZ3RfMUp3OGNmMW1aTGN3dHp5XzRPa1J4eVZaZWRjOG9HR2JHdy1UalpUXzBMX0NpNUZHREJSWks5MVRBVG1MNUVWRk9xU01oWW50VmVOS2E3bjg0a1ZqaFc4XzdjYTk0UDR2S2hHQzdLUWcxRERMdTlDOTYzVnhoMTRRczFYdEZjYWlhOFNTR1BwT2RDaWVsbFAyNjVLZEJhbHJJcWQ3TlNwRHVrNFJGSEcwZVU4RmJOdWx4aTFLYkFsaHp5Ykwwa2tMWXcwY0RqcDQ2QU1sTC1fX3g5ck55WGFuU2liNmNITWxfdHlqVk95VGU3YWxMV3N1Smx3UFRyWDRCUW5lWjlGbnZkSlhZ?oc=5",
-        "time": "2026-12-07T01:46+00:00"
+        "title": "Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally",
+        "source": "BW Businessworld",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGdOUEJFUmVVUWxUb2JORVZUR3dMRm5UNHp3b0Itbnl0dTRSTlV2X2Z6MXdiUTNtTGhUUHdRX2I0NjlycVdlNTNrd2tiTWhlLVZ5c09FSkZNNm9qVlo5OExNUDdHYlpjNTVGbXZVNGlyOC1TbU40RTZ2STBZTU5OYlJYSlp4RFMyWkdGSkRUTTczamltanJFbE5TUVE?oc=5",
+        "time": "2026-12-07T19:32+00:00"
       },
       {
-        "title": "Further gains for Dalal Street today? GIFT NIFTY futures signal gap-up open on Dec 7; key things that could move markets",
+        "title": "Form 25-NSE Meihua International Filed by: Nasdaq Stock Market LLC",
+        "source": "StreetInsider",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEtpRHhuMnVJUGctNFY3TTdZN1NyaWxGckZNZFNiNHZ6VmF0WFE5aGhvc3BieTRVTXdUVkRlanI0NS1jTWtFX1RVZGhnWHNLdy1VU3lNeFlFMEp6OHdoYkpBWWE3WWhrbFVqdlNsZ1pLYW1ydzI0TEdVVm9VRnZEbGY3cFEzOUd3c2QwS0xfdkh2Nlk5VU1xaDV5TUF6VmZPdlZ2QzdORXcyclp1aWhfcUtqa3lXTFE2V3NkNlBTU3BJUQ?oc=5",
+        "time": "2026-12-07T18:58+00:00"
+      },
+      {
+        "title": "LALITHAA JEWELLERY MART L Share Price",
         "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPa2N5Mk56QkRTWWhyS2dhSUcyOFhOTU9hd2lBR3E5U1pSMDNUckhGZUpRNlY1QkJ5Uk10VmY1UEpoUnAtSWp1MjQ5cWN2ZXBYX1ZNMjhoYzAwaEVGblNYR0dlQWtiWG9xX1N4WHFMM2lSTzdVYXZIUXVNNEhObGlJN2hfN0pKR0ctbndHZVZNeExtcUdoOXZBbVlmSmFFWFAyTzhNSzE5SkE0VjFfVGpLaWpiVmI2alpPZXk3NnRQSmJlQmxFR28wMXdzblJtc0RwWjlMbkthdkkyYXJRLVBGT2xGRHFjdG8zeWlFUzZNcmhlRTM5YWZmV1h6em1MX3llY3J0RHJKa3A?oc=5",
-        "time": "2026-12-07T01:40+00:00"
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
+        "time": "2026-12-07T18:41+00:00"
       },
       {
-        "title": "Stock Market Today: Gift Nifty, US Nonfarm Payrolls To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 7",
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOOGU0bzBBN0xrSC1NQjlIRWdxTE5ZeUE2bzNkQk9TQk5sTGtNZVlaZDc2ZG5nTXVRMnNYRWlZVm5EYTJpZ3hYX2RCQXE2aVR2dnJENC10VGZhOTdoSWx5RndxUGhkRkhiMnFyYkJfTmJ2a3RXRDExekhYSmFaZWZSN0lTMklwRWc1cXBNS1BNa243SDVQbVNMOV93R3ZNRmE0amZOOTdVZDVnR1ptVGp2bU1aUmFlMVRKSFd4M0owbE93dlZHN002NnV4bk9iUmNQNHR5cGFRLWs0WFRtOUlXcUl4ZkNYdVhpdjNKX0N3d20wQXFXbTBRMVJnZUR0Z9IBhgJBVV95cUxQLWZ3ZlkxVFZxZ2J1YkdPR05qQnJlYmFJcFhBR21aQVM2ODhiaFNWd1ZTcmJ5QUJnYWR0NTBscXBTUmVlSDlUblg2dEhWc0p5bHozSEQtdnJ2R1ZpRGYxRm01TFgwbFRDZ21mU2FLUjZXYXEwdUZPMkxveEtCOGFMaHJPdEV5X3ZoT2I1MzV6b0VHdFZTSmVCMldHTTBSVTlBa3J2bTZpV0d4eHBMZjJ0Ym9oZlZQak9NU1NlVXEydlFuSkFNX2E1UXB3M3FyQXJ5dTBNM1RueXJtUVBBOXJvUEM1RWhOLVEzTzFwUVJuRDliaEhPU2lfbFZnTVFTQ1NjMVBYbTNn?oc=5",
-        "time": "2026-12-07T01:32+00:00"
+        "title": "Basket of banking stocks jumps 224 pc in first trading at NSE",
+        "source": "Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkV4UUVNMWV5enBkSUJ3X3FITklFbkdkR05QY08yN19INURhQ1B3WkdpWU1fLURKbDF1ZWdmb0VJSDlzUnkyQTNfOXR2dDA3QkFOOFdqZE9qTXdrUnVNREdsYWxNczc5YnhWaXpsZmxTMDdzMXAwcG0xVlk4eUxpazRZYkpvcWdScnRqckRWM3pLUFJjeDVyNUMzaHdkUkQtS2U2LUFLLVphMTNSVUZrZHNMQW15dDh1Wkx4T0ZNa1Y0bHRPdS1hQm8xS2hIQQ?oc=5",
+        "time": "2026-12-07T18:30+00:00"
       },
       {
-        "title": "LIVE: GIFT Nifty signals cautious start; Kospi, Nikkei tank after opening higher",
-        "source": "The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVW1xdzFIV3lNVUZXaG1yUjMxUExDdG51am8wOFRBcWY4Ti1UMmlwRm1xeVlJU3FkWmt4RVB2NGZna0tyRzFXSWpqb3lLMTg3NjJTaFc1UjJqYWhGSWNYZTd6OWRYaTNpekI5VEYzVlgteW15cV9hV3RJLUlHQm84ZktRRWdJeGhscER2NVRJSmFFMVZWWHdhS2xLRjdLWkFHQTRDQW5UUVB6NUxTTzdDLVctQ1J4QktmaFRIMGNsS2tzbzlmRktkdjJYY2d5QlpnQVVIdVRxOENtaHBJMnBRSjVCN1c2M3Vzbi1MYU5ydm9WZFN0NDZGMmtnb2FFelRTU2VOT3hQYnHSAY8CQVVfeXFMUEhuTzFIZjkwZm9oT2RMUjFjT2pRZ2VLOXFUNG9FdHUtci1sQldVUjJCeFlSOGlBMWo0TVJsWlo3ZWpwTElhV3pNMTNvTXpvT2FTakRTdDRsN2hfdHdDVXBLdVdlR2cwRFcxR3pzeW1KTDhTenh4V2JOeDhiQmw0ZUVlZFNVb2FBU2Y1VUgtOGZZdU5DQUZuMGZIZGZSRHNFUWtTMkRSZDA3TktCRTFuTVUwdktsOGFvcFpOWlYxaVczMzJSeWZYTm8xSW9IdHRFZklGVkRnNnFodkU0aWxSN00zOXMzZkg2bWhYYThlSWFSNC04VHFpTWk2TExPcDdnY1VhVEtWNmpPNXZQX2hPOA?oc=5",
-        "time": "2026-12-07T01:32+00:00"
+        "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome",
+        "source": "DD News",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
+        "time": "2026-12-07T18:08+00:00"
       },
       {
-        "title": "5 Nifty 50 Stocks Trading Above Their 50 EMA to Keep on Your Radar",
-        "source": "Trade Brains",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWGE2eXpXZTQxWVQyMkpwZm01bW1Uc2RnQWQ0ZzZDV2dxVHpYR0lYX01udnUwY2hKYnNST0J0aWM0VlNzcHIyZDJHbkdHNnNGYjg0YS1EWmxuWEhyd0VfdXVKX3JuaF9HUmptYjVLSUpDRG41VjdKaHlYX1RBbU9GMFRjSFM1ZUxmaEtEMWwzT0hoSTVCa1dzNlJDOF9HSEU3TUg3NG1Ddm0tUmRmZ2RPTmJjbw?oc=5",
-        "time": "2026-12-07T01:30+00:00"
-      },
-      {
-        "title": "AI catalysts index: NSE has launched this index; know details of this new theme, top shares",
-        "source": "News9live",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFRxUWViMG01V3ZVV1BQWGx6WTFTSTdMNk9lWWtHMGtnSEx6SHM1R1FidE9tWHVkblViaURKZ0p2Qm5yMVQwRE1ucHd4SGxtWUVJUVJnWGlWSXZCNVdFYTJMZWR5U2U1OWFnMnYydnZMbkJWM2dnVnV1S1hvZkVFVENYeGZUY1J3a21tdm5uSFV4N1dubDBldTA3NnJqVHR6d1dWTUI1NXpZeEQ2QmpLMHQ4STdST3ZMVkVFODg4T2NIWGtzSmNDc2hKQjJHMGdXWlItWDR30gHbAUFVX3lxTE9pWFk4SG82LTVPZy12ODVCTHVFU2dvbDJubnV0d2xfUWZ2QVB6dWU3UG1YQ2Zhc3dwa3pkYjY5cjVaZWJTTm5zZUpmRC1GMU9tcVJlOGpuZ3ZDZl9Gei1fZ1FObF81a1ozYzNEWVBlbHQxeEZNS3c4Q2xtN2ZOREVaN1dtYk9xYnI2cGdONW1YaFhhRnJpU1l2U2VSY0E2N2N4eElRdWVzNTE1bzRqYXJUZXBNdUNsUzBHMWNsTE5KcEkzaDlVaV9RVW9tME9XSG8tbkswZFc2UF9DVQ?oc=5",
-        "time": "2026-12-07T01:25+00:00"
+        "title": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
+        "time": "2026-12-07T17:19+00:00"
       }
     ]
   },
   "short": {
-    "id": "l_t1NiTBy9o",
-    "title": "Why bank stocks ROSE after RBI's rate hike | Lesson #4",
-    "published": "2026-12-04"
+    "id": "ywp0Lb9Ewgo",
+    "title": "45 Stocks Screened, Only 2 Passed: My SIP Filter",
+    "published": "2026-12-07"
   }
 }
