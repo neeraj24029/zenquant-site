@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T21:20+00:00",
+  "updated": "2026-12-08T05:46+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -203,18 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "status": "closed",
-      "open": 27119.58,
-      "close": 26895.39,
-      "prevClose": 27610.99,
-      "change": -715.6,
-      "changePct": -2.59,
+      "open": 26565.42,
+      "close": 26454.18,
+      "prevClose": 26895.39,
+      "change": -441.21,
+      "changePct": -1.64,
       "history": [
-        {
-          "d": "2026-11-04",
-          "c": 28437.17
-        },
         {
           "d": "2026-11-05",
           "c": 26629.81
@@ -298,78 +294,82 @@
         {
           "d": "2026-12-04",
           "c": 26895.39
+        },
+        {
+          "d": "2026-12-07",
+          "c": 26454.18
         }
       ],
-      "monthPct": -5.42,
+      "monthPct": -0.66,
       "gainers": [
-        {
-          "symbol": "FTNT",
-          "name": "Fortinet, Inc.",
-          "close": 177.74,
-          "changePct": 8.0
-        },
-        {
-          "symbol": "CPRT",
-          "name": "Copart, Inc. (DE)",
-          "close": 28.6,
-          "changePct": 2.99
-        },
-        {
-          "symbol": "VRTX",
-          "name": "Vertex Pharmaceuticals Incorporated",
-          "close": 547.34,
-          "changePct": 2.74
-        },
-        {
-          "symbol": "MRNA",
-          "name": "Moderna, Inc.",
-          "close": 252.45,
-          "changePct": 2.64
-        },
-        {
-          "symbol": "TRI",
-          "name": "Thomson Reuters Corporation Common Shares",
-          "close": 110.27,
-          "changePct": 2.61
-        }
-      ],
-      "losers": [
         {
           "symbol": "CRWV",
           "name": "CoreWeave, Inc.",
-          "close": 46.4588,
-          "changePct": -14.94
+          "close": 47.44,
+          "changePct": 4.89
         },
         {
           "symbol": "NBIS",
           "name": "Nebius Group N.V.",
-          "close": 98.7383,
-          "changePct": -14.03
+          "close": 97.7325,
+          "changePct": 4.29
+        },
+        {
+          "symbol": "ALAB",
+          "name": "Astera Labs, Inc.",
+          "close": 194.12,
+          "changePct": 4.02
+        },
+        {
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices, Inc.",
+          "close": 443.5,
+          "changePct": 3.45
+        },
+        {
+          "symbol": "LITE",
+          "name": "Lumentum Holdings Inc.",
+          "close": 570.77,
+          "changePct": 3.35
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "CPRT",
+          "name": "Copart, Inc. (DE)",
+          "close": 28.01,
+          "changePct": -2.1
+        },
+        {
+          "symbol": "AEP",
+          "name": "American Electric Power Company, Inc.",
+          "close": 127.01,
+          "changePct": -1.05
+        },
+        {
+          "symbol": "CSX",
+          "name": "CSX Corporation",
+          "close": 51.17,
+          "changePct": -0.99
         },
         {
           "symbol": "MSTR",
           "name": "Strategy Inc",
-          "close": 61.0584,
-          "changePct": -13.95
+          "close": 64.507,
+          "changePct": -0.87
         },
         {
-          "symbol": "ARM",
-          "name": "Arm Holdings plc",
-          "close": 158.36,
-          "changePct": -11.84
-        },
-        {
-          "symbol": "NVDA",
-          "name": "NVIDIA Corporation",
-          "close": 133.6251,
-          "changePct": -11.25
+          "symbol": "MDLZ",
+          "name": "Mondelez International, Inc.",
+          "close": 65.93,
+          "changePct": -0.71
         }
       ],
       "breadth": {
-        "up": 33,
-        "down": 68,
+        "up": 55,
+        "down": 45,
         "unchanged": 0,
-        "total": 101
+        "total": 100
       },
       "region": "US",
       "ends": {
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-07",
+  "complete": "2026-12-08",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally",
-        "source": "BW Businessworld",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeGdOUEJFUmVVUWxUb2JORVZUR3dMRm5UNHp3b0Itbnl0dTRSTlV2X2Z6MXdiUTNtTGhUUHdRX2I0NjlycVdlNTNrd2tiTWhlLVZ5c09FSkZNNm9qVlo5OExNUDdHYlpjNTVGbXZVNGlyOC1TbU40RTZ2STBZTU5OYlJYSlp4RFMyWkdGSkRUTTczamltanJFbE5TUVE?oc=5",
-        "time": "2026-12-07T19:32+00:00"
+        "title": "Bank stocks shine: ICICI Bank hits new peak; BoI, Maha Bank at 52-wk highs",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNZ0w4WmY1Qm5aZ1U2dnpVb2pMZmtvcGtUZXQ2U05YcmFFdmF4OGJCUTZnZmZsUDNKWU9CbFM4RkpzNGZGTDBPM0VTM1VkTXNMdHpGQzlZU3FIb0FyN1RWdks3R25INmljYURwT1JubmFDckZteVhvRlduZWdfQkY4ck9Yck9pUTM2SlN3UHlxQnVNQk9hQnJnREZTM25rbFNuRmF2OVU1OERPRFY2c0NBVVVoQnFtUS0xMzB4MllmTW9vYTBWVUlsdndTN1ZDSzYwalcxNw?oc=5",
+        "time": "2026-12-08T05:22+00:00"
       },
       {
-        "title": "Form 25-NSE Meihua International Filed by: Nasdaq Stock Market LLC",
-        "source": "StreetInsider",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWEtpRHhuMnVJUGctNFY3TTdZN1NyaWxGckZNZFNiNHZ6VmF0WFE5aGhvc3BieTRVTXdUVkRlanI0NS1jTWtFX1RVZGhnWHNLdy1VU3lNeFlFMEp6OHdoYkpBWWE3WWhrbFVqdlNsZ1pLYW1ydzI0TEdVVm9VRnZEbGY3cFEzOUd3c2QwS0xfdkh2Nlk5VU1xaDV5TUF6VmZPdlZ2QzdORXcyclp1aWhfcUtqa3lXTFE2V3NkNlBTU3BJUQ?oc=5",
-        "time": "2026-12-07T18:58+00:00"
+        "title": "Sensex Jumps 600 Points, Nifty 50 Trades Above 26,000 as Asian Paints Gains 3.27 Per Cent",
+        "source": "Dalal Street Investment Journal",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWC1qc3ZlZy1MMlRKQThVcFA3N3E3RHRmeDZ1MjBPY3ljNzB3MDlINmF0RHRaZ0lFcWhxTmxLWG02WWhhQ1VxZHhlZUtFdk1icDVMSjJVOXU3MlFOSGF1UjJmeEY2V3NrY3Flb2lLclVCanZVcUh1Q0FlSzc3eEthWE9aenFZVjM5dW5wVkRCenNlWXlrTnNjdDZrZ1I1SWFoYUpaY2NJYWFiRXZRR252UXJsLWVHMk1lT250VF9EQkZ1eDRJU0J0S1B2bVNiQldI?oc=5",
+        "time": "2026-12-08T05:20+00:00"
       },
       {
-        "title": "LALITHAA JEWELLERY MART L Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoOHdCMlVvaURHMXJ4c2hkbnBTRGttQjByX056NDFPZER4Z1FNVDhUSTlZeXA1WHBEajYtRzVCMHdCTTVYbmlyNkFuYnFqdzBxUE9rZnBuUVdJdloyVGFtYU4ydlk2LXpJNnFFbzVuWHU4dw?oc=5",
-        "time": "2026-12-07T18:41+00:00"
+        "title": "Stock Market Today: Sensex, Nifty Trade Higher",
+        "source": "HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQVViMUNEeS1ST0RtdmFvdlJjUHNLNjZOMkxhaFVhamdOckZfbmdmV3BfTjRKZHg4dm1rYVhwdWtiVFk2Zlh6eG9XR3NTbHdwN3Y3cFRsWEQ5RGR2UEh0eHRnekU3Wjg3RW16czRGTVQtVHFwYXVYN3pHcDNQdlJQSVhHTFZNMWtyeG9kV09FalQ5YlROU2lUbVZROWp2SjNQcjAzSEdNV0tPbm41WU10cV9zZmx4ejlHMDkxeEVacktXT3h6SzQ0aW5xS1liMVp2UUVKS0wzTVZfaDhaMVloSGhOd1RBYXJDc0JFZ2EyTG8?oc=5",
+        "time": "2026-12-08T05:12+00:00"
       },
       {
-        "title": "Basket of banking stocks jumps 224 pc in first trading at NSE",
-        "source": "Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWkV4UUVNMWV5enBkSUJ3X3FITklFbkdkR05QY08yN19INURhQ1B3WkdpWU1fLURKbDF1ZWdmb0VJSDlzUnkyQTNfOXR2dDA3QkFOOFdqZE9qTXdrUnVNREdsYWxNczc5YnhWaXpsZmxTMDdzMXAwcG0xVlk4eUxpazRZYkpvcWdScnRqckRWM3pLUFJjeDVyNUMzaHdkUkQtS2U2LUFLLVphMTNSVUZrZHNMQW15dDh1Wkx4T0ZNa1Y0bHRPdS1hQm8xS2hIQQ?oc=5",
-        "time": "2026-12-07T18:30+00:00"
+        "title": "Matangi Rubber makes muted debut on bourses, lists at IPO price of ₹172 on NSE",
+        "source": "BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPLVBuMUlzMVFOM1FPb2xITS1uU0x0blBoZEFJWXNkaHNpWjlBRGFPdjBqakJRX2RSc3BlWGc1TzFaaXl1RmlUQ3BSUl9wZWFMODkydUdrUjNJcHd4dWc3aDBiMzZlN05mQms1aE1pQnlmcHNRRnhtV2ctaldzdmFacm9mWTMzSFpOVW96RXQ3V0IyNXhwMzBMb2xidzVreFE5TmU0QUcxVGZqazVHenp1ZFBLVDFOdklMUEw0d1A3dk04TWo5dHR4aXpNTVNQdFpTQ0swVGEzRjPSAd8BQVVfeXFMT2JKcXJkYkFSbUw4al9qQi1jdy1NSTVBUjdoMFpQSU50UFF3RHFrRHlqNzBNWG95SzRrQnM4WW1QX3pRUWx1Y0gwano1bWVqb20wRVZOZUFMb0tfY283UjlxNlpwSHdyamF0UDR5dGhWNy1iVHd6bDBFUXNSX2x4X1JYVmJZNGFHbGVXMzlxb19LVl9EWDdLRkM3QURyb2NTTkpxc3JUNDJZRmU3aW1RcEdKQ2VkbWZiN2xOYjUyRjFoOVVXc05ocEZVNnVCVzM5c2Z1bmxnSjlGQjBuLXRMMA?oc=5",
+        "time": "2026-12-08T04:59+00:00"
       },
       {
-        "title": "Sensex, Nifty trade flat in early deals ahead of RBI MPC outcome",
-        "source": "DD News",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDZxTmt4NGdMZTU1WGRKN0dBNHpSNU9CUDNtb2lOcEhwbDJXWTJITmV6NGZmdXRGajJsdHBjVnhCbFVGUWZfUjZUOE1mcGlFMjMtUTcwNFpDRlI2VnoxYXhsY2ZESGZTVmxYbHVnWGdNUXJfRVJ2VXFGNzNBTmkxbHVlYlRYU3FDaUp5Y21neTZJREE?oc=5",
-        "time": "2026-12-07T18:08+00:00"
+        "title": "Bharat Electronics shares lead Nifty 50 losses on Tuesday - Here is the key trigger why",
+        "source": "CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNelJyZEg2V2hZOVpVeXZoTTRQUzRkNWY3QXZYZlBmcUxyb3VNblNaVWlrUzJqdTBvR0liaDhxbnhEN2l4YnBjLU1lTjR3cUpsaXlFbklzMld4QVZfaHg2bDljMU1LMjRha3pLb3AyMlEtOEpxVTZja0VBaHBDLVYzZFFlT1hvOV9BZHpMeEsyNG9nMmJFcWoySnBlWTdFWjlnTU93S3BEZXMxTGg1WnJoU1R1V3BFZkNIRl9qS18wNVBELTZnUGhDdDF0Z9IB0AFBVV95cUxNTnV6eWI4aVRKSm5tQWlnTDN3SmFqWVB5SUpDNmRSZ0k3UWJkQnlLZFBnTTNFQTR6NE14VDVnc0cwSjlYd3V3OXVHYnBKUEhUQ2lSdjdIVjI1SkFoX180NTBuY05YZEdNNno3RUJOVkVYU3d3NVN5YjFYb3VZRGRKSWdyUUUzQjVSOTdtdDk1RVZQU3BZYWZuRWpMYlZuVmJEUVNObzFkU1JTNjQwVW9OV2dVOGRTSloxVnFrekwyOHJjNm13TmpRdzZ2Y2dwb09j?oc=5",
+        "time": "2026-12-08T04:59+00:00"
       },
       {
-        "title": "TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas",
-        "source": "Moneycontrol.com",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONElITjVnYUxNRnFoWE1OSHVmVzY0MmpHbWN6RlN5RngwQTBTQkR6T3BVRk91M2tjaVhfUXZOTmFSdjVLQzNhSXkzQ3hjUmwzbUprajFDYW1idVNjekVPWFJEV0ZOWDAzMS04RF9NV1FObjJjRHU5bWh5bThuTExRdjFDR19oQVdrbHcyRzh3cTJjSzNVVmdSRVNCUUhOWkRYc2NJd3FzTzRFLWh6dGc?oc=5",
-        "time": "2026-12-07T17:19+00:00"
+        "title": "Sensex, Nifty rise for third straight day on firm Asian market cues, lower crude oil prices",
+        "source": "The New Indian Express",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNenJlclRDZEVkNXhyLUhyRVRpRk5FUDhaVG5UbFJ2R0UwdFVUUEZ6Y1VvRlVsVTg0S2szVUd4eGNJc2JISENuSWJWRm9pS09tSlhqSERscUtRNFFYVDhzTzJOakdTRGFZekl2bVA0UmVpN01YaW1PSHRrWXY5VDFBMEZocENmU3Rpa2prcUkyZGdPOGRnb3FvQzR6bEZVRTB6X2NGX1hfb0g5LXJCV2IxT1MydVYyQy1ILUZwNTMydWZ6MWt6Y1NINnZNd1pCNnNHekpxUUs4dU52SDDSAegBQVVfeXFMTkRtaXBCNnphSlVCd1RJVW5fdEpPWkczWnRtejNzcW1yLXlQQ2x3NVQtZV9xbERmdmZ1MFRDQVZqVHE0TklRaFNZRm55Q0VFZzB4Y2F6SjJnVVZxR1pSSFZIV21hTzQ5Ql9LVHYxcTlPbV9aZUtOMkp1bXRINkRXSVV4SEotQTFhQ0IxdHFuSThiYjVGdEZUMjZITVdSby1GMWh6NmdBb3Y4Vms3OGgyekowaEVKM01LZFlyd3pCdmFaY3RwcThGekxwWWc5d01BNEpnRmpYUURjdFRCQ3F5dGY2QkpVU1ZyNw?oc=5",
+        "time": "2026-12-08T04:50+00:00"
       }
     ]
   },
