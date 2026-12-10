@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-09T02:54+00:00",
+  "updated": "2026-12-10T07:06+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "status": "closed",
-      "open": 25885.15,
-      "close": 25935.35,
-      "prevClose": 25921.2,
-      "change": 14.15,
-      "changePct": 0.05,
+      "open": 25937.9,
+      "close": 25963.35,
+      "prevClose": 25935.35,
+      "change": 28.0,
+      "changePct": 0.11,
       "history": [
-        {
-          "d": "2026-11-05",
-          "c": 24536.6
-        },
         {
           "d": "2026-11-06",
           "c": 25030.35
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-08",
           "c": 25935.35
+        },
+        {
+          "d": "2026-12-09",
+          "c": 25963.35
         }
       ],
-      "monthPct": 5.7,
+      "monthPct": 3.73,
       "gainers": [
         {
-          "symbol": "TITAN",
-          "name": "Titan Company",
-          "close": 4828.7,
-          "changePct": 3.43
+          "symbol": "ETERNAL",
+          "name": "Eternal",
+          "close": 402.35,
+          "changePct": 6.05
         },
         {
           "symbol": "HCLTECH",
           "name": "HCL Technologies",
-          "close": 1555.0,
-          "changePct": 2.84
+          "close": 1604.6,
+          "changePct": 3.19
         },
         {
-          "symbol": "ULTRACEMCO",
-          "name": "UltraTech Cement",
-          "close": 12307.0,
-          "changePct": 1.96
+          "symbol": "POWERGRID",
+          "name": "Power Grid Corporation of India",
+          "close": 269.0,
+          "changePct": 2.44
         },
         {
-          "symbol": "BAJAJFINSV",
-          "name": "Bajaj Finserv",
-          "close": 1834.3,
-          "changePct": 1.95
+          "symbol": "INFY",
+          "name": "Infosys",
+          "close": 1252.8,
+          "changePct": 1.94
         },
         {
-          "symbol": "TATASTEEL",
-          "name": "Tata Steel",
-          "close": 165.6,
-          "changePct": 1.91
+          "symbol": "BSE",
+          "name": "BSE",
+          "close": 4114.5,
+          "changePct": 1.64
         }
       ],
       "losers": [
         {
-          "symbol": "BEL",
-          "name": "Bharat Electronics",
-          "close": 409.25,
-          "changePct": -2.77
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises",
+          "close": 2514.0,
+          "changePct": -2.06
+        },
+        {
+          "symbol": "ONGC",
+          "name": "Oil & Natural Gas Corporation",
+          "close": 221.59,
+          "changePct": -1.52
         },
         {
           "symbol": "NTPC",
           "name": "NTPC",
-          "close": 322.5,
-          "changePct": -1.9
+          "close": 317.8,
+          "changePct": -1.46
         },
         {
-          "symbol": "AXISBANK",
-          "name": "Axis Bank",
-          "close": 1427.0,
-          "changePct": -1.86
+          "symbol": "TITAN",
+          "name": "Titan Company",
+          "close": 4765.8,
+          "changePct": -1.3
         },
         {
-          "symbol": "ADANIENT",
-          "name": "Adani Enterprises",
-          "close": 2566.8,
-          "changePct": -1.8
-        },
-        {
-          "symbol": "MAXHEALTH",
-          "name": "Max Healthcare Institute",
-          "close": 1072.2,
-          "changePct": -1.52
+          "symbol": "TATASTEEL",
+          "name": "Tata Steel",
+          "close": 163.75,
+          "changePct": -1.12
         }
       ],
       "breadth": {
-        "up": 28,
-        "down": 22,
+        "up": 20,
+        "down": 30,
         "unchanged": 0,
         "total": 50
       },
@@ -203,18 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "status": "closed",
-      "open": null,
-      "close": 26691.38,
-      "prevClose": 26454.18,
-      "change": 237.2,
-      "changePct": 0.9,
+      "open": 26573.71,
+      "close": 26852.44,
+      "prevClose": 26691.38,
+      "change": 161.06,
+      "changePct": 0.6,
       "history": [
-        {
-          "d": "2026-11-06",
-          "c": 26989.99
-        },
         {
           "d": "2026-11-09",
           "c": 27907.62
@@ -298,78 +294,82 @@
         {
           "d": "2026-12-08",
           "c": 26691.38
-        }
-      ],
-      "monthPct": -1.11,
-      "gainers": [
-        {
-          "symbol": "SNPS",
-          "name": "Synopsys, Inc.",
-          "close": 444.01,
-          "changePct": 5.76
         },
         {
-          "symbol": "IDXX",
-          "name": "IDEXX Laboratories, Inc.",
-          "close": 725.2515,
-          "changePct": 0.96
+          "d": "2026-12-09",
+          "c": 26852.44
+        }
+      ],
+      "monthPct": -3.78,
+      "gainers": [
+        {
+          "symbol": "FAST",
+          "name": "Fastenal Company",
+          "close": 61.0495,
+          "changePct": 14.24
+        },
+        {
+          "symbol": "ODFL",
+          "name": "Old Dominion Freight Line, Inc.",
+          "close": 201.6502,
+          "changePct": 13.84
         },
         {
           "symbol": "ROST",
           "name": "Ross Stores, Inc.",
-          "close": 195.3992,
-          "changePct": 0.37
+          "close": 199.6882,
+          "changePct": 2.41
         },
         {
-          "symbol": "CMCSA",
-          "name": "Comcast Corporation",
-          "close": 27.38,
-          "changePct": 0.26
+          "symbol": "AVGO",
+          "name": "Broadcom Inc.",
+          "close": 323.6,
+          "changePct": 2.29
         },
         {
-          "symbol": "ADP",
-          "name": "Automatic Data Processing, Inc.",
-          "close": 322.46,
-          "changePct": 0.23
+          "symbol": "SHOP",
+          "name": "Shopify Inc.",
+          "close": 156.573,
+          "changePct": 1.62
         }
       ],
       "losers": [
         {
-          "symbol": "ASML",
-          "name": "ASML Holding N.V. New York Registry Shares",
-          "close": 1290.0,
-          "changePct": -2.98
+          "symbol": "ADBE",
+          "name": "Adobe Inc.",
+          "close": 197.82,
+          "changePct": -4.94
         },
         {
-          "symbol": "SNDK",
-          "name": "Sandisk Corporation",
-          "close": 87.18,
-          "changePct": -2.7
+          "symbol": "MSTR",
+          "name": "Strategy Inc",
+          "close": 67.5419,
+          "changePct": -3.65
         },
         {
-          "symbol": "LRCX",
-          "name": "Lam Research Corporation",
-          "close": 184.29,
-          "changePct": -2.47
-        },
-        {
-          "symbol": "TER",
-          "name": "Teradyne, Inc.",
-          "close": 216.0,
-          "changePct": -2.46
+          "symbol": "MCHP",
+          "name": "Microchip Technology Incorporated",
+          "close": 59.08,
+          "changePct": -3.0
         },
         {
           "symbol": "STX",
           "name": "Seagate Technology Holdings PLC",
-          "close": 501.82,
-          "changePct": -2.33
+          "close": 524.0,
+          "changePct": -2.59
+        },
+        {
+          "symbol": "WDC",
+          "name": "Western Digital Corporation",
+          "close": 307.2,
+          "changePct": -2.51
         }
       ],
       "breadth": {
-        "up": 9,
-        "down": 88,
+        "up": 15,
+        "down": 86,
         "unchanged": 0,
-        "total": 97
+        "total": 101
       },
       "region": "US",
       "ends": {
@@ -397,51 +397,51 @@
       }
     }
   ],
-  "complete": "2026-12-09",
+  "complete": "2026-12-10",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Trade Setup for Today: GIFT Nifty Signals Gap-Up Amid Wall Street Rally and DII Buying as of December 9, 2026",
-        "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPWl90S2M2eWwycTNRWm9NVUhTcC1oVEhheGxXdE9qNkEzZDNTT1d6eER4QVppZzFaaTA1dzJlTDhUMG9GVWJHT2xrckpvanEtQUEycE9Del9BaEtwS1lySjJIRmVEc0RNNVkwbURHRTdaRUN4TU5mM1JiRmdjcEtIUTlZTDk5dWV2R3ZvZmE4NmFIVElsTjNfUXd0eU51SXZWTHdJb3VpZHpkYlVVcWhTWUppOXctZmY3NWpRU0dVWDBUQ1NxRFhHOWdhU0pVRVhTOTVKdEE0cVB0WE1nVTk3cUNpdmo4Z2JCaHlxLXpGTlRzYmc5NWdZaU1SZGNmYlVF?oc=5",
-        "time": "2026-12-09T02:35+00:00"
+        "title": "Stock Market Holidays 2027: NSE, BSE and MCX List",
+        "source": "Alice Blue",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdmpLU3p4cElXOW5CUUUtZXNVTXgxUnVhWjBrVk93N0J0Nksyckhmb2RyamVxV0pud2dHUjdyS1czWV9xV0dIM19MenlhcGw4WU1YSjA0aUItMTFlTmpYSHo3VWk?oc=5",
+        "time": "2026-12-10T06:56+00:00"
       },
       {
-        "title": "TMC Transformers IPO allotment status: How to check online on NSE, BSE and MUFG Intime India; listing date, time revealed",
+        "title": "NSE market capitalisation crosses Rs 6 lakh crore, shares surge over 40% in two months",
+        "source": "bfsi.economictimes.indiatimes.com",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQk1PQjQ2TG1HU3ZUTUo1YlQtRl9tSmg4bE5QamNHdVBYS1BsXzBlOGo2a254eWVGbE5kbFFtUVJBYXlldHZSS0ZjdGZRcGZxZG1XVTNueldQWFdNX2I1ZzNlcFUyYUo2OFRZajE0aDUxY2h4ZXRZd09rVGpHQWU1SGFDY0tzN1pTaXJtQ3FDdkFzdkVKdmNHemtzaFB4N3NWTWpZdy1rY0lKTHZrX1RnZVhMaWgybXo0UTk2MWczVmx6cHpSYjFESXRhSEsxdVY5aVNsZWZfd2Fydko5VUHSAeMBQVVfeXFMTVJxMWotVUhsbUNzVXFDdjZLd05PLVctTDl6NHY4dVlWRHNVRy1zaUwydXoyREFUUWNzTHVsVU5XSjRQMGZNUklHUGxQTnFCeE0yQWVwR2taWGJKRmowN0ZsUURRRzBCYTN0LVNYM1dyY0NkNU00TVhySnQ2TDRaRzdhTnIwa3NpWVZlWmZfYUtPZ21uVm5FYmtzVmdtZHpZb2E5bWl5V2V2NEpkLTdkaEJRbHZwZ3puaFR6Q0lPUVV5ZlBQS3V6bEI0ZVBwT3RWckJtYWNPbWpYdXRRYnV2Zlp2SWc?oc=5",
+        "time": "2026-12-10T06:48+00:00"
+      },
+      {
+        "title": "NSE share price hits record high, m-cap surpasses ₹6 lakh crore; further growth potential ahead?",
         "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOT2ZyVlppNDJhVlRQVTJ2ZkVLcGZNSl92dkZpSmVOSG1IeXF0NHJ2dkN2c2V6Q2FoS1BtMEJpTVROb0ZoQ0xJWVJNT0lCbVhORGRfeVRSeENvQ0liRVduRFh6N1VtY0Z1VUFqWmFfZ3VRS2lUSHFfSVZPNXJoUF9iYmRLWFJoZE5PbDlBa2ZEQUV0YXVXeFRxSXN4aG1DY1MxZWFQejVjZUgtcFplNUVua2cxbFNpOHFucDczSV85bENHcTF4UDRkZnhjRU1QM3J4cUtMRmd6V2k5TWhSQlFQcksyUTYtZzRSc1JRcl81dUhheW9kYll2TXBEeDlaNlN5NEdz?oc=5",
-        "time": "2026-12-09T02:29+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE9Rem02SjlDTzFhbV8teENnd1RyNU5OelhLZXlQZUdvZ0hVV2gtT3pHSE9tQU5CajVqNkx3SlJRcUxSZHBGMDBuVHp5ajhKLWlRSVRya29WaFhHWF91YW02VVNKWnlzX0REengzYnlXSEFJdDBCYXdPZ0YtV183b2l1aXVISUwzc2RzLVpzeDZucU5FM3Rvc0hKZnkzVDY3anF4dFNfZTFpNElIWDRPek5OMHA0Ql9abUh6OS1BM2ZZUVlvU3lpZUcxSHh0Q0tHOGQ0NWx1eUtWYm0zNnREV01Ld2tLdw?oc=5",
+        "time": "2026-12-10T06:48+00:00"
       },
       {
-        "title": "Stock Market LIVE: GIFT Nifty signals muted open; Asia markets decline ahead of US FOMC meet outcome",
+        "title": "Direct Reits or mutual funds: Compare income, taxes, costs and exit options",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNc2RQMFNJZW9vallfa2RxLXNBNTQ0UlFuQU56OWpEVE9GR0lyMnZvdXJfWUtYUk9WRklQeXN0eXluRzM2WFgzZGtDWmNSb0hfVVU4R2Z5amx4YXoyRkU5WEdsWktEbzViNFQtNFRldjRFWFVnc1RTNHkxeHJQenp6Si1wRld6STdFajNrNmxuWnhTOXZ4WkE5Z0hqdXhMTzB1cnJsXzJLNE1pcVEtYVM4RWM1ZURRcnNvc0lmQ0JkMGlsdzZSWUV2aGd5TFlOMGd4VHFwTmNLWk1sVnl6T1dVQmpQMGhvU3NTM3NhME8wNmMtTkthTmVZX3FRY3FFellfMEhtRkJCSmZYYnZO0gGSAkFVX3lxTFBiMldxb1lLYjF3a3FabEpjdERzeTdGUnNrUmllbjJwQ1FrU1pnb1UzN0k1d2s3SUtITDhJc2xVTXFzMFpDZXJVZjNUaWZ3ZkQyMnVDYUhRWjNsR3BOcWt6T1kxVWlqRHprTElWYU9GLVREZnhTdGF2YVVsX3hLc2tOTWRVRGdvZF95SFgtUXdJYVZnUGJYVEN1RVgxWk9ZUjhXX3VISVQtcEUtT0JqU29Qb3pjY2t0Z2E4UVB5V3dzNzNFNEZSbmgtNXB0Zlo1WnRTR0VDdFJkNm45dmNCSWprSVVmMllveEJNYkcwWUNWUXFtWW9BcE1SSy1OQ285d3g0Yl9xR1F3cWdPNmdVZU1aTnc?oc=5",
-        "time": "2026-12-09T02:26+00:00"
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSnhocllIMl90T1VmZ3RjS3Y0dnU2MkhWbERMZFNMRGQwWVhWbE0yN1hHbEZzdHJYV2pWTWhWazJTNllFOE93cWk0OGVlbmhmQnBtbXBfeWsyZXY1N21mZHlTMUg2Z3pJSlF6RHIta0I3T1hVZGdTa1E3QmdhU3BiLUFfLVpGRVNmMmxWZU10c2lFNU9tN3UyZEV2dDVKVjlIMEVScDZYcmFUNmUteGgtMTBhdl9RSDB1RHFuTmtmLTE1MDlCb1VPYnctOVHSAdIBQVVfeXFMTzhQMXRxWHNUOVNBSnJJU0NKNzNVUGhBRWktQVJ5X2FOWlJFcWEzb0w1NkI3UEcwcHh5c1VBNUlXMGNpaDR6MEl6LS1RNWl0bkI3MWNTSzQ4WlBBVjgwbHd4S1Q4OGxWbTlVcW9TdldYTDJnTUNid2ZHSVZQdDQ3azhhdmVVaEN1Z0NzQ2xPeVNJUmpycDNYQ3c3ZVltc0FuWjBlOW1MeDdpMW1kMWZudkJtX2xEZFZCX0Jzd2NFVTJqY1VLdDBxQjg4LUFQc0s4bWNR?oc=5",
+        "time": "2026-12-10T06:40+00:00"
       },
       {
-        "title": "Indian shares set for positive start ahead of Fed rate decision",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
-        "time": "2026-12-09T02:24+00:00"
+        "title": "NSE's market value crosses ₹6 trillion for first time on record rally",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGgyQnowdTlweTFaNFBLRjZJeUEyU0hjQnJrcVpPT0kyVnUyU0tmTzhURWVVWjJMSGxGY25uVU9LREhKLVgtbVlPaGFCN1pzdDZ6cWZzeDAtY3psYlhtVHFNWlVKU0JyaGJiUDlERGt5NXJ2V2xMN3hyQjQ1bXJ6QnJHM1RxN3lCMzlyWWo1Y2RfN19Nc3RTV3NkdGw4LVVhWEs5VWxBNWl0M01sZF9lc2VNQXgxVTh6T01aMUlxMHRfbGdxMXRUMEotN1dUaF8t0gHWAUFVX3lxTFBHWHVZR0RIYnNtckxqbVI4VHNFNHVwZjh1bExDbVU2Q05KTm82WGJPQU93TVhJLXFCbk9TWEtRUTZiRmVwclZwRjlvaE5MTF9ia2NfdXB5SmJBUEZHYVg0Uk9kQWFaYVlhY0huOVVPRm1YWHZQa3I0TnBwMWxTMXVYbUlWeWxGY1VwRG5IaWl1Nms1VllWSzQ2RUVnbUEtejliY3JFYklMTXN1TjhfcGM0MldTa0U2bkZJdEw3Ry1vUjNMYmZKN0FiOTVUYWdJazd2b2xZR0E?oc=5",
+        "time": "2026-12-10T06:22+00:00"
       },
       {
-        "title": "Stock Market Today: Gift Nifty, FII Selling To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 9",
-        "source": "شبكة تواصل الإخبارية",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CSmd5S2RWdGhzb1hSQ3VMVlVqUHhKU2lkVGtzaWttVjl5X3RYbXNwUHp6VFpTWkV1MTljWHpqeXdHbDNDXzZSNW5XX0piYkxvSEsw?oc=5",
-        "time": "2026-12-09T01:55+00:00"
-      },
-      {
-        "title": "GIFT NIFTY futures signal positive open on Dec 9 amid cautious global cues; key things that could move markets today",
+        "title": "HAL shares rally 5%, Zen Tech, BDL in focus as NIFTY India Defence Index gains over 2% on Dec 10",
         "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQRThWdXExcTFzUTZYR09ZME1jZ3ZhN1JnRW15eXA2SmhUVnUwZVZqV0M1UGFYTDJVak9fQ2ZZUGZpTGo4dUFPdnJkSzhEUEZHN2VTRDlIZ0ltREEzQm14cG1hcFlhNmJvRDVKLWJtZkg1c2NNSjQyX05DeVRpTXAtRV9JNlZPY3k0cTJaYnlhTHhLc21XXzN5cXprcDZFY2FySzczbEJ3WnhJNnFNYWhGV2dfYWo4R1FONGJFdmhaN0x0bUdVNTc3OWxIRkVGZFh3NllJcEhPcVFGWmhxTnloU01vQ0pYa05fSHBkVnRUSTJMaTNnbXFSWE54YmFacTRpbVVNaA?oc=5",
-        "time": "2026-12-09T01:40+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVZYdk0zdE9SOHVqWm1UdkI1WGRMUnhJbFAyRWtMVXRkSVBaWUlqWVVyUDVhU0lpYlMwTkpCVVQ4c0VLaktPZnVrdFY5Wkd1MUdsU3llM3R3a19mSjZNQkZ3bFNjbkQ3TndpOG1xNEN6ZlVyVmtIZlNIaUZqSk5mNGxTMmdpc1ZkZE5odkMyNS1SSlRxcVMxcEc3RGhxMVNzLUlQc0M4cl9nblExUGpXMmFPNERrbXlNVW9hNVFqOEZhNkZwQXNRTms1OVVPYlhMcWtqdGhJazYwX2V2U0JV?oc=5",
+        "time": "2026-12-10T06:22+00:00"
       }
     ]
   },
   "short": {
-    "id": "ywp0Lb9Ewgo",
-    "title": "45 Stocks Screened, Only 2 Passed: My SIP Filter",
-    "published": "2026-12-07"
+    "id": "QleE5AKLIjU",
+    "title": "How Does an Algo Pick Stocks? Neural Network Explained",
+    "published": "2026-12-09"
   }
 }
