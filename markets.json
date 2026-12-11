@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-10T07:06+00:00",
+  "updated": "2026-12-11T08:40+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "status": "closed",
-      "open": 25937.9,
-      "close": 25963.35,
-      "prevClose": 25935.35,
-      "change": 28.0,
-      "changePct": 0.11,
+      "open": 25891.15,
+      "close": 25719.45,
+      "prevClose": 25963.35,
+      "change": -243.9,
+      "changePct": -0.94,
       "history": [
-        {
-          "d": "2026-11-06",
-          "c": 25030.35
-        },
         {
           "d": "2026-11-09",
           "c": 25044.65
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-09",
           "c": 25963.35
+        },
+        {
+          "d": "2026-12-10",
+          "c": 25719.45
         }
       ],
-      "monthPct": 3.73,
+      "monthPct": 2.69,
       "gainers": [
+        {
+          "symbol": "BEL",
+          "name": "Bharat Electronics",
+          "close": 419.3,
+          "changePct": 1.85
+        },
+        {
+          "symbol": "M&M",
+          "name": "Mahindra & Mahindra",
+          "close": 3406.0,
+          "changePct": 1.19
+        },
+        {
+          "symbol": "MARUTI",
+          "name": "Maruti Suzuki India",
+          "close": 13659.0,
+          "changePct": 1.18
+        },
         {
           "symbol": "ETERNAL",
           "name": "Eternal",
-          "close": 402.35,
-          "changePct": 6.05
+          "close": 406.65,
+          "changePct": 1.07
         },
         {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1604.6,
-          "changePct": 3.19
-        },
-        {
-          "symbol": "POWERGRID",
-          "name": "Power Grid Corporation of India",
-          "close": 269.0,
-          "changePct": 2.44
-        },
-        {
-          "symbol": "INFY",
-          "name": "Infosys",
-          "close": 1252.8,
-          "changePct": 1.94
-        },
-        {
-          "symbol": "BSE",
-          "name": "BSE",
-          "close": 4114.5,
-          "changePct": 1.64
+          "symbol": "GRASIM",
+          "name": "Grasim Industries",
+          "close": 3171.1,
+          "changePct": 1.02
         }
       ],
       "losers": [
         {
-          "symbol": "ADANIENT",
-          "name": "Adani Enterprises",
-          "close": 2514.0,
-          "changePct": -2.06
+          "symbol": "RELIANCE",
+          "name": "Reliance Industries",
+          "close": 1278.8,
+          "changePct": -3.48
         },
         {
-          "symbol": "ONGC",
-          "name": "Oil & Natural Gas Corporation",
-          "close": 221.59,
-          "changePct": -1.52
+          "symbol": "JSWSTEEL",
+          "name": "JSW Steel",
+          "close": 1315.0,
+          "changePct": -3.21
         },
         {
-          "symbol": "NTPC",
-          "name": "NTPC",
-          "close": 317.8,
-          "changePct": -1.46
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1556.5,
+          "changePct": -3.0
         },
         {
-          "symbol": "TITAN",
-          "name": "Titan Company",
-          "close": 4765.8,
-          "changePct": -1.3
+          "symbol": "INFY",
+          "name": "Infosys",
+          "close": 1228.0,
+          "changePct": -1.98
         },
         {
-          "symbol": "TATASTEEL",
-          "name": "Tata Steel",
-          "close": 163.75,
-          "changePct": -1.12
+          "symbol": "HINDALCO",
+          "name": "Hindalco Industries",
+          "close": 910.4,
+          "changePct": -1.92
         }
       ],
       "breadth": {
-        "up": 20,
-        "down": 30,
+        "up": 13,
+        "down": 37,
         "unchanged": 0,
         "total": 50
       },
@@ -402,40 +402,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Stock Market Holidays 2027: NSE, BSE and MCX List",
-        "source": "Alice Blue",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BdmpLU3p4cElXOW5CUUUtZXNVTXgxUnVhWjBrVk93N0J0Nksyckhmb2RyamVxV0pud2dHUjdyS1czWV9xV0dIM19MenlhcGw4WU1YSjA0aUItMTFlTmpYSHo3VWk?oc=5",
-        "time": "2026-12-10T06:56+00:00"
-      },
-      {
-        "title": "NSE market capitalisation crosses Rs 6 lakh crore, shares surge over 40% in two months",
-        "source": "bfsi.economictimes.indiatimes.com",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPQk1PQjQ2TG1HU3ZUTUo1YlQtRl9tSmg4bE5QamNHdVBYS1BsXzBlOGo2a254eWVGbE5kbFFtUVJBYXlldHZSS0ZjdGZRcGZxZG1XVTNueldQWFdNX2I1ZzNlcFUyYUo2OFRZajE0aDUxY2h4ZXRZd09rVGpHQWU1SGFDY0tzN1pTaXJtQ3FDdkFzdkVKdmNHemtzaFB4N3NWTWpZdy1rY0lKTHZrX1RnZVhMaWgybXo0UTk2MWczVmx6cHpSYjFESXRhSEsxdVY5aVNsZWZfd2Fydko5VUHSAeMBQVVfeXFMTVJxMWotVUhsbUNzVXFDdjZLd05PLVctTDl6NHY4dVlWRHNVRy1zaUwydXoyREFUUWNzTHVsVU5XSjRQMGZNUklHUGxQTnFCeE0yQWVwR2taWGJKRmowN0ZsUURRRzBCYTN0LVNYM1dyY0NkNU00TVhySnQ2TDRaRzdhTnIwa3NpWVZlWmZfYUtPZ21uVm5FYmtzVmdtZHpZb2E5bWl5V2V2NEpkLTdkaEJRbHZwZ3puaFR6Q0lPUVV5ZlBQS3V6bEI0ZVBwT3RWckJtYWNPbWpYdXRRYnV2Zlp2SWc?oc=5",
-        "time": "2026-12-10T06:48+00:00"
-      },
-      {
-        "title": "NSE share price hits record high, m-cap surpasses ₹6 lakh crore; further growth potential ahead?",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZE9Rem02SjlDTzFhbV8teENnd1RyNU5OelhLZXlQZUdvZ0hVV2gtT3pHSE9tQU5CajVqNkx3SlJRcUxSZHBGMDBuVHp5ajhKLWlRSVRya29WaFhHWF91YW02VVNKWnlzX0REengzYnlXSEFJdDBCYXdPZ0YtV183b2l1aXVISUwzc2RzLVpzeDZucU5FM3Rvc0hKZnkzVDY3anF4dFNfZTFpNElIWDRPek5OMHA0Ql9abUh6OS1BM2ZZUVlvU3lpZUcxSHh0Q0tHOGQ0NWx1eUtWYm0zNnREV01Ld2tLdw?oc=5",
-        "time": "2026-12-10T06:48+00:00"
-      },
-      {
-        "title": "Direct Reits or mutual funds: Compare income, taxes, costs and exit options",
+        "title": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSnhocllIMl90T1VmZ3RjS3Y0dnU2MkhWbERMZFNMRGQwWVhWbE0yN1hHbEZzdHJYV2pWTWhWazJTNllFOE93cWk0OGVlbmhmQnBtbXBfeWsyZXY1N21mZHlTMUg2Z3pJSlF6RHIta0I3T1hVZGdTa1E3QmdhU3BiLUFfLVpGRVNmMmxWZU10c2lFNU9tN3UyZEV2dDVKVjlIMEVScDZYcmFUNmUteGgtMTBhdl9RSDB1RHFuTmtmLTE1MDlCb1VPYnctOVHSAdIBQVVfeXFMTzhQMXRxWHNUOVNBSnJJU0NKNzNVUGhBRWktQVJ5X2FOWlJFcWEzb0w1NkI3UEcwcHh5c1VBNUlXMGNpaDR6MEl6LS1RNWl0bkI3MWNTSzQ4WlBBVjgwbHd4S1Q4OGxWbTlVcW9TdldYTDJnTUNid2ZHSVZQdDQ3azhhdmVVaEN1Z0NzQ2xPeVNJUmpycDNYQ3c3ZVltc0FuWjBlOW1MeDdpMW1kMWZudkJtX2xEZFZCX0Jzd2NFVTJqY1VLdDBxQjg4LUFQc0s4bWNR?oc=5",
-        "time": "2026-12-10T06:40+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmZuNGZIYUxjXzRjcXNCeW5QbXZhMmQ2UVFCZnBucmRHV2tUenVpMnAtb09xRXhrX2xNZHhYSDBiY0k0QVZWQjVrQ29lVmZkenhrMEpadFR0ZFZ4Z09VNmxySnFFRTU3bFJOMHpkU0tQYVZ2c2FxRnFRQ1RYMVNIajJlUGJUUHp0OWduZjA4NHpabnBhOTVrTkg3WWFvVXpUc082ZDV0WWpWYUlfYmhFeXBjME4tandYajhDWlc0UnEzUmk0S0J0XzRFSXZoSGdHMUHSAdcBQVVfeXFMUF9vS29BOFRzVWkyMl81YjR4bHRNQUFkSUFWOHJBTmFyelpNV1J0aHdiVTZDdUp4OHFNRmprMGREOFpSV1pFUGtDQ3F6LUl2Q0ZldS1kandIUmtIX2tTSFdtUGIybjZuUjdrcXhhVWJGWDVPdWNRUXVzYXhtdUVKdkEyNUU0N2s5RllmTUV3cUd2RTFyWjBOU1dBSm16RXNhWWhNRVUyQVdpdEk0VGlpUlRFeUc2TUhZMkZpVHoyQld6OXJFRS1FSHRwOGpENmdmeDlzSzg5LW8?oc=5",
+        "time": "2026-12-11T08:18+00:00"
       },
       {
-        "title": "NSE's market value crosses ₹6 trillion for first time on record rally",
+        "title": "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaGgyQnowdTlweTFaNFBLRjZJeUEyU0hjQnJrcVpPT0kyVnUyU0tmTzhURWVVWjJMSGxGY25uVU9LREhKLVgtbVlPaGFCN1pzdDZ6cWZzeDAtY3psYlhtVHFNWlVKU0JyaGJiUDlERGt5NXJ2V2xMN3hyQjQ1bXJ6QnJHM1RxN3lCMzlyWWo1Y2RfN19Nc3RTV3NkdGw4LVVhWEs5VWxBNWl0M01sZF9lc2VNQXgxVTh6T01aMUlxMHRfbGdxMXRUMEotN1dUaF8t0gHWAUFVX3lxTFBHWHVZR0RIYnNtckxqbVI4VHNFNHVwZjh1bExDbVU2Q05KTm82WGJPQU93TVhJLXFCbk9TWEtRUTZiRmVwclZwRjlvaE5MTF9ia2NfdXB5SmJBUEZHYVg0Uk9kQWFaYVlhY0huOVVPRm1YWHZQa3I0TnBwMWxTMXVYbUlWeWxGY1VwRG5IaWl1Nms1VllWSzQ2RUVnbUEtejliY3JFYklMTXN1TjhfcGM0MldTa0U2bkZJdEw3Ry1vUjNMYmZKN0FiOTVUYWdJazd2b2xZR0E?oc=5",
-        "time": "2026-12-10T06:22+00:00"
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDd5aTVlN01MbVpJc0EtdmlRRUtVMWgwRzhNU0NGNFhqRFZSWkRrRkhmTTNDc3dPVDlrVmtNNVpNMWQyaGVnOF94SXplM3pZMlotZDJLcXhsWWM4SkNBTERrc1ZRNE1zQVRDTEVWbWRWNkFQRVBLQXhjX1d1M2dXZDllajRPMnVzS2YzN2pDSXpKQU44aUExOV9VV3JRN1VISGNSX1NDYUc5Y3BoTGNObDBNMXNYXzRVNHN2ckF1dUdxTHhFbXh5R1FnRmRMUdIB0wFBVV95cUxNZjRselFGa0xfSW13Ylk3alA0N280N1F1WTRRUXQ3ZFVKTFVvbDRFZHFlUlY2c1I2dFBWYUZWdDk3VHJDX1Ruc1N1MjlpbFhXRjBTd3VPRGY3QmsybmRDd0c3cENocWxBaFNpU3ZsNEMxTkNBQzFDUFhsOEl5Tk5GcmNlVkRZZ2VCRXZSQWFudTdVcFQyZk9KN1BudnJKdlV2Z245TExGa0hiUXVrUzF6bnFwZG5IeWhFQVRkWGRIUktoX0VRTnhKMmd5WWtXWXQxclRv?oc=5",
+        "time": "2026-12-11T08:09+00:00"
       },
       {
-        "title": "HAL shares rally 5%, Zen Tech, BDL in focus as NIFTY India Defence Index gains over 2% on Dec 10",
+        "title": "SENSEX recovers over 1,000 pts from day’s low, NIFTY50 above 25,850; Meesho RailTel, Patel Engg among buzzing stocks",
         "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYVZYdk0zdE9SOHVqWm1UdkI1WGRMUnhJbFAyRWtMVXRkSVBaWUlqWVVyUDVhU0lpYlMwTkpCVVQ4c0VLaktPZnVrdFY5Wkd1MUdsU3llM3R3a19mSjZNQkZ3bFNjbkQ3TndpOG1xNEN6ZlVyVmtIZlNIaUZqSk5mNGxTMmdpc1ZkZE5odkMyNS1SSlRxcVMxcEc3RGhxMVNzLUlQc0M4cl9nblExUGpXMmFPNERrbXlNVW9hNVFqOEZhNkZwQXNRTms1OVVPYlhMcWtqdGhJazYwX2V2U0JV?oc=5",
-        "time": "2026-12-10T06:22+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb3RmdmJHRnVvMTJpZTBacTFJUlViVmhxVWdtVU11eEJpa0FhbG5SaWRKX1hlWFQxLUJQSEJGOFJJUFpIWTFYRFRrZXhYeDFEWDlqQ2I0cGh4UFdpc0Nrc0JxY1M5ckoxZ0FHM2ZUM3VOVE5xdHNsS2hfZnlRWDJTV1BlZVc0emdfQmFGNTRnZkFOSDV6cmZDLTBnNER6Y0tJb0R1UmhWczhwWlVzNzZkR2VrRE9rTlVVUjBQNWtRNGlGMWw1QXFzaUw2dWJvZ01yX2hMSElNQ1U1WDRwLTgxZjRrV2NzS3RnWHhpU2hn?oc=5",
+        "time": "2026-12-11T08:02+00:00"
+      },
+      {
+        "title": "TMC Transformers Share Price Hit 10% Upper Circuit at ₹753.60 After Modest Stock Market Debut on 11 December",
+        "source": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNekd4ZU5HRS1yUE9QX0swc19lM3RLQ2d1OGIyX0QwVlNHeEEwcjRuRHdIdFlKTGNEWFhZSlhKREs1XzBqM3l1T09uQTlYT2lobWl4aTROQXBJNzBnM0FiTW9TSjNtT2RrTmFCWTctV1BuVHFGNTVTSmUyWkIxMEJVSG1EdGFNdDBoQzVFQkwzTnloNlhFSVBCOWUxTklSdUthT0xqQ1hMVzY2NmFNSnRTT05CaC0zY2dtT0hGRFRBUk83T05xazBwY3V2R0FiTWhQOU5fcllCdHFWNmk5TnBvVTROa3dtajQ?oc=5",
+        "time": "2026-12-11T07:55+00:00"
+      },
+      {
+        "title": "Sensex Rebounds 700 Points from Day’s Low, Nifty 50 Reclaims 25,750 as Value Buying Supports Recovery",
+        "source": "Dalal Street Investment Journal",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZjFrLW5wWV80ZktoeFZyaGtXNnJyUVZWYnJYZGQweGNjY0dMZXJCU1hDaG5XUW1paGVSUHNtenc3czdUdDB4elZxNHo3aEdJdFU1aUN0NTZBaV9heFNQLURuc0h2MnZiNHdKQ2ZROXpLWXZrbVh1WXkzcnhsaTFoRmY2aklSV3ZLZUpCZjdPa19ZQkhIYUdHc0lpNncxY1dJWXc1THJOd3hQSWNzLUpfbndjNkNvTG94b2hZM2xFSzAzc1AwYWdSelRac0FGTzVtNkFreDdwSGt5ZVFONG5GeA?oc=5",
+        "time": "2026-12-11T07:34+00:00"
+      },
+      {
+        "title": "Stock Market Today: Sensex Jumps Over 400 Points, Nifty Above 25,800; Tata Motors PV, NTPC, BSE Lead Gains",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU4tOFlHQkNsQXhMdVYtWUlLZHRjOUZyWE1yWHlkSDB4MFJBelc2cWw1ME9Ob01kaTYzVUoyZm5LcFI4R0U2VmUwd1FaZEpIVHB0TXpnMEZXVXhWRjRJWGQ5Nkp3djU5dVBZY0dRRmRZb09xc05DWWRubWJYb0RvS3dCTDhJNzhDZmFnWU12aGVJOVdvalY0blNJM3YzSXpycUNJWWw5aEhOZ1ktS3BtNTFCOXJoTVJUZGQtbDlBUVVVLTJ2R2t2RExPV0JZdTBBMmpyYzlyX3F2VGQ2dWhwNFk3SjZSQTDSAe8BQVVfeXFMTlNDdDZMRXZJa1puVUhZVmtiMVAybl9seXR0NDBoX0k1dUh1R0d0UEpTS0Y0WkhicmtmZkFWd1dRNmJrbUd2V2R1VmxFUlpHejZIdVhjWnd3RnVoTEptTWE4RUlRYTVfeGg0cGYwMzVZSDU4UGNmWUJzT2t3MHpNMXhZcnZMS3VwWEE1cGN5NnJzbEo4NVp6aDB4U3dlVWhzSnlnM1JkUC1QVnhEeHBNbExBaFdBLXp6SUZ5VS00djRSVUN0RGgtNW5XRkhUS29mSnBsNDVwUzRNY1lSN1FvX2hkNm5rQ1lZSWlNRi1ZdVk?oc=5",
+        "time": "2026-12-11T07:18+00:00"
       }
     ]
   },
