@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-11T08:40+00:00",
+  "updated": "2026-12-12T08:57+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "status": "closed",
-      "open": 25891.15,
-      "close": 25719.45,
-      "prevClose": 25963.35,
-      "change": -243.9,
-      "changePct": -0.94,
+      "open": 25590.35,
+      "close": 25921.8,
+      "prevClose": 25719.45,
+      "change": 202.35,
+      "changePct": 0.79,
       "history": [
-        {
-          "d": "2026-11-09",
-          "c": 25044.65
-        },
         {
           "d": "2026-11-11",
           "c": 25255.05
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-10",
           "c": 25719.45
+        },
+        {
+          "d": "2026-12-11",
+          "c": 25921.8
         }
       ],
-      "monthPct": 2.69,
+      "monthPct": 2.64,
       "gainers": [
         {
-          "symbol": "BEL",
-          "name": "Bharat Electronics",
-          "close": 419.3,
-          "changePct": 1.85
+          "symbol": "TMPV",
+          "name": "Tata Motors Passenger Vehicles",
+          "close": 266.65,
+          "changePct": 3.35
+        },
+        {
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "close": 1467.5,
+          "changePct": 3.05
+        },
+        {
+          "symbol": "INDIGO",
+          "name": "InterGlobe Aviation",
+          "close": 5820.0,
+          "changePct": 2.75
+        },
+        {
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "close": 10450.0,
+          "changePct": 2.2
         },
         {
           "symbol": "M&M",
           "name": "Mahindra & Mahindra",
-          "close": 3406.0,
-          "changePct": 1.19
-        },
-        {
-          "symbol": "MARUTI",
-          "name": "Maruti Suzuki India",
-          "close": 13659.0,
-          "changePct": 1.18
-        },
-        {
-          "symbol": "ETERNAL",
-          "name": "Eternal",
-          "close": 406.65,
-          "changePct": 1.07
-        },
-        {
-          "symbol": "GRASIM",
-          "name": "Grasim Industries",
-          "close": 3171.1,
-          "changePct": 1.02
+          "close": 3480.0,
+          "changePct": 2.17
         }
       ],
       "losers": [
         {
-          "symbol": "RELIANCE",
-          "name": "Reliance Industries",
-          "close": 1278.8,
-          "changePct": -3.48
-        },
-        {
-          "symbol": "JSWSTEEL",
-          "name": "JSW Steel",
-          "close": 1315.0,
-          "changePct": -3.21
-        },
-        {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1556.5,
-          "changePct": -3.0
+          "symbol": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "close": 1367.8,
+          "changePct": -3.47
         },
         {
           "symbol": "INFY",
           "name": "Infosys",
-          "close": 1228.0,
-          "changePct": -1.98
+          "close": 1204.0,
+          "changePct": -1.95
         },
         {
-          "symbol": "HINDALCO",
-          "name": "Hindalco Industries",
-          "close": 910.4,
-          "changePct": -1.92
+          "symbol": "ADANIENT",
+          "name": "Adani Enterprises",
+          "close": 2475.4,
+          "changePct": -1.48
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1536.1,
+          "changePct": -1.31
+        },
+        {
+          "symbol": "ONGC",
+          "name": "Oil & Natural Gas Corporation",
+          "close": 219.29,
+          "changePct": -0.95
         }
       ],
       "breadth": {
-        "up": 13,
-        "down": 37,
+        "up": 34,
+        "down": 16,
         "unchanged": 0,
         "total": 50
       },
@@ -203,22 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "status": "closed",
-      "open": 26573.71,
-      "close": 26852.44,
-      "prevClose": 26691.38,
-      "change": 161.06,
-      "changePct": 0.6,
+      "open": 26015.51,
+      "close": 26312.85,
+      "prevClose": 25980.12,
+      "change": 332.73,
+      "changePct": 1.28,
       "history": [
-        {
-          "d": "2026-11-09",
-          "c": 27907.62
-        },
-        {
-          "d": "2026-11-10",
-          "c": 27740.8
-        },
         {
           "d": "2026-11-11",
           "c": 28374.25
@@ -298,76 +290,84 @@
         {
           "d": "2026-12-09",
           "c": 26852.44
+        },
+        {
+          "d": "2026-12-10",
+          "c": 25980.12
+        },
+        {
+          "d": "2026-12-11",
+          "c": 26312.85
         }
       ],
-      "monthPct": -3.78,
+      "monthPct": -7.27,
       "gainers": [
         {
-          "symbol": "FAST",
-          "name": "Fastenal Company",
-          "close": 61.0495,
-          "changePct": 14.24
-        },
-        {
-          "symbol": "ODFL",
-          "name": "Old Dominion Freight Line, Inc.",
-          "close": 201.6502,
-          "changePct": 13.84
-        },
-        {
-          "symbol": "ROST",
-          "name": "Ross Stores, Inc.",
-          "close": 199.6882,
-          "changePct": 2.41
+          "symbol": "SHOP",
+          "name": "Shopify Inc.",
+          "close": 161.45,
+          "changePct": 10.43
         },
         {
           "symbol": "AVGO",
           "name": "Broadcom Inc.",
-          "close": 323.6,
-          "changePct": 2.29
+          "close": 350.705,
+          "changePct": 8.69
         },
         {
-          "symbol": "SHOP",
-          "name": "Shopify Inc.",
-          "close": 156.573,
-          "changePct": 1.62
+          "symbol": "TER",
+          "name": "Teradyne, Inc.",
+          "close": 225.92,
+          "changePct": 6.85
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.",
+          "close": 756.45,
+          "changePct": 6.58
+        },
+        {
+          "symbol": "META",
+          "name": "Meta Platforms, Inc.",
+          "close": 687.68,
+          "changePct": 5.9
         }
       ],
       "losers": [
         {
-          "symbol": "ADBE",
-          "name": "Adobe Inc.",
-          "close": 197.82,
-          "changePct": -4.94
+          "symbol": "CRWV",
+          "name": "CoreWeave, Inc.",
+          "close": 40.74,
+          "changePct": -7.26
+        },
+        {
+          "symbol": "NBIS",
+          "name": "Nebius Group N.V.",
+          "close": 84.28,
+          "changePct": -6.59
         },
         {
           "symbol": "MSTR",
           "name": "Strategy Inc",
-          "close": 67.5419,
-          "changePct": -3.65
+          "close": 60.17,
+          "changePct": -6.47
         },
         {
-          "symbol": "MCHP",
-          "name": "Microchip Technology Incorporated",
-          "close": 59.08,
-          "changePct": -3.0
+          "symbol": "FANG",
+          "name": "Diamondback Energy, Inc.",
+          "close": 169.97,
+          "changePct": -5.83
         },
         {
-          "symbol": "STX",
-          "name": "Seagate Technology Holdings PLC",
-          "close": 524.0,
-          "changePct": -2.59
-        },
-        {
-          "symbol": "WDC",
-          "name": "Western Digital Corporation",
-          "close": 307.2,
-          "changePct": -2.51
+          "symbol": "DDOG",
+          "name": "Datadog, Inc.",
+          "close": 165.2,
+          "changePct": -5.28
         }
       ],
       "breadth": {
-        "up": 15,
-        "down": 86,
+        "up": 59,
+        "down": 42,
         "unchanged": 0,
         "total": 101
       },
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-10",
+  "complete": "2026-12-12",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "SpiceJet seeks relief from SAT, says trading suspension may hurt fundraise",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYmZuNGZIYUxjXzRjcXNCeW5QbXZhMmQ2UVFCZnBucmRHV2tUenVpMnAtb09xRXhrX2xNZHhYSDBiY0k0QVZWQjVrQ29lVmZkenhrMEpadFR0ZFZ4Z09VNmxySnFFRTU3bFJOMHpkU0tQYVZ2c2FxRnFRQ1RYMVNIajJlUGJUUHp0OWduZjA4NHpabnBhOTVrTkg3WWFvVXpUc082ZDV0WWpWYUlfYmhFeXBjME4tandYajhDWlc0UnEzUmk0S0J0XzRFSXZoSGdHMUHSAdcBQVVfeXFMUF9vS29BOFRzVWkyMl81YjR4bHRNQUFkSUFWOHJBTmFyelpNV1J0aHdiVTZDdUp4OHFNRmprMGREOFpSV1pFUGtDQ3F6LUl2Q0ZldS1kandIUmtIX2tTSFdtUGIybjZuUjdrcXhhVWJGWDVPdWNRUXVzYXhtdUVKdkEyNUU0N2s5RllmTUV3cUd2RTFyWjBOU1dBSm16RXNhWWhNRVUyQVdpdEk0VGlpUlRFeUc2TUhZMkZpVHoyQld6OXJFRS1FSHRwOGpENmdmeDlzSzg5LW8?oc=5",
-        "time": "2026-12-11T08:18+00:00"
-      },
-      {
-        "title": "Volume shocker: HPL Electric zooms 36% in two days; hits 4-month high",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDd5aTVlN01MbVpJc0EtdmlRRUtVMWgwRzhNU0NGNFhqRFZSWkRrRkhmTTNDc3dPVDlrVmtNNVpNMWQyaGVnOF94SXplM3pZMlotZDJLcXhsWWM4SkNBTERrc1ZRNE1zQVRDTEVWbWRWNkFQRVBLQXhjX1d1M2dXZDllajRPMnVzS2YzN2pDSXpKQU44aUExOV9VV3JRN1VISGNSX1NDYUc5Y3BoTGNObDBNMXNYXzRVNHN2ckF1dUdxTHhFbXh5R1FnRmRMUdIB0wFBVV95cUxNZjRselFGa0xfSW13Ylk3alA0N280N1F1WTRRUXQ3ZFVKTFVvbDRFZHFlUlY2c1I2dFBWYUZWdDk3VHJDX1Ruc1N1MjlpbFhXRjBTd3VPRGY3QmsybmRDd0c3cENocWxBaFNpU3ZsNEMxTkNBQzFDUFhsOEl5Tk5GcmNlVkRZZ2VCRXZSQWFudTdVcFQyZk9KN1BudnJKdlV2Z245TExGa0hiUXVrUzF6bnFwZG5IeWhFQVRkWGRIUktoX0VRTnhKMmd5WWtXWXQxclRv?oc=5",
-        "time": "2026-12-11T08:09+00:00"
-      },
-      {
-        "title": "SENSEX recovers over 1,000 pts from day’s low, NIFTY50 above 25,850; Meesho RailTel, Patel Engg among buzzing stocks",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNb3RmdmJHRnVvMTJpZTBacTFJUlViVmhxVWdtVU11eEJpa0FhbG5SaWRKX1hlWFQxLUJQSEJGOFJJUFpIWTFYRFRrZXhYeDFEWDlqQ2I0cGh4UFdpc0Nrc0JxY1M5ckoxZ0FHM2ZUM3VOVE5xdHNsS2hfZnlRWDJTV1BlZVc0emdfQmFGNTRnZkFOSDV6cmZDLTBnNER6Y0tJb0R1UmhWczhwWlVzNzZkR2VrRE9rTlVVUjBQNWtRNGlGMWw1QXFzaUw2dWJvZ01yX2hMSElNQ1U1WDRwLTgxZjRrV2NzS3RnWHhpU2hn?oc=5",
-        "time": "2026-12-11T08:02+00:00"
-      },
-      {
-        "title": "TMC Transformers Share Price Hit 10% Upper Circuit at ₹753.60 After Modest Stock Market Debut on 11 December",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNekd4ZU5HRS1yUE9QX0swc19lM3RLQ2d1OGIyX0QwVlNHeEEwcjRuRHdIdFlKTGNEWFhZSlhKREs1XzBqM3l1T09uQTlYT2lobWl4aTROQXBJNzBnM0FiTW9TSjNtT2RrTmFCWTctV1BuVHFGNTVTSmUyWkIxMEJVSG1EdGFNdDBoQzVFQkwzTnloNlhFSVBCOWUxTklSdUthT0xqQ1hMVzY2NmFNSnRTT05CaC0zY2dtT0hGRFRBUk83T05xazBwY3V2R0FiTWhQOU5fcllCdHFWNmk5TnBvVTROa3dtajQ?oc=5",
-        "time": "2026-12-11T07:55+00:00"
-      },
-      {
-        "title": "Sensex Rebounds 700 Points from Day’s Low, Nifty 50 Reclaims 25,750 as Value Buying Supports Recovery",
-        "source": "Dalal Street Investment Journal",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZjFrLW5wWV80ZktoeFZyaGtXNnJyUVZWYnJYZGQweGNjY0dMZXJCU1hDaG5XUW1paGVSUHNtenc3czdUdDB4elZxNHo3aEdJdFU1aUN0NTZBaV9heFNQLURuc0h2MnZiNHdKQ2ZROXpLWXZrbVh1WXkzcnhsaTFoRmY2aklSV3ZLZUpCZjdPa19ZQkhIYUdHc0lpNncxY1dJWXc1THJOd3hQSWNzLUpfbndjNkNvTG94b2hZM2xFSzAzc1AwYWdSelRac0FGTzVtNkFreDdwSGt5ZVFONG5GeA?oc=5",
-        "time": "2026-12-11T07:34+00:00"
-      },
-      {
-        "title": "Stock Market Today: Sensex Jumps Over 400 Points, Nifty Above 25,800; Tata Motors PV, NTPC, BSE Lead Gains",
+        "title": "NDTV Profit Live TV: Watch Live Business News, Stock Market Live TV, Free Live News Streaming",
         "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZU4tOFlHQkNsQXhMdVYtWUlLZHRjOUZyWE1yWHlkSDB4MFJBelc2cWw1ME9Ob01kaTYzVUoyZm5LcFI4R0U2VmUwd1FaZEpIVHB0TXpnMEZXVXhWRjRJWGQ5Nkp3djU5dVBZY0dRRmRZb09xc05DWWRubWJYb0RvS3dCTDhJNzhDZmFnWU12aGVJOVdvalY0blNJM3YzSXpycUNJWWw5aEhOZ1ktS3BtNTFCOXJoTVJUZGQtbDlBUVVVLTJ2R2t2RExPV0JZdTBBMmpyYzlyX3F2VGQ2dWhwNFk3SjZSQTDSAe8BQVVfeXFMTlNDdDZMRXZJa1puVUhZVmtiMVAybl9seXR0NDBoX0k1dUh1R0d0UEpTS0Y0WkhicmtmZkFWd1dRNmJrbUd2V2R1VmxFUlpHejZIdVhjWnd3RnVoTEptTWE4RUlRYTVfeGg0cGYwMzVZSDU4UGNmWUJzT2t3MHpNMXhZcnZMS3VwWEE1cGN5NnJzbEo4NVp6aDB4U3dlVWhzSnlnM1JkUC1QVnhEeHBNbExBaFdBLXp6SUZ5VS00djRSVUN0RGgtNW5XRkhUS29mSnBsNDVwUzRNY1lSN1FvX2hkNm5rQ1lZSWlNRi1ZdVk?oc=5",
-        "time": "2026-12-11T07:18+00:00"
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+        "time": "2026-12-12T05:59+00:00"
+      },
+      {
+        "title": "Mehta Hitech Industries IPO Allotment Status: Check Online on KFin Technologies, NSE & BSE for Live Updates",
+        "source": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkg5UFFyZTI3aFVNbDRTaE8tSkxBTF9MVkZZRTktV2c1WkdNSmpXNDhLZHlfWTFydExmTzJsdE51NWwwV2VzVF9wZmpaOGZuT3lLSERoUjZKZFNBRGluU28yVU9TWkM3SnN0cW1vcnVzTHFoSTA2U0xRREVwRXpEUDNMN1pQNVJzTHJyaTFhTGpyQ1ZxTUdveA?oc=5",
+        "time": "2026-12-12T05:44+00:00"
+      },
+      {
+        "title": "SBI FUNDS MANAGEMENT LTD Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
+        "time": "2026-12-12T03:56+00:00"
+      },
+      {
+        "title": "NSE warns against schemes promising guaranteed returns in the stock market",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbnZDZmx3MmxLa242bkRqanFOWUpVbmtiTW9JTFNSZHYwMEVyN2J5Uk9QMlJHQlNISXRFMFYtb2lrWnBQMjhaWnRCRE5OVzJwcEZZVFMwTDdrSnVESFUyM3ZGbnZBWFNnZVJfNUdVRHkwekZ0YWd2aWltM3lxZWN2X1lrVl8xS1ZUMHdseUFpV002TWRrMGdHWTZn?oc=5",
+        "time": "2026-12-12T02:23+00:00"
+      },
+      {
+        "title": "NSE warns investors about guaranteed-return offers in the stock market",
+        "source": "Traders Union",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenZpa3NUY0pPNVBCU0VjV3ZQLThJcHA5a2R1V3ZtVlBDVTZQSGlJWnVmdVRfVVlqb0NSbWd5UnQxWFRTZFJRcmRNWW5HeDVBMlF3SlRYc1FvMnRPb3Jtd2dfRXNVQnBQR2EwN1R2aEZWSTB2aTk4S3JRcDYtMjFCeV9pZGNkT2p1SWlvSUJmOHBrVVpDZGVLaXM5UllueUpfQXNMR2dzYjZCZw?oc=5",
+        "time": "2026-12-12T02:23+00:00"
+      },
+      {
+        "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900",
+        "source": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+        "time": "2026-12-12T01:28+00:00"
       }
     ]
   },
