@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T08:57+00:00",
+  "updated": "2026-12-13T07:04+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-12",
+  "complete": "2026-12-13",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "NDTV Profit Live TV: Watch Live Business News, Stock Market Live TV, Free Live News Streaming",
+        "title": "Oyo-parent PRISM to prioritise organic growth, debt cut over buyouts: CEO",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcjlrQVhCOV9aeHhtbm9LWHE4dVY0RU9jTkx0M3JoR3NEZV9ZTGxCNnpVTk9yM0MxOVBJODlZZDAwalZSTnpBUzR0ZDFTY1ZqME1mWHNSQzFSa1VmeWJqWGJRaUtaMmpWMUFkdDJlbDllNEN2Yzh5NGlibngwR0czZXhMUHk0TGdmSFIyUk9mSmM3TzFhTk41dkJqNHR5RkpDUEZIUHNNbDNZNmdTbm5NUC1lZzByNFpIZVRoQmNQeWVkbURTMTF3S2IyZUw3OHpmWGVndE8tb2NwTlE1RXlBU0d3MF9NTnZxSUNF0gHwAUFVX3lxTE83aWQxRklXZGxPWDEtQVd0al93b19kRWR5QnZNOGlHWHVrSTRCUmxaMjVxMkg3ZGZkcXRIZUNQUGJTSWV0bWtSYmFxdm92NjBBT3pGamRGR0x6Zy1nLVNWelJwT3ZFdlBwMVBJRDZTRkFGTWZzbzduLWxqZVVyRXlWYnF6R2tuUUFWejlmUHJESUx2WVZSblRqakZUVjhSUGdZNjJQRWpWNU1iZDN6cWQxZGFPZVNTcHFCRGRibG1vU1FsVzlUX0EyRUZ0blRBOUNqTXdsclJCVUpXdVlfNG1HWWZsbUxNY3NJQlo1TGdoQg?oc=5",
+        "time": "2026-12-13T06:49+00:00"
+      },
+      {
+        "title": "Nifty's Contrarian Play: Why Large Caps Are Flashing A Buy Signal Beneath Broad Market Optimism",
         "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-        "time": "2026-12-12T05:59+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQXZuZXBGdDdCMUZzVUVPTHFTWHVZZm4wclYtbUVnSWQ0emd2Q1ZDMjFkWDJuQUN5TVpzT3JhYi1UVDF0SWJQcVNRSENOWFVUZWxWX0s2dFFDRXo5VkhpWGVXbFlmY2JnYUdfRmZRcGRYR2FmbktCS0h5VmxIb09qOFNfWm05cnpDV0diWEVfVU1veGJSZ0VGcG42ZnM3dWJmYWZKUmItS2lGMVRfWlZ0S1R3bXNaU0xUcjU0eHhoTEdSSENhTjliN1RlMHlLRHJzQmdn0gHbAUFVX3lxTE1GR1pqYzdsT2ZmWklIZnFZcHF5S19LSlZPT3ZITWJFWS1aQ1NiUDJOZWhLcUtSam5QS043S2lLdkxGTGFHeDNDLXhLYlJJeXpINmlIbEhNSnVvOEFlNUJ5eVdmLS0wVVRPa19QSlFsTFI4TnpUd1VieXNhZHQ4NnFobXRDTXFsc3hXYmJUUllGaUR0LWdWVXJkS2E3cWIzb293Sjh3bmRhUlZpS2lUbnNYaEZIUjFzOXBHWTRrWTF2Nno2eU8xY3NfUmkxLUlRUXNHa2VNbVBEOVZ5aw?oc=5",
+        "time": "2026-12-13T06:31+00:00"
       },
       {
-        "title": "Mehta Hitech Industries IPO Allotment Status: Check Online on KFin Technologies, NSE & BSE for Live Updates",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQkg5UFFyZTI3aFVNbDRTaE8tSkxBTF9MVkZZRTktV2c1WkdNSmpXNDhLZHlfWTFydExmTzJsdE51NWwwV2VzVF9wZmpaOGZuT3lLSERoUjZKZFNBRGluU28yVU9TWkM3SnN0cW1vcnVzTHFoSTA2U0xRREVwRXpEUDNMN1pQNVJzTHJyaTFhTGpyQ1ZxTUdveA?oc=5",
-        "time": "2026-12-12T05:44+00:00"
+        "title": "MSEDCL's IPO could pave way for more state power utility listings: Experts",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVTJWenU3VGpxTGZhX0ZTQWxyQ2dFZ1VMVlJyN0ZwY2V2NFpKZ1pRQW5HWmdYcEY1eVlQQlZpeDVfNXFfeVQ4anRBQ0p3RHh5aWM2WG9RUHA4cHNfSzhpa1ZxYnZwYVQtUHl3NzNianQzSGp6V216a2ZnNFp5ajhSTmpzbFlqWFluNjcwYkE3Z0tXd1FiVmJKMDhrRjUtWGtRX1E2Mkwybkt3QjB5Y3lpMmlUSFFNSGtjV1N4dFZHMDlLcmZKZFpaY3QxSHN6cWFqWUZyQUpn0gHbAUFVX3lxTFBMd1g0OW4zNVBpNHBBYUxsNmJNSXVzRUs1TjBJcFI5VFdlVkQ4VU1zbFhmeERhZGJtWldkM1N1bi0zbHhrVHNZeF8zTDlDOTZweGczZUFfbEV0NFlrekJJeEhNdWc4dDFDbEZBSEpvbDV4eXhqZTE2cExyUWJCUXJYdTVRR21EQmE3LUI4ZjZwb1JYU3pHSTVKNXNlcVB5RTd4R3lhd3pRYk5BUmE0d1ZBbTBtcjBBcUdJby1zRl9LdzBVejN0WDJMVV9sMU9sUWlRVDBYUGtGZXB2VQ?oc=5",
+        "time": "2026-12-13T06:21+00:00"
       },
       {
-        "title": "SBI FUNDS MANAGEMENT LTD Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
-        "time": "2026-12-12T03:56+00:00"
+        "title": "India's $814 billion stock market comeback faces fresh tests in 2027",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVtIB1AFBVV95cUxOVjBqaUZPNFpST2t2ZGJaZVJsV2p0d3FIM3BiM05lalZPRWQ4VTlJc3J5UURQUklOc0VtZnVWNUFVWklsRE41b3ptRVpVa1NLaEd2dVRCQ0pBOTl3UTk1TUNCWEhqVURRRnpzTDEzMUFlSkpMWTlLNTU2NGJTTC1zRlZoNHBtREdJNk5memNqMF9zd3A2Mlp4cmF2YkY1eE5PNHQwdHVia1hsRGdxY2NuWTNJQkFWUkx4cThkZm9PdWplWWh5bzJ3ODBkTE8teHZDV0tfVg?oc=5",
+        "time": "2026-12-13T04:59+00:00"
       },
       {
-        "title": "NSE warns against schemes promising guaranteed returns in the stock market",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbnZDZmx3MmxLa242bkRqanFOWUpVbmtiTW9JTFNSZHYwMEVyN2J5Uk9QMlJHQlNISXRFMFYtb2lrWnBQMjhaWnRCRE5OVzJwcEZZVFMwTDdrSnVESFUyM3ZGbnZBWFNnZVJfNUdVRHkwekZ0YWd2aWltM3lxZWN2X1lrVl8xS1ZUMHdseUFpV002TWRrMGdHWTZn?oc=5",
-        "time": "2026-12-12T02:23+00:00"
+        "title": "Wall St week ahead: Investors look to tech earnings after bruising week",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTlJseDNuQkNtUUFvbndCTVp1WlRwVmk3cFNLTFRTZU9aY1FfWURLNFZOZ0JocGdWaUMyUHlGNUgwYzc5RHo5cVpGeWhYSExfSDBUNU90bjdZMldYUm96QUlYMEhFNDZXUE5aTXZKMExKTGNFNVZrd1dEVGZLWGJwd2s2YW9JdWxISHBKNFphVi10QUYyU19MVDF1TkNuZWZPQUJfWlFGM1lCdzh5ZnhRWXFMeTdNcWtENlZKYmsyYXFnSmNEWWdvOUN0elFYMVltRHRv0gHYAUFVX3lxTE9sUGxSRXRYeUdoLTJBaUZlS1Q2QTViWERjS09vcjU2V2JrUzBVcGRIVjZpbHMzcW9TbGNlcEN6Y2txWFlCeGZET1BIcEdCVlBYdmtDTmtnR2FjOGROM1lmLUJVbnBxMmFOaU5yVnpEOXJUNl9rd3BaRFJyaEkxbHRoeUdPMnJUdnRUVkxsRzdaV2tNRmlmR1YycmFYdVlkQWpsdVgxM29ObGZUU21TX25HdGVMMlZ2Sk5YdW9EbHpaRkxtd0RkVlZkZDBaUkdxQnEtc2s4VjgtNw?oc=5",
+        "time": "2026-12-13T04:52+00:00"
       },
       {
-        "title": "NSE warns investors about guaranteed-return offers in the stock market",
-        "source": "Traders Union",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOenZpa3NUY0pPNVBCU0VjV3ZQLThJcHA5a2R1V3ZtVlBDVTZQSGlJWnVmdVRfVVlqb0NSbWd5UnQxWFRTZFJRcmRNWW5HeDVBMlF3SlRYc1FvMnRPb3Jtd2dfRXNVQnBQR2EwN1R2aEZWSTB2aTk4S3JRcDYtMjFCeV9pZGNkT2p1SWlvSUJmOHBrVVpDZGVLaXM5UllueUpfQXNMR2dzYjZCZw?oc=5",
-        "time": "2026-12-12T02:23+00:00"
-      },
-      {
-        "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-        "time": "2026-12-12T01:28+00:00"
+        "title": "ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbTJJNG9Cdm9JcGMySjJpMnQ3dm1hTVd1STMwLWtUeUVVa3JiV1ZFQmM0dl9icDFodUZFT1diUm9WU2JDb1BDYVVBS3IwNjlhRjVlWnVoandKaG00UEFXc1J1TGd6Q3ZFRDNyRzdvSGV0NFZWbFo0S193SmJGN2liQXk4OHloQ1dFUmhkZUR4eFY?oc=5",
+        "time": "2026-12-13T04:18+00:00"
       }
     ]
   },
