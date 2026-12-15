@@ -1,27 +1,19 @@
 {
-  "updated": "2026-12-14T07:10+00:00",
+  "updated": "2026-12-15T13:29+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-11",
+      "date": "2026-12-15",
       "status": "closed",
-      "open": 25590.35,
-      "close": 25921.8,
-      "prevClose": 25719.45,
-      "change": 202.35,
-      "changePct": 0.79,
+      "open": 26017.2,
+      "close": 25900.6,
+      "prevClose": 25931.5,
+      "change": -30.9,
+      "changePct": -0.12,
       "history": [
-        {
-          "d": "2026-11-11",
-          "c": 25255.05
-        },
-        {
-          "d": "2026-11-12",
-          "c": 25299.35
-        },
         {
           "d": "2026-11-13",
           "c": 25144.3
@@ -101,77 +93,85 @@
         {
           "d": "2026-12-11",
           "c": 25921.8
+        },
+        {
+          "d": "2026-12-14",
+          "c": 25931.5
+        },
+        {
+          "d": "2026-12-15",
+          "c": 25900.6
         }
       ],
-      "monthPct": 2.64,
+      "monthPct": 3.01,
       "gainers": [
         {
-          "symbol": "TMPV",
-          "name": "Tata Motors Passenger Vehicles",
-          "close": 266.65,
-          "changePct": 3.35
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "close": 2042.6,
+          "changePct": 2.59
         },
         {
-          "symbol": "AXISBANK",
-          "name": "Axis Bank",
-          "close": 1467.5,
-          "changePct": 3.05
-        },
-        {
-          "symbol": "INDIGO",
-          "name": "InterGlobe Aviation",
-          "close": 5820.0,
-          "changePct": 2.75
-        },
-        {
-          "symbol": "BAJAJ-AUTO",
-          "name": "Bajaj Auto",
-          "close": 10450.0,
+          "symbol": "SBILIFE",
+          "name": "SBI Life Insurance Company",
+          "close": 1813.0,
           "changePct": 2.2
         },
         {
-          "symbol": "M&M",
-          "name": "Mahindra & Mahindra",
-          "close": 3480.0,
-          "changePct": 2.17
+          "symbol": "LT",
+          "name": "Larsen & Toubro",
+          "close": 4261.0,
+          "changePct": 2.05
+        },
+        {
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "close": 8460.0,
+          "changePct": 1.59
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise",
+          "close": 9576.5,
+          "changePct": 1.45
         }
       ],
       "losers": [
         {
-          "symbol": "DRREDDY",
-          "name": "Dr. Reddy's Laboratories",
-          "close": 1367.8,
-          "changePct": -3.47
-        },
-        {
           "symbol": "INFY",
           "name": "Infosys",
-          "close": 1204.0,
-          "changePct": -1.95
+          "close": 1164.1,
+          "changePct": -2.11
         },
         {
-          "symbol": "ADANIENT",
-          "name": "Adani Enterprises",
-          "close": 2475.4,
-          "changePct": -1.48
+          "symbol": "POWERGRID",
+          "name": "Power Grid Corporation of India",
+          "close": 263.5,
+          "changePct": -1.77
         },
         {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1536.1,
-          "changePct": -1.31
+          "symbol": "BSE",
+          "name": "BSE",
+          "close": 4060.0,
+          "changePct": -1.43
         },
         {
-          "symbol": "ONGC",
-          "name": "Oil & Natural Gas Corporation",
-          "close": 219.29,
-          "changePct": -0.95
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports and Special Economic Zone",
+          "close": 1837.9,
+          "changePct": -1.32
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 516.2,
+          "changePct": -1.19
         }
       ],
       "breadth": {
-        "up": 34,
-        "down": 16,
-        "unchanged": 0,
+        "up": 23,
+        "down": 26,
+        "unchanged": 1,
         "total": 50
       },
       "region": "India",
@@ -402,46 +402,46 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Indian Stock Market Outlook for 14 December: Sensex and Nifty 50 Expected to Open Higher",
-        "source": "India News Network",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTDFOVHNCSF9wQ3djSzZDQjRycERKMHNpcTNZaUNlRUpvS3VOb2Z2cHExUHQ0QkJISndUNXEydllReXY1d21QY1pfemRuWlVWRVBMdXJLOW9jZmJKMXdaaTZkTzExOWNxOXpPYXpQUEd0YzVobWdrbXBjTFQzM1g3N0FoZUk2dGJTOHpLR3F1X2RVVzhEQWpyXzREMHVCY0hxVWdjN3ZHOGxJZUl6clZJTWo4SEpZMkJrSWpvOEJB?oc=5",
-        "time": "2026-12-14T06:57+00:00"
+        "title": "Alive News Faridabad - राजनीति, मनोरंजन, खेल और व्यापार की नई खबरें",
+        "source": "alivenews.co.in",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanBjTVFfVmxZR0E4bXRUSUtXLW42MlJUZE9xemplSjFjOFBCdjBYZGdrSWFwOU1uQVdHVXNPM1B4bHJxQlZkVjI0MW1Qc19uUU1CU1duOGxlcnh1RllSM2VTQXNQZ2dhV3IxdVNFOVkzQ2t6U1h1aW52T1I3TDgyZzVSWW80czYtUHB1ajZ5bw?oc=5",
+        "time": "2026-12-15T13:15+00:00"
       },
       {
-        "title": "Quick Heal Technologies hits 10% upper circuit; stock up 81% in 9 sessions",
+        "title": "Green Energy Stocks Witness Mixed Trading As Select Gains Offset Heavy Selling Pressure (15 December 2026)",
+        "source": "SolarQuarter",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdEwyUHVEQlp2S1JHVnU1Qjg5cUJTZ3IycTJHMGM0Z3ZSaHh2X0R0OVJvMG1TWEtvWTFURkNEM0t4SzR5b1VjV0w5ZTQ4RDV0Nm5kU1NPcW1JUUVQckJyTUZwU05kdHFfN21QQzBORHlKSEsxcnFVb0F1X3pJQmFRLWc5Ukd5Wkc0MDAya1lmeVhUUmxNUW1pNHU1ZWp6S0FvLW9jbTJRdklGNHpvRm9CQVFoWHNWeW4zN3BWd3FTWXdNam5XVGxybjUtZUlNeGotSVNxOTRmbDc?oc=5",
+        "time": "2026-12-15T12:40+00:00"
+      },
+      {
+        "title": "Kotak Neo: Nifty-50 to Hit 28,980 by Dec 2027, 12% Gain",
+        "source": "Rediff MoneyWiz",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmMzcGF4cTFZQTFQaHpYcmxFMGpUbTBRNzNPWVRzOS14QUpMcW5YVXVTZVdkU0pvb2hkZHVfRC1leW5FWVNxN3Z1X3Nrc1ZFNEgyQUI0a1B3VmVQczViVVI3QnFvQ2RldWU0OUF4MTFVcTNYYlgzVkRQQjFkMzZ5dlJTWl9FR3VpMG5YWlA2ZmpGcHlUWlBwdDFob1BmSTUwcUdBUW1xb9IBrAFBVV95cUxNcVdzZ3FFSG53Z2FCRjNKMU1SdnBPaThRSUp4NEJKakVRNkhpYl9NOXFOU082aXJjQXFESF8za21ScXljcUw5TE1zU0xJMndZMnctM1VMWUg2VVlzSjQ0VU00eWN1VXdSREs2c0t0WnQ4Ti1zZkZueVJFWDlrUjVJclpUaW1QUFM1anB1YlJWMGI2bVFOM1VRY09Oc202NE9KdnR6YTRGLWVnSGxs?oc=5",
+        "time": "2026-12-15T12:39+00:00"
+      },
+      {
+        "title": "NSE Market Cap Tops Rs 6 Lakh Cr, Ranks 9th",
+        "source": "BW Businessworld",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNazJIOExuZUVqZm5BeFhLdFZvOUxqTjF4elpXZnBFbVRWZzB1dy1mNlB6NndxUmxjcjJ2RWh2UlZzYWgzQWJvQjRrUHg2cUl6cG5BRlF6bXJtTklBOUg4VTdtNFJpUEJuQzVKZDV1ZkR6dFg1c1pVV1BMRkc3QzU0Yy1fanU4eUdsUEZNV1Zibw?oc=5",
+        "time": "2026-12-15T12:16+00:00"
+      },
+      {
+        "title": "Sebi eases executive pay disclosure norms for asset management companies",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeWgzSmVMUzNXd2h4UVR2SE40NnpxVjczbFFkbUJ1OTRNMzJQaHRJd3RsTEpRUkloT2NFNFVsazY0bjQxdEhHY2prMUd0ZUhPUmhZSmVTbWkzSER4VmlwQzJ4dGg2eDVFQnNMTDZOY2UwYXpMckVaUlplMHRUek5pTXlXQ25UcUkwd2gtbnhJYm1ZVjlFalJpTmx1RjRoV0Nkakg2ckFPQTRJRThwbTZpdGdULXRxSFZTem1DckdlTnlKRW9RWHJKeUUxVXJ0VURwUmdzVdIB2gFBVV95cUxQcjh4eHhzbl9saDZaNUFyWWFVeXZUQnpDZTVwYkpmV2tmVkRQTDlsTkFkNTlKbHNSWEVnVDhpbnIxSWVnbkJTRkpjcURFd1BxN0M1LTBZNXR1MFVJZjVtZWxJdXgwWGxoR0lmRG9xVnNWYktya3J2cWozUWQzSEpHTlVOeC1WNGJCLTVEX1VLbjY5TVJJaU5UcENrMjNzY1VpTTI2UVBOeVEteWg4cjFkNTdPX00tdEl6RDNnMGh5WUctdzBqMmd5TUdrNTNVSk5wcVF0QXlDNlBTdw?oc=5",
-        "time": "2026-12-14T06:57+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTFKRld4YUF1c3BMZm1OWklnb2taV0Y0UVVNR0gwLWF3NWZpVmxiUjdqUGU4aTU2MjhxaEJuR1o0N0U1dVZPTVhQb2FRamR6R2JsbU5VUV9GZk9seVJ2d0NkV05VbzBQY21DN293OTF6eEdKSXYzYjI0MmdPalVtUVdMWWs4U2w1dFpGUmxBV3JnQW5wN2V2cmhhQjdxSENQT0FHOW1MVXU5NnVTbVVDRFFpM29GSE9UelJITWowM2QtU3RlS0JHdWM5bXZ1dlIyNWdiVXpB0gHbAUFVX3lxTE40cUl2a3Rfd044TmZLV2JiYXZSejZGaTRDYnV4MkhIbU9sY0ktcTQ1QVNVc1RUWjRjanBMVG95aXA3U3BNUm5hYUVKRWNZbXdFTHQwZjFwbUJHd2x1bVo2dW9mNjBvR0kxOVN6Ukdkdmt4aFdMTldYNkRLNV9MWnZFSVM1NEcwMGNRSU1RN1ZkZlI2Ynl5VUpUV3ZVY3ZPSE9KN3U5VldhSEFrVHpLSF91NS1scGNOZnRZZXluckJheHJjTFh2OEFkVl93bEp2dkhqVEhKVWhGdzVRbw?oc=5",
+        "time": "2026-12-15T12:11+00:00"
       },
       {
-        "title": "Defensives' profit share approaches 2008 lows as cyclicals surge: ICICI Sec",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNTkR5cFRvaF9UcjE0OFBTRE9fYm5xTzRLWl9zQ2wxYV9McjZDT2J0dFQ5ckM5VFJTWTNiRVU0VXQzRXhfdURnTEdhWEhyZzllWS1RZkFDdnEwTHNYcTdEZGFBWFdQdFlzLTdJVzFiLXVlSkZLdDI5WDc2RDNVX1d2ZmpvandwME1obDBKdnptZFVQLS1wa3QxWURoWE9pZW8zNjd6RXlVdFM4QlRldkhpMWxuSWNkM1Rad1liMUhZaWxJaDlvVkNFV05WcFI1SElmVzlZMmRjUdIB3AFBVV95cUxPZDdBV2E0dW11LTljdDFoYjZFWFFVX1Y3R0VHVXo4VUlMQTZXX1lkRmNUSGJEenQ2aDNVeFZIVXRBeDNaSXIya0pzNlNaSWNxdkN3cHhwUzFrOXFuTEpLazVXSlJqVEdTUmVnYmVfaTRSaEF4R2RyalhMVkk1QlpDOGh5U25zWlZpOWgtXzJxZVlQZV9ESUtGSFFBdFVvanJfb1hiNWVfZ2ZiUThqUzV0dGxvT1d5MXJrSUFPaWZVZjhiX1g0cmFWc25pdnhwckxCTVVOcGxZQWRYcTFF?oc=5",
-        "time": "2026-12-14T06:41+00:00"
-      },
-      {
-        "title": "Mid Day Bell: Nifty Dips as Consumer Durables Drag, Auto Stocks Shine",
-        "source": "scanx.trade",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPNTlzWENvYTExbEJSNDFWYkVjcll2MjUxbE5PZXNGUUpoekFxcXM0NDVEdTJNWE9IMzhRZ19kSXZwY1pNMWZmdWJMWk1mXzRWU2dmNTAwekFZVTI5NHVRS2FjTXZrdlpOM1NqUXhvNDFYRHNFUkI1X1VCUVdXblJtREo3SFVGdFdVNmhEX2xwSDg1X3JVUWtmYVI3S01wTllKRzVzT2VYV2dZbFpaMkJoRndlYlVUVnJybU1fSkxtZGJ3R3VyTW9ncVpiV2J2cEp0Uk43MWxadWxqQnF4MXFYM193ZzgwMWE3NmdDREM3RWhHak9IblI1eVVDNA?oc=5",
-        "time": "2026-12-14T06:35+00:00"
-      },
-      {
-        "title": "Nifty PSU Bank index slides over 2%, PNB down 4%: What's behind the fall?",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQnI3SE1pZm10RXdpM05uTlcwb0NFZ3lfY2FnMlk3cFVsV2pRQ0h2OUZwQUNsWGZQa2V5dGpURi1qMDJoSUhzY1JkSk01NnlqLXB3S3V2bmhxT3U1VDRtOEJ3LWJiQWhHb011cTE1XzVGU3M3Tk1TaEIyR2xueU5pdTZfelQyanl2VDJYYmxZOEVzV0M4UzdKWHNNdkxGSnJQc3dzSWgwUkdiVnVPbVlndGdTX1FqYldpOGpJWFRrZm5yNEJieWdlalNvREJlZVpy0gHWAUFVX3lxTE9JZ2VfVFBYd0hWOUJiRnlyZlRhdW9zWF9qRnVvQXdKaF9uX0JNUWFsbVhOb216R0FYd1FMUDFrMmM5R010N2FtWFoyaVU2Q0U5dUJCcVVaRWdqZ0xsNUhxZjhtUmN1S3hfQkhkaC1DSXJGR3QxeWxCTEZBVndRVzVLdUoyNnJzZ24yV3prVk9xYThEcGUxRUZXdHNtS3JXM05KZUFNT25aWFJ5N1FSenRtQXctQ3ZwbUxZRjI0TGlTLWtCSHBCRVo1U1dsX3JCZk5nalFoalE?oc=5",
-        "time": "2026-12-14T06:30+00:00"
-      },
-      {
-        "title": "SFC ENVIRONMENTAL TECH L Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MThlNEJFTWM1bnQzeWJaZ2dvYXlqUVNueXFsbUM3cHh2S0xnMjVhUms1ZkN4Y1ZUVEJfOWNHbjE4Q0F1aTZmVkdURGhORlVhbE9EWkw2SzNWSWdaRll4N1AxWWhWdG5ZR2RxUUR0bW0?oc=5",
-        "time": "2026-12-14T06:21+00:00"
+        "title": "HDFC Nifty Metal ETF Share Price Today,, HDFCNIMEG Share Price NSE, BSE",
+        "source": "Business Today",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDJXdTRONWFCb3lIa3V3MDEzNnZzLV9FRm5xYkhmTm9PYmVqU01NU2djRENNdDhSMndnZ1VfcWtBaXdPcjdiemowXzVhemxXcmdTWndKc1pIdHZLUlRxa0FXbEhuUVlMNEZwMkg3c3ExVml4NGRRdkZzNXJKTW5sLQ?oc=5",
+        "time": "2026-12-15T11:49+00:00"
       }
     ]
   },
   "short": {
-    "id": "QleE5AKLIjU",
-    "title": "How Does an Algo Pick Stocks? Neural Network Explained",
-    "published": "2026-12-09"
+    "id": "SAWYFsq1xPg",
+    "title": "What Is ROCE? The First Filter for SIP Stocks Explained",
+    "published": "2026-12-14"
   }
 }
