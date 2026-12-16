@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-15T13:29+00:00",
+  "updated": "2026-12-16T12:28+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "status": "closed",
-      "open": 26017.2,
-      "close": 25900.6,
-      "prevClose": 25931.5,
-      "change": -30.9,
-      "changePct": -0.12,
+      "open": 25791.15,
+      "close": 25666.7,
+      "prevClose": 25900.6,
+      "change": -233.9,
+      "changePct": -0.9,
       "history": [
-        {
-          "d": "2026-11-13",
-          "c": 25144.3
-        },
         {
           "d": "2026-11-16",
           "c": 25291.1
@@ -101,77 +97,81 @@
         {
           "d": "2026-12-15",
           "c": 25900.6
+        },
+        {
+          "d": "2026-12-16",
+          "c": 25666.7
         }
       ],
-      "monthPct": 3.01,
+      "monthPct": 1.49,
       "gainers": [
         {
           "symbol": "SUNPHARMA",
           "name": "Sun Pharmaceutical Industries",
-          "close": 2042.6,
-          "changePct": 2.59
+          "close": 2084.3,
+          "changePct": 2.04
         },
         {
-          "symbol": "SBILIFE",
-          "name": "SBI Life Insurance Company",
-          "close": 1813.0,
-          "changePct": 2.2
+          "symbol": "NESTLEIND",
+          "name": "Nestle India",
+          "close": 1315.0,
+          "changePct": 2.03
         },
         {
-          "symbol": "LT",
-          "name": "Larsen & Toubro",
-          "close": 4261.0,
-          "changePct": 2.05
+          "symbol": "TATASTEEL",
+          "name": "Tata Steel",
+          "close": 162.26,
+          "changePct": 1.41
         },
         {
-          "symbol": "EICHERMOT",
-          "name": "Eicher Motors",
-          "close": 8460.0,
-          "changePct": 1.59
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare Institute",
+          "close": 1106.5,
+          "changePct": 0.92
         },
         {
-          "symbol": "APOLLOHOSP",
-          "name": "Apollo Hospitals Enterprise",
-          "close": 9576.5,
-          "changePct": 1.45
+          "symbol": "JSWSTEEL",
+          "name": "JSW Steel",
+          "close": 1312.5,
+          "changePct": 0.77
         }
       ],
       "losers": [
         {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1462.0,
+          "changePct": -4.37
+        },
+        {
+          "symbol": "SBIN",
+          "name": "State Bank of India",
+          "close": 1074.0,
+          "changePct": -4.06
+        },
+        {
           "symbol": "INFY",
           "name": "Infosys",
-          "close": 1164.1,
-          "changePct": -2.11
+          "close": 1127.8,
+          "changePct": -3.12
         },
         {
-          "symbol": "POWERGRID",
-          "name": "Power Grid Corporation of India",
-          "close": 263.5,
-          "changePct": -1.77
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "close": 10480.0,
+          "changePct": -2.63
         },
         {
-          "symbol": "BSE",
-          "name": "BSE",
-          "close": 4060.0,
-          "changePct": -1.43
-        },
-        {
-          "symbol": "ADANIPORTS",
-          "name": "Adani Ports and Special Economic Zone",
-          "close": 1837.9,
-          "changePct": -1.32
-        },
-        {
-          "symbol": "KOTAKBANK",
-          "name": "Kotak Mahindra Bank",
-          "close": 516.2,
-          "changePct": -1.19
+          "symbol": "TCS",
+          "name": "Tata Consultancy Services",
+          "close": 2562.1,
+          "changePct": -2.58
         }
       ],
       "breadth": {
-        "up": 23,
-        "down": 26,
-        "unchanged": 1,
+        "up": 13,
+        "down": 37,
+        "unchanged": 0,
         "total": 50
       },
       "region": "India",
@@ -402,46 +402,46 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Alive News Faridabad - राजनीति, मनोरंजन, खेल और व्यापार की नई खबरें",
-        "source": "alivenews.co.in",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOanBjTVFfVmxZR0E4bXRUSUtXLW42MlJUZE9xemplSjFjOFBCdjBYZGdrSWFwOU1uQVdHVXNPM1B4bHJxQlZkVjI0MW1Qc19uUU1CU1duOGxlcnh1RllSM2VTQXNQZ2dhV3IxdVNFOVkzQ2t6U1h1aW52T1I3TDgyZzVSWW80czYtUHB1ajZ5bw?oc=5",
-        "time": "2026-12-15T13:15+00:00"
+        "title": "Sensex, Nifty crash: Why banks and IT stocks failed to hold gains",
+        "source": "THE WEEK",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaXFLUXV5MUJHZkZjV2VtcHVsRTJnekpkZEE1YnktbTBKTDJnYUUyZDBBbzhleE1CSURVOEpTeVlCc2RmaThscWM4Yi1oV0tJZ19sTmhSaDQtWjl5eHA1OE85TU9fQ3NjVFJQY0w2cUt6X2RFR3FqVmkwYUdGcFJPR0Jyd3gyYnNyYnpWZWp2bFdmZjYzbUVXZTVyUkdtS29vdHdGbDFfaUxrR19SNXFKcHM2Q1pXSm8?oc=5",
+        "time": "2026-12-16T11:28+00:00"
       },
       {
-        "title": "Green Energy Stocks Witness Mixed Trading As Select Gains Offset Heavy Selling Pressure (15 December 2026)",
-        "source": "SolarQuarter",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdEwyUHVEQlp2S1JHVnU1Qjg5cUJTZ3IycTJHMGM0Z3ZSaHh2X0R0OVJvMG1TWEtvWTFURkNEM0t4SzR5b1VjV0w5ZTQ4RDV0Nm5kU1NPcW1JUUVQckJyTUZwU05kdHFfN21QQzBORHlKSEsxcnFVb0F1X3pJQmFRLWc5Ukd5Wkc0MDAya1lmeVhUUmxNUW1pNHU1ZWp6S0FvLW9jbTJRdklGNHpvRm9CQVFoWHNWeW4zN3BWd3FTWXdNam5XVGxybjUtZUlNeGotSVNxOTRmbDc?oc=5",
-        "time": "2026-12-15T12:40+00:00"
+        "title": "Sensex and Nifty 50 Plunge: 5 Key Reasons Behind Today's Stock Market Fall",
+        "source": "FlipItMoney",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNWNVT2MtOG5hMEs5a2xyakMxeHE1S19PaEJnUjBnV0FMZzBpNzdmRlhmazdPbnV4U0s1R0NXZjdwbHdIdFRLXzNxTWNzaW1qSVhWT0JXTmZwNW1PcjViQmcybi1iUDJRa0szZWhLMlFHM3BRR3pScDVlXzZidTVfZ2VFUDJJOHNyRWJVb1BLWWdacFBDVncxemdQb3NZN3dQ?oc=5",
+        "time": "2026-12-16T11:22+00:00"
       },
       {
-        "title": "Kotak Neo: Nifty-50 to Hit 28,980 by Dec 2027, 12% Gain",
-        "source": "Rediff MoneyWiz",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWmMzcGF4cTFZQTFQaHpYcmxFMGpUbTBRNzNPWVRzOS14QUpMcW5YVXVTZVdkU0pvb2hkZHVfRC1leW5FWVNxN3Z1X3Nrc1ZFNEgyQUI0a1B3VmVQczViVVI3QnFvQ2RldWU0OUF4MTFVcTNYYlgzVkRQQjFkMzZ5dlJTWl9FR3VpMG5YWlA2ZmpGcHlUWlBwdDFob1BmSTUwcUdBUW1xb9IBrAFBVV95cUxNcVdzZ3FFSG53Z2FCRjNKMU1SdnBPaThRSUp4NEJKakVRNkhpYl9NOXFOU082aXJjQXFESF8za21ScXljcUw5TE1zU0xJMndZMnctM1VMWUg2VVlzSjQ0VU00eWN1VXdSREs2c0t0WnQ4Ti1zZkZueVJFWDlrUjVJclpUaW1QUFM1anB1YlJWMGI2bVFOM1VRY09Oc202NE9KdnR6YTRGLWVnSGxs?oc=5",
-        "time": "2026-12-15T12:39+00:00"
+        "title": "Share Market Today: Nifty 50, Bank Nifty | Dec 16, 2026",
+        "source": "Liquide Blog",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYWU5eEZLNTl3Qk1yV0dVb0k3QzJFQnFjQXFkQ2lvMVNuT0Q5eXA2aG9YS2s5eU01TU9rcFRjbWZTWGlyUE8xODhxMlRQNkZsWVpNRVJaS3hhNUh5UlZ4Q0M5aWxnaHFYbno4Z2VIdU9vMmZ6VDAzdWR4SFhSUXBVdjNNU1VKMEJWbE9pQXg5aEg3b2Q1TmRXMTAweXhwdk50RG1Ud0FOUXlsWUltRTloVTJDLW9ienFzZ0RLQ3RTOUdobUVYendlSUdRMVMzTURXNFRGeQ?oc=5",
+        "time": "2026-12-16T11:15+00:00"
       },
       {
-        "title": "NSE Market Cap Tops Rs 6 Lakh Cr, Ranks 9th",
-        "source": "BW Businessworld",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNazJIOExuZUVqZm5BeFhLdFZvOUxqTjF4elpXZnBFbVRWZzB1dy1mNlB6NndxUmxjcjJ2RWh2UlZzYWgzQWJvQjRrUHg2cUl6cG5BRlF6bXJtTklBOUg4VTdtNFJpUEJuQzVKZDV1ZkR6dFg1c1pVV1BMRkc3QzU0Yy1fanU4eUdsUEZNV1Zibw?oc=5",
-        "time": "2026-12-15T12:16+00:00"
+        "title": "Hitech Corporation Limited Delisting Effective December 30 at ₹426",
+        "source": "Multibagg AI",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOazk4WjFoekdzeEg1dWlvTWVuQ21KUlRLN2p0NlB6MTBINGRCWWJ3cGJmT1c5V29XV0I4c2E0U01EZ1o1LTktRkxoNnVzc09RMXdlR0NGb3BIQlVIWkh2RHYtRWdaQXltRWF2QjhDa3I5Uzd6X2g5T2NMLTVzMzVSYkNUVTJ0aDBKaW1WMU41b3dQY2s?oc=5",
+        "time": "2026-12-16T11:13+00:00"
       },
       {
-        "title": "Sebi eases executive pay disclosure norms for asset management companies",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcTFKRld4YUF1c3BMZm1OWklnb2taV0Y0UVVNR0gwLWF3NWZpVmxiUjdqUGU4aTU2MjhxaEJuR1o0N0U1dVZPTVhQb2FRamR6R2JsbU5VUV9GZk9seVJ2d0NkV05VbzBQY21DN293OTF6eEdKSXYzYjI0MmdPalVtUVdMWWs4U2w1dFpGUmxBV3JnQW5wN2V2cmhhQjdxSENQT0FHOW1MVXU5NnVTbVVDRFFpM29GSE9UelJITWowM2QtU3RlS0JHdWM5bXZ1dlIyNWdiVXpB0gHbAUFVX3lxTE40cUl2a3Rfd044TmZLV2JiYXZSejZGaTRDYnV4MkhIbU9sY0ktcTQ1QVNVc1RUWjRjanBMVG95aXA3U3BNUm5hYUVKRWNZbXdFTHQwZjFwbUJHd2x1bVo2dW9mNjBvR0kxOVN6Ukdkdmt4aFdMTldYNkRLNV9MWnZFSVM1NEcwMGNRSU1RN1ZkZlI2Ynl5VUpUV3ZVY3ZPSE9KN3U5VldhSEFrVHpLSF91NS1scGNOZnRZZXluckJheHJjTFh2OEFkVl93bEp2dkhqVEhKVWhGdzVRbw?oc=5",
-        "time": "2026-12-15T12:11+00:00"
+        "title": "Gift Nifty Signals Gap-Up Opening; Sensex, Nifty in Focus",
+        "source": "HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPblJEMkhoMDFBcHpqOVdXQWViX2RhY1lrZGxHRktxSXhaRkE2M3VnbDVnc2QzSFJJWkJWNkExOWJXd1BlUFBGQkhGTEpzYmdGTmh6NTBVbkZ3S25yQjdBVWd6dGlBSEx0SzIzUFk5ajVEYWZJbUt5M2FCUGU0OGRWaWhCZDBaTmdIR2JPbXVyVjg4UQ?oc=5",
+        "time": "2026-12-16T11:05+00:00"
       },
       {
-        "title": "HDFC Nifty Metal ETF Share Price Today,, HDFCNIMEG Share Price NSE, BSE",
-        "source": "Business Today",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZDJXdTRONWFCb3lIa3V3MDEzNnZzLV9FRm5xYkhmTm9PYmVqU01NU2djRENNdDhSMndnZ1VfcWtBaXdPcjdiemowXzVhemxXcmdTWndKc1pIdHZLUlRxa0FXbEhuUVlMNEZwMkg3c3ExVml4NGRRdkZzNXJKTW5sLQ?oc=5",
-        "time": "2026-12-15T11:49+00:00"
+        "title": "Sensex Crashes 900 Points, Nifty Falls Below 25,700",
+        "source": "HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUUNPU09uSEZuM3c3ekg2OWdEUTZmUjQtckJmc2dnTFJlQ19KUlpBU1N4dDVHeVNTR0xoV01EQndtNE9yZ3F4ZkJVMlNwckFMankxR2pvOE5nNTdyYnQwbHpvQm4wZFNpVmhiaEQxOTV1WXZtSlNycDk0ZGhOczh6NV9jemRjdzdmcDhlc3d1VlNiUjJqNTBxaXEyWWZsSW9OMDF3aWdqS0Q0Mzg?oc=5",
+        "time": "2026-12-16T11:01+00:00"
       }
     ]
   },
   "short": {
-    "id": "SAWYFsq1xPg",
-    "title": "What Is ROCE? The First Filter for SIP Stocks Explained",
-    "published": "2026-12-14"
+    "id": "77vmBMWxr6Y",
+    "title": "IT Stocks Fell 2.78%, Nifty Only 0.96%: Diversification Explained",
+    "published": "2026-12-16"
   }
 }
