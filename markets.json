@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-17T01:34+00:00",
+  "updated": "2026-12-18T06:43+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "status": "closed",
-      "open": 25791.15,
-      "close": 25666.7,
-      "prevClose": 25900.6,
-      "change": -233.9,
-      "changePct": -0.9,
+      "open": 25596.2,
+      "close": 25660.25,
+      "prevClose": 25666.7,
+      "change": -6.45,
+      "changePct": -0.03,
       "history": [
-        {
-          "d": "2026-11-16",
-          "c": 25291.1
-        },
         {
           "d": "2026-11-17",
           "c": 25387.4
@@ -101,77 +97,81 @@
         {
           "d": "2026-12-16",
           "c": 25666.7
+        },
+        {
+          "d": "2026-12-17",
+          "c": 25660.25
         }
       ],
-      "monthPct": 1.49,
+      "monthPct": 1.07,
       "gainers": [
         {
-          "symbol": "SUNPHARMA",
-          "name": "Sun Pharmaceutical Industries",
-          "close": 2084.3,
-          "changePct": 2.04
+          "symbol": "TRENT",
+          "name": "Trent",
+          "close": 3221.0,
+          "changePct": 2.08
         },
         {
-          "symbol": "NESTLEIND",
-          "name": "Nestle India",
-          "close": 1315.0,
-          "changePct": 2.03
-        },
-        {
-          "symbol": "TATASTEEL",
-          "name": "Tata Steel",
-          "close": 162.26,
-          "changePct": 1.41
+          "symbol": "ITC",
+          "name": "ITC",
+          "close": 304.4,
+          "changePct": 1.91
         },
         {
           "symbol": "MAXHEALTH",
           "name": "Max Healthcare Institute",
-          "close": 1106.5,
-          "changePct": 0.92
+          "close": 1127.0,
+          "changePct": 1.85
         },
         {
-          "symbol": "JSWSTEEL",
-          "name": "JSW Steel",
-          "close": 1312.5,
-          "changePct": 0.77
+          "symbol": "DRREDDY",
+          "name": "Dr. Reddy's Laboratories",
+          "close": 1395.1,
+          "changePct": 1.76
+        },
+        {
+          "symbol": "ICICIBANK",
+          "name": "ICICI Bank",
+          "close": 1659.5,
+          "changePct": 1.6
         }
       ],
       "losers": [
         {
-          "symbol": "HCLTECH",
-          "name": "HCL Technologies",
-          "close": 1462.0,
-          "changePct": -4.37
-        },
-        {
-          "symbol": "SBIN",
-          "name": "State Bank of India",
-          "close": 1074.0,
-          "changePct": -4.06
-        },
-        {
           "symbol": "INFY",
           "name": "Infosys",
-          "close": 1127.8,
-          "changePct": -3.12
-        },
-        {
-          "symbol": "BAJAJ-AUTO",
-          "name": "Bajaj Auto",
-          "close": 10480.0,
-          "changePct": -2.63
+          "close": 1095.2,
+          "changePct": -2.89
         },
         {
           "symbol": "TCS",
           "name": "Tata Consultancy Services",
-          "close": 2562.1,
-          "changePct": -2.58
+          "close": 2495.0,
+          "changePct": -2.62
+        },
+        {
+          "symbol": "BSE",
+          "name": "BSE",
+          "close": 3953.0,
+          "changePct": -2.11
+        },
+        {
+          "symbol": "HCLTECH",
+          "name": "HCL Technologies",
+          "close": 1433.5,
+          "changePct": -1.95
+        },
+        {
+          "symbol": "SHRIRAMFIN",
+          "name": "Shriram Finance",
+          "close": 871.6,
+          "changePct": -1.84
         }
       ],
       "breadth": {
-        "up": 13,
-        "down": 37,
-        "unchanged": 0,
+        "up": 19,
+        "down": 30,
+        "unchanged": 1,
         "total": 50
       },
       "region": "India",
@@ -402,40 +402,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Sensex and Nifty pre-opening: Trading setup for the day",
+        "title": "Mid Day Bell: Nifty Edges Higher as Consumer Durables Lead Gains",
+        "source": "scanx.trade",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxORGo0SE03MHppbjg1RHhkcjN3TURFNVlhNE1OZXpKS0RUZUhzRmpxNl9ISkpQZU1qOEl1cXZBSXBDa1V3bUhIWW1EZjlNS2kwSGZfZnBWMHJGMENQNEVMVW9kM2RXcWxoSXloWGF4bTBPSHNILU11N05MVTQ4SXM5cmE4WnMxSWVFaGpfSTRicW1QcklYUk8zbUZXRGFJeDUtUXdJU2dxT0Ixd1VIbWJoNldPcHhsTmctbnFMM3J2WGluSnZOYXRreXZQY2FQMEkySWRVUFNVdnU2Um5jQTBIV05IS2dMQTFJbE44WUozYjJhdkJIM2ZQQVhHOA?oc=5",
+        "time": "2026-12-18T06:35+00:00"
+      },
+      {
+        "title": "Explained: What Accenture’s Q1 earnings mean for TCS, Infosys, Wipro ahead of Q3. Jefferies, Nomura, other",
         "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRE5nM1JCeGptY2dNSzZFcEZHLXNBY1FwSy1rd3VrZUk5OUxHYkFKeW1JR0dqWlhuZ1E4UkdrdWxuekJvLVVLR3RkODlCQnl0dlA0VUpKWFA4MmxNQVVzcXB2cTM2U0Y1NVBnWDNRNEtLeXdPZW95dGhzcVF1NXJPd1JhQ244QW1aLS00d1J3bi1QMWE0SWtBLVU3U0NScnFRWDJBQjNSalhTbG1Ccmd6bHRCSDFfWjJzTFhpc1lYZjdUcEhDWlA40gHMAUFVX3lxTE9XMmdBOXpnczA5VExDbzcyODRTNVItYUtOa2VFNXRGWFcydUhYQk9oeGhILWpTVlVYLVVVUUJ4NC00VVZLX0tWSFhKWVdwR1g4d2UyVW9xX1R0VHdWS2Jma3F5eENGT1BPS04waFRmRk5qZ0ZpR2lvVDVmYlVrZ1JyeGtPN2RDZUN6b0UzdmdobUN2S1QzdlpfRnQwU2M4Y1IzcW03d1FYdDBaN1RJMnc1YjNTc1FYTlYwS2R2aFJQMUVSdF84Y242R2RReQ?oc=5",
-        "time": "2026-12-17T00:30+00:00"
+        "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNNW9FZ2pncVlsd0dOUExWVEgzU0JXa2RLUjRKbmNXSWdVU1dfYWJPQWlRNV93c19jbEZLV3E1TWt1NXdILS1CZFg4a29DdGtJRHVGUm1BbGMzRDFPT0NmQmVnWnhxbTREVjR3SUQtUHBxQVNYMk1rSDdPaXloV0FkU2ZUR3NGc3RmdEVwTHVvaHFMaTlpbVFtNTE1U0NKTFRsZzZJbG1yNFl2Wm5EYi1EblZwR2NzTkRfdlViajNFV29LMzR1OWZXOC0wZ1BibEpZcmxpRnNBNnE4dmdTWkpNckYwQVJoUlhGMUhTSEt6M0wzVS00VGNPckx4YVhpNTF0QTZIb3Nwb3FLanpxeDJIRmVGNnowRllsd3VyS9IBlgJBVV95cUxPYmNmSDdaSmxnb1RPQ2g1OE1yUkExMXoySF8zR3lhN00zVnpLSFRjcWVKMXNfWVF6THg4dmdiWHNXWmgta3lwQ3JLMW5MWXFucG1memM3SVRRaG9ITzM3dTRsekxCV1htTjNmR3ZUVVZTS1l1bXpVV21NRVdoWG1UcmoxekNHMklydGZJYk91MFFyUXVPSFBOd2I2M0EyUU11NERudUVrUWRibDI3Z1liUzIxUmljRGw4cWpSa3liQU12TWJ2YXhOWldpUC00Mk9BcDZ3NzJ5aUV6NE95MHRtRjhSM2V5MGJud0RLMTBvOVRHV3VDd2tESnQ4MVF5V0hoaTFZbHpTNE1HMVJqa3NxeUVXdDVmQQ?oc=5",
+        "time": "2026-12-18T06:23+00:00"
       },
       {
-        "title": "Stocks in news: Jio Financial Services, Hindalco, Maruti Suzuki, Patanjali Foods and Sudeep Pharma",
+        "title": "Bulls in charge! Sun Pharma, Honasa, Urban Company, Ather hit record highs",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcDBkcGxGSFotcDRwTzZqOWhXNDRQdGxpTXFiNldHdjJBUGJOODRlV3VFeVg4RlZ4aGVYRy1USEVSUDJ6dzJKWm9QNzNuMm96R19aWkNhVUNfcVR2cGN5NmVuYlRSNGFhUjFPejBiOTdIb05ZaGF5OVItdk43SlZlaW1meUtBeGpIbmw5NTNrcG9hMVhsdlFjUmtPTG5rbVkwZlIwVlZoR3FuN1FqUHRSeU8zZk82NDZFS3BuZHdCcnUzbG56MlFGalFzdVhKTEgtMWkxOW1tcEM4Snd10gHiAUFVX3lxTE0zRFUzQi00Rlh5blI5TDJOY2x4N0N5dUNOcEpZVnZha296S3d6cFI0SHRnTTdfc2d5cHIwcFRLWWpzYzBoQXpRdHJYQVFXbm1RZHpwOTlBNEJaUTZkM2s1QllERGFLOGZ0OFBHUmdtRUhaZHppZ3IyRlJVekEwMVd0MDZuQWFiSldqT1ZSTXhSajBCTk1haWpEZHUyRmFaZDd1VGJ5ZS1wSUNjZ1hULXp5S3o0QjFhcHFzY1pPSVlMRDc1TGpHMV9YSUdvY09pV1phWmVNS3RudnB4Q1ltX3IyMlE?oc=5",
+        "time": "2026-12-18T06:19+00:00"
+      },
+      {
+        "title": "Sensex, Nifty recovery falls short of pushing market into green in 2026. Can a Santa rally rescue investor",
         "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUlhhcjJqNVp2OFdrbEV5OUpuaG5jX0h5bTdaczZuelVNSnVlZVB4Q01acGxJYmcwZXFILUtxVm9HMlZUNGk1a3RqUnJDQmNOcUp0T1JFMk9vSWRkOHVMU05qcF9fVTM1WjZINWVPSXhyS2hYLWhVQ1ZUZXlnQ3RPWWNndmYwWW5fVUc4YU5rVjN6Yks5akRqSV9nTDBud1NiVkt2YnFNR2hlVUUtdmpRZ1g4ZmNlOGNnZmlGcms0aHdpVDFBazg4X3BnbWw1QzMwNEZTYXFGNC1IY0c0bzhtTjdIeHcyYVQ0cHE5LTgtdUx6Yk5Yb3h5dmFoNVDSAYICQVVfeXFMTS1QdFZoNjVfOEhibmJjd2FLTUlKb184UVFMUWNZdnV5X1FhVFR1Nm02NkFnbUV2elpoczVPb242eW1hOHA4dTM1Y3NleDUxSUo5emV6QUZEUTgzbnRwYjhJMWdBYmxvWFAzMjRWMk9zMThudzhOY2tTTkUwZktodEM0RjQ2azg4bzhkbC14MUEzeUlnSWdQaEY1UzlIYnROMm5uendPR3NnUDc0MzZMcGF1bzllQ2xna21IVndWVkh3UThxYWJGZ19KQV9DTDlNck5CTngwT0tUQUZNdDAyOXFQdHJXSGNOSjg5cEVqdGlDb3F3ZDFzcVpwZUU0VDh4bVF3?oc=5",
-        "time": "2026-12-17T00:30+00:00"
+        "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOT0d2MzFicW9XaTlhdmt4ODlfZkdhcl8xaFNQYnlMZkYzRkJpazFuQTRZNlBfNkVWNG4ybVNueDdBVk54RzVlT1pEUjVIQlhjeUI1c1d4X2d6aG02ZnIxT2NySml0U3ZTdW1HMU9wVVhzc1YzeGNISjdCeVREM2xMTjJHeVFteW1GTGgyR2l0WnM4Q3FESjh1V0YxTTFVWTNiWTdDalFhWktvZGRRR1pzSWVxWFdQQkJhVlE3VEdPOFVTTnNUUHVIX25XNi1BcHZNMTFwUVl3cEdiZ3ZsNVpkckJvaGdPd3FXNXZLRWpPMjRfcGxRNmh6UWFLM1QtbGJ4Qm9wZVVsM1BSN3I0UkJvTHBzbGgwaGdy0gGeAkFVX3lxTFB2Y3NaUDkxUTRZR1drOGNyZXdHaGlmb2ZDaGZZZ1NYVDlaNWFETjhacVNmUUQwVnpPVWY0MkN5Zkt5ci0tNnk4VHktaFNtUHhjWjJRU05jVHFMQ3RrcDl3cnExYUlOSVlxbjJHRlA4ZzlsZ2dBdE9yRjZPVEF0Z3ZNTUdhVHQ3eXdaeXZBM3FkRFBnSVlGd2VVRnZPX0xwaDEyR3FjLWdUdjBSalNsVHYzelhWUG9CX1B0OTF4aFlzZWEwa09aYzI1clZfUmo0NjhQZWZnT2lvOFpFQUtFUm9SUDRPUWgycmJId0h1NS13czA3aFBKVlloN0pGdkFCdVQ5TmJ0Q2xmTXNYUG5VUUtldTdwRjFiaEpya0hfSUE?oc=5",
+        "time": "2026-12-18T06:09+00:00"
       },
       {
-        "title": "Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRkplNXN5WDExbjJkNFFSUVV1eUNZRkVHT1hkSTlyRDZJT1cyS0VVRERZU1YtUmJXRjB5cUROUEg5OW53dDVsTU1uY1BIMVkxX1QtYW12dWJrNlk1TllDREl2TEZPWC1jZUxqR2M0dzdQdkk0c3E0VF9TWDMyckV4aW50b0RIajVNeUVPUGVqLVpnVHAzbFBrMGRqSTAxZFdtQm15RUxMQVc3VXhLQnlGS0tuUXIzcEJxNy10RTBfQVctU0hV0gHKAUFVX3lxTE1PRTUta0dCMDY2OVlzMkFSNjdZTWVncjcxMDRtcDZPa1p0b0E4NlNMdUE2QWNyajJkSU5aMGRZLWVyaDhmd3hTUGZuQllEeHk0RVd2M3YtaHlFS0Z5b2NkNlpvYnhFYlQ2c2VpU1VoTTNPVzdoRFhtTU9iNXFxYzRNTDg4RFRuVHJUekRlV1h4TVJ2Y3ZqUU4zcC04LXlHUDlKcGhyLW8xQ3dCQzJONDFZcjU4ZzJyY0g5TTM0Rm5fMnBfOU9fVEdTNXc?oc=5",
-        "time": "2026-12-17T00:20+00:00"
-      },
-      {
-        "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News",
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-        "time": "2026-12-16T23:03+00:00"
-      },
-      {
-        "title": "CALIBER MINING AND LOG L Share Price - Live NSE: CMLL Stock Price & Chart",
+        "title": "Last day before BSE SENSEX rejig: Shriram Finance to replace Trent among top 30 stocks next week on December 21",
         "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zbzRGYi1LMFMxV3ZEM1JqQWJUUDNtclp1Vkd6S3hGeTV4NXRCdWRORmxsWW9kNTR1TVZ5aHIxNlJCLWpRVEQ3OGMxVmpMX19semR0QjlkSVRLbVFJSzdhNnJHLVlYTEp1OHVxLUVwMF8?oc=5",
-        "time": "2026-12-16T22:28+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ0VlSVJYNkl4cHJLeEI2ck95eXVrWXZGcnNnZnpQRWpoS3hLOU05VmdOTkN6UEtvSEItR25wUlFBekthLXJoOFFjbVpfRjNuVzdGdUY1Mk8zNjVGTkJFVzEyR2lPMXhadjVhUWc4ZjdXLWhZNGYwQW1QYWtfSVR5R3c0TUszVy1FSDg2bEhVdmZUSWFqaFhoMFVvZVJvVFRYbHFvS3BnR0planNtR3BYaHBLVmE0aTRQZThZTERNVDQxZmU2RVhkcXg3RVdCMm9YTVF1QlotdWNfck5NU0t1Wkp6MGxRdGhQM2ZTeGhXNHc1SGtwWVRKbnpNM2Uxdw?oc=5",
+        "time": "2026-12-18T06:07+00:00"
       },
       {
-        "title": "VISHAL NIRMITI LIMITED Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DLUpLT3NDN01icmtIVzM5dkhrZGxfX01CMXYwcmo1U3pGTHRIbEs3TEN5dzBhRXppb3dJVUVHTmNJQmpkcVB0SzZBZTlXa2lJWHNSX1RRSTdJWXcwajNWWVc1anM5eWx1cUw5dDJ3?oc=5",
-        "time": "2026-12-16T20:40+00:00"
+        "title": "OYO Parent Oravel Stays Rises 3.85% On NSE Debut",
+        "source": "HDFC Sky",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc0tXZXhuTU41eGxJYzQtd0NHZWVqeWk1X211c0RESTA5QXMwdjZKbExnaWRfSG82bGd4eTV3MkR4VUtLaEJ1NWJZTlIwMld3eUdra0c1RC1RalBhSE1pRlRKc2NaNHQyZDVwTFdIc3J3T3FhTVZYUUpCSlItenJKQ01GQTAzQTQ?oc=5",
+        "time": "2026-12-18T06:07+00:00"
       }
     ]
   },
