@@ -6,7 +6,7 @@ Updates the site once a day, after both markets close (06:30-13:30 IST).
 Sources (end of day, not real time):
   * NIFTY 50 index  - NSE archives, daily index close file (ind_close_all_DDMMYYYY.csv)
   * NIFTY 50 stocks - NSE archives, constituent list + daily bhavcopy (close vs previous close)
-  * Nasdaq-100      - Nasdaq (api.nasdaq.com): index history + the 100 member stocks
+  * Nasdaq-100      - Yahoo Finance (index and member closes) + Wikipedia (member list)
   * India headlines - Google News RSS (optional; skipped if unavailable)
 """
 import re
@@ -158,38 +158,72 @@ def nifty():
 
 
 # ------------------------------------------------------------- US (Nasdaq-100)
+# Nasdaq's own API started refusing automated requests in Dec 2026, so prices come from
+# Yahoo Finance's chart API and the member list from Wikipedia's "List of NASDAQ-100 companies".
+YAHOO = "https://query1.finance.yahoo.com"
+
+
+def yahoo_bars(symbol, rng, interval="1d"):
+    """[(date, open, close)] in exchange-local dates, skipping bars with no close."""
+    r = json.loads(get(f"{YAHOO}/v8/finance/chart/{urllib.parse.quote(symbol)}?range={rng}&interval={interval}"))
+    r = r["chart"]["result"][0]
+    off, q = r["meta"].get("gmtoffset", 0), r["indicators"]["quote"][0]
+    out = []
+    for t, o, c in zip(r.get("timestamp") or [], q.get("open") or [], q.get("close") or []):
+        if c is not None:
+            out.append((datetime.fromtimestamp(t + off, timezone.utc).date().isoformat(), o, c))
+    return out
+
+
+def nasdaq100_members():
+    import html as H
+    u = ("https://en.wikipedia.org/w/api.php?action=parse&page=List_of_NASDAQ-100_companies"
+         "&prop=text&format=json&formatversion=2")
+    t = json.loads(urllib.request.urlopen(urllib.request.Request(
+        u, headers={"User-Agent": "ZenQuantSiteBot/1.0 (https://www.zenquantllp.com)"}), timeout=30).read())["parse"]["text"]
+    cell = lambda x: H.unescape(re.sub(r"<[^>]+>", "", x)).strip()
+    for tab in re.findall(r"<table.*?</table>", t, re.S):
+        rows = [[cell(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", r, re.S)]
+                for r in re.findall(r"<tr[^>]*>(.*?)</tr>", tab, re.S)]
+        if rows and rows[0][:2] == ["Ticker", "Company"]:
+            members = [(r[0], r[1]) for r in rows[1:] if len(r) > 1 and re.fullmatch(r"[A-Z.]{1,6}", r[0])]
+            if 90 <= len(members) <= 110:
+                return members
+    raise RuntimeError("Nasdaq-100 member list not found on Wikipedia")
+
+
 def nasdaq100():
     if trading_now("US"):
         raise MarketOpen("Nasdaq is trading; keeping the last close")
-    end = datetime.now(timezone.utc).date()
-    q = urllib.parse.urlencode({"assetclass": "index", "fromdate": (end - timedelta(days=50)).isoformat(),
-                                "todate": end.isoformat(), "limit": 60})
-    hist = json.loads(get(f"https://api.nasdaq.com/api/quote/NDX/historical?{q}"))["data"]["tradesTable"]["rows"]
-    rows = [{"date": datetime.strptime(r["date"], "%m/%d/%Y").date().isoformat(),
-             "open": num(r["open"]), "close": num(r["close"])} for r in hist]
-    rows.sort(key=lambda r: r["date"])
-    # The history list can lag the close by hours, while the stock list below never does.
-    # Take the newest close from the index quote so both always describe the same day.
-    q = json.loads(get("https://api.nasdaq.com/api/quote/NDX/info?assetclass=index"))["data"]
-    quote_day = datetime.strptime(q["primaryData"]["lastTradeTimestamp"], "%b %d, %Y").date().isoformat()
-    prev = num(q["keyStats"]["previousclose"]["value"])
-    if quote_day > rows[-1]["date"] and abs(prev - rows[-1]["close"]) < 0.01:
-        rows.append({"date": quote_day, "open": None, "close": num(q["primaryData"]["lastSalePrice"])})
-    if rows[-1]["date"] != quote_day:
-        raise RuntimeError(f"Nasdaq history ends {rows[-1]['date']} but the quote is for {quote_day}")
+    bars = yahoo_bars("^NDX", "3mo")
+    rows = [{"date": d, "open": round(o, 2) if o else None, "close": round(c, 2)} for d, o, c in bars]
     idx = summary("Nasdaq-100", "Nasdaq · US", "USD", rows)
+    day = rows[-1]["date"]
 
-    lst = json.loads(get("https://api.nasdaq.com/api/quote/list-type/nasdaq100"))["data"]["data"]["rows"]
+    members = nasdaq100_members()
+    names = dict(members)
     stocks = []
-    for r in lst:
-        try:
-            name = r["companyName"]
-            for cut in (" Common Stock", " Class A", " Class C", " American Depositary Shares", " Ordinary Shares"):
-                name = name.split(cut)[0]
-            stocks.append({"symbol": r["symbol"], "name": name.rstrip(", "), "close": num(r["lastSalePrice"]),
-                           "changePct": num(r["percentageChange"])})
-        except (ValueError, KeyError):
-            continue
+    syms = [s for s, _ in members]
+    for i in range(0, len(syms), 20):
+        batch = ",".join(s.replace(".", "-") for s in syms[i:i + 20])
+        res = json.loads(get(f"{YAHOO}/v7/finance/spark?symbols={urllib.parse.quote(batch)}&range=1mo&interval=1d"))
+        for item in res["spark"]["result"]:
+            try:
+                r = item["response"][0]
+                off = r["meta"].get("gmtoffset", 0)
+                pts = [(datetime.fromtimestamp(t + off, timezone.utc).date().isoformat(), c)
+                       for t, c in zip(r["timestamp"], r["indicators"]["quote"][0]["close"]) if c is not None]
+                k = [j for j, (d, _) in enumerate(pts) if d == day]
+                if not k or k[0] == 0:
+                    continue  # no bar for the index's day (halted, newly listed): leave it out
+                close, prev = pts[k[0]][1], pts[k[0] - 1][1]
+                sym = item["symbol"].replace("-", ".")
+                stocks.append({"symbol": sym, "name": names.get(sym, sym), "close": round(close, 2),
+                               "changePct": round(pct(close, prev), 2)})
+            except (KeyError, IndexError, TypeError, ZeroDivisionError):
+                continue
+    if len(stocks) < 80:
+        raise RuntimeError(f"only {len(stocks)} Nasdaq-100 members had a close for {day}")
     idx.update(movers(stocks))
     return idx
 
@@ -230,12 +264,10 @@ def add_ends(m, old):
                     break
                 d -= timedelta(days=1)
     else:
-        q = urllib.parse.urlencode({"assetclass": "index", "fromdate": missing[0] + "-01", "todate": m["date"], "limit": 9999})
         best = {}
-        for r in json.loads(get(f"https://api.nasdaq.com/api/quote/NDX/historical?{q}"))["data"]["tradesTable"]["rows"]:
-            d = datetime.strptime(r["date"], "%m/%d/%Y").date().isoformat()
-            if d > best.get(d[:7], ("",))[0]:
-                best[d[:7]] = (d, num(r["close"]))
+        for d, _, c in yahoo_bars("^NDX", "15y", "1mo"):
+            if d[:7] < m["date"][:7] and d > best.get(d[:7], ("",))[0]:
+                best[d[:7]] = (d, c)
         ends.update({k: round(best[k][1], 2) for k in missing if k in best})
     m["ends"] = dict(sorted(ends.items()))
 

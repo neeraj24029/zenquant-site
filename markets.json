@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T23:49+00:00",
+  "updated": "2026-12-21T04:12+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -203,22 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "status": "closed",
-      "open": null,
-      "close": 26252.68,
-      "prevClose": 25728.48,
-      "change": 524.2,
-      "changePct": 2.04,
+      "open": 27336.37,
+      "close": 27826.76,
+      "prevClose": 27406.29,
+      "change": 420.47,
+      "changePct": 1.53,
       "history": [
-        {
-          "d": "2026-11-16",
-          "c": 27197.15
-        },
-        {
-          "d": "2026-11-17",
-          "c": 27001.78
-        },
         {
           "d": "2026-11-18",
           "c": 27116.26
@@ -298,76 +290,84 @@
         {
           "d": "2026-12-16",
           "c": 26252.68
+        },
+        {
+          "d": "2026-12-17",
+          "c": 27406.29
+        },
+        {
+          "d": "2026-12-18",
+          "c": 27826.76
         }
       ],
-      "monthPct": -3.47,
+      "monthPct": 2.62,
       "gainers": [
         {
-          "symbol": "CRWV",
-          "name": "CoreWeave, Inc.",
-          "close": 47.11,
-          "changePct": 14.23
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "close": 155.07,
+          "changePct": 12.78
         },
         {
-          "symbol": "SNDK",
-          "name": "Sandisk Corporation",
-          "close": 91.95,
-          "changePct": 11.79
+          "symbol": "APP",
+          "name": "AppLovin",
+          "close": 491.71,
+          "changePct": 9.25
         },
         {
-          "symbol": "STX",
-          "name": "Seagate Technology Holdings PLC",
-          "close": 567.9,
-          "changePct": 11.2
+          "symbol": "AXON",
+          "name": "Axon Enterprise",
+          "close": 440.81,
+          "changePct": 6.32
         },
         {
-          "symbol": "WDC",
-          "name": "Western Digital Corporation",
-          "close": 347.82,
-          "changePct": 11.07
+          "symbol": "CRWD",
+          "name": "CrowdStrike",
+          "close": 255.14,
+          "changePct": 5.82
         },
         {
-          "symbol": "ALAB",
-          "name": "Astera Labs, Inc.",
-          "close": 207.3,
-          "changePct": 10.38
+          "symbol": "FTNT",
+          "name": "Fortinet",
+          "close": 189.82,
+          "changePct": 5.76
         }
       ],
       "losers": [
         {
-          "symbol": "RKLB",
-          "name": "Rocket Lab Corporation",
-          "close": 53.79,
-          "changePct": -5.66
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "close": 806.37,
+          "changePct": -6.22
         },
         {
-          "symbol": "MSTR",
-          "name": "Strategy Inc",
-          "close": 53.68,
-          "changePct": -5.43
+          "symbol": "SNDK",
+          "name": "Sandisk",
+          "close": 92.32,
+          "changePct": -4.38
         },
         {
-          "symbol": "TTWO",
-          "name": "Take-Two Interactive Software, Inc.",
-          "close": 201.7,
-          "changePct": -2.88
+          "symbol": "WDC",
+          "name": "Western Digital",
+          "close": 365.1,
+          "changePct": -3.93
         },
         {
-          "symbol": "SBUX",
-          "name": "Starbucks Corporation",
-          "close": 100.58,
-          "changePct": -2.25
+          "symbol": "TER",
+          "name": "Teradyne",
+          "close": 245.48,
+          "changePct": -3.81
         },
         {
-          "symbol": "SPCX",
-          "name": "Space Exploration Technologies Corp.",
-          "close": 147.13,
-          "changePct": -1.42
+          "symbol": "STX",
+          "name": "Seagate Technology",
+          "close": 613.57,
+          "changePct": -2.73
         }
       ],
       "breadth": {
-        "up": 65,
-        "down": 36,
+        "up": 84,
+        "down": 17,
         "unchanged": 0,
         "total": 101
       },
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-17",
+  "complete": "2026-12-21",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Nifty needs to breach 26,150 for next leg of rally: Experts",
-        "source": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNb3MwN2UzS1BKbUtrVnpZb2J6UXdGdzNHLVBQWGlyem5DVTROd0F6cHZCU3BlcTJxS21LdjZvNnB4QnBvaEExRkJ1Q1pJUGdwZWRFajJISUI0SmZTaW9WTl90T1pRNG11UHB2RUlHbFJZYmxubFJYS1dRUTJ6SEFVSzVfWkR6M1FYRHRBS3dOX1Myb09KSU16REQ4cWxOQ1M2S3hEejhB0gGrAUFVX3lxTE41VDE1dW9xZU5JTEdrVHZ0WlZhTTFDOWhIOFRVRy00aXFoZ1ZreVJVcnJBZ3lQeDhKRjg4Nm9LTWJhd1lfN2E4bFZhNzVjZFljRm9HTG53XzY5eFpHRXBWTHEyNllzLTA0dVBFSGpfWWhOak52UzFFYjl0Tm5jUmE4cVR0eGFjN2lzTzBad0prNnJkMkotSjNabWV4UWVPNFZYNVhnNTZ0OGdaVQ?oc=5",
-        "time": "2026-12-20T19:07+00:00"
+        "title": "Sensex falls over 300 points, Nifty below 25,600 as oil jumps back above $90. What lies ahead?",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWlJpMGVMM1FxblFfNHQyZjVuYW1YNzZ0RmZidHJqR1B1TmY2ZWgtb29ZUGlIeV8tUDd3X2Y5MTVMTXE1dzlwNUJ4QTFjUjJGVWhaVXdNRFRwa0VTLWNwYWFWeVBFTHpxRDQ2ZkVLZTNlaFdIcS1XUHNlc0JMMlZkNmRpUHMtOUVCU1cxWVNfd3QxT293cHI0UncyQkpkZ3VHbGx3STY1MEQ2UkFNRFFXVWFzVlhNUUFRaHdXRlFYbXNoUUs0ZG8zb2pqYjNMbXBDcllXRU9YMkNiWm82QjJsa2JIeE5CVzdFY3U4T2h3enV5ZDU3NWfSAfsBQVVfeXFMTzlGVHFMTURCVkV0cS1xVDhKMl9qNTFkYUJLTVd2RXRaTmo3QUg5RUpHN0NPLXhzR2FUR2lISzlrMUhUZWxOUDM0U2pfc2hsbWMyR1duaGNXYll6RzBOeXpXS0RUMUlLRW9sd2hsc3VTOEgzc2NfREd3c0RjdlZOMnZ0V1ZyUTNDQVR6ajlLOE5mbHQwXy1WMkp2eXQ5OHJick1kMzV0cklBYVhXbXg1LXBiV19YS3B3Y3lNNkNEOGx6TDU2RkVBLWdlYjVxZ1NsOVpma08zYWhILWhFV003Y2dJSEtQN0w3c3pkMDhGcW1wV2ROSGFMQVo4VjQ?oc=5",
+        "time": "2026-12-21T04:05+00:00"
       },
       {
-        "title": "India-US trade deal, crude prices rebound to drive investor sentiment",
-        "source": "The Hans India",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOT2huTDJQcXBfZTRDOEtBYVNQQURUOFlMYVVLMzFHQkRETnJRMHhlNVFEa2VaTHhseEdzUDRZYnNMVENodnIwUFllNDZSMXZwRFFuVFkxc2NkaDMyWXlyRXBvTEhJdnlUc3ZPcHJTWlZoSWxpSFdfbFhTUDlIZlRtWUNMQWhubVhUcUhQZTk2N1UwaUVvRTh1Y0NUU1NCVTlpNXZ3aEdXVGxuNElGTzBLZHZHYXY2YjBoVDZRYUV6ZWJiSklYQ3RSOUhaM1d2UdIBzgFBVV95cUxOT2huTDJQcXBfZTRDOEtBYVNQQURUOFlMYVVLMzFHQkRETnJRMHhlNVFEa2VaTHhseEdzUDRZYnNMVENodnIwUFllNDZSMXZwRFFuVFkxc2NkaDMyWXlyRXBvTEhJdnlUc3ZPcHJTWlZoSWxpSFdfbFhTUDlIZlRtWUNMQWhubVhUcUhQZTk2N1UwaUVvRTh1Y0NUU1NCVTlpNXZ3aEdXVGxuNElGTzBLZHZHYXY2YjBoVDZRYUV6ZWJiSklYQ3RSOUhaM1d2UQ?oc=5",
-        "time": "2026-12-20T19:04+00:00"
+        "title": "Nifty, Sensex open lower as crude surges above USD 90 per barrel",
+        "source": "ANI News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWkF4c2JVWk51OEdxRGd6cld2dXJ2akQtSXBkTG5vVkl3a2dmVVM3VzEwSTgyRXJBb1RSeGhrWklsYVRXcHAtcVFlMnVrVTVsWlJhb2FKYmk2SUxTRFQ2d0ZtYVl4aFdiRnJZdGJudUp3eVNhWXlEQ1VUWXNyYWVqOHg2OFRHSlQzYTNtd0laLTBwRWNPY3lvSHRFaXkyQWtDb1BLMFpQS3B1WHJTamU3QXZpRHd4QQ?oc=5",
+        "time": "2026-12-21T04:04+00:00"
       },
       {
-        "title": "Sensex Falls 673 Points, Nifty Slips Below 25,750 as IT and Metal Stocks Slide",
-        "source": "INDIA New England News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbno5SVZsWVJMaW5ON0NXN3R4SzdGOUsyajRqRkFKOEZxTjJTTkk1eFdKd3gxelJmS0R1eVYzbzFyWmJNVFhpR2FvSkEwNkxMT0w3ckhianRobVJWZTVPNWN0Tk9zLUV3ajQyRzhkN0RWc3RqeWZwdGhFMFJ3NFh2dkVFYnVmOWFZcTNINGxFRm9td2NvRFlOM01pcGk2UmtmVW1YTlRBcEg?oc=5",
-        "time": "2026-12-20T18:27+00:00"
+        "title": "Indian markets open in red: SENSEX dips 400 points and NIFTY50 at 25,600; Adani Enterprises plunges 7%",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMjg2YVR1cTdxdTZQcUJBdlRuREZEMlRidklJaGVhUGszQmJLSm92d1YyS3pyMm95eXhlNjJsU2dpSTRMV1NlbTRJejdRcmZ4UGl4eU9WN25PNjB2b3dRRmtSOXJjWERJQTJGRVZMTzRPQkZ4czJ6UnJ2Nk1fRFV1VldEbEdmTnlJbnkxUnhyT21Ga3FfbEhMTms5X3FuTTRLWXduNnU1ZFB3a3h2T2M5NDlVTzluNHE3alZiNHAzZmQ5S0xtYVNFTV9zc0FwSWVjRTNJeERDU2ZUMDBuMjlrcFA0Z1JSdFAwYk9N?oc=5",
+        "time": "2026-12-21T03:57+00:00"
       },
       {
-        "title": "Athena Global Technologies Ltd (517429-BO) Share Price Today, Live Chart and News",
-        "source": "TechGraph",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkM0VXTmo5dV94YUEtYVk1UTg4SDdONTYwbEVMSXpLR3JSbW9JQnpXSnQzX3RENmtndkR2d2JkMWx1b3YtVGxpX2VHUURmRjk3VEZxREczOHVRSGF5Q29SX3ItOA?oc=5",
-        "time": "2026-12-20T17:57+00:00"
+        "title": "Market Today: Sensex Falls 280 Points, Nifty Opens Below 25,650; PSU Bank, Metal Stocks Drag",
+        "source": "News18",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVlhSNi10Qjg4ZWdBU2dlVFRxbndZS3VmTGtqMVhqeS0wVlRqZGNMM2Q5ZzAwTHZFSnVhcmg2TUROb2ZTY0RiSXpEOGxBelhxX2QwOFdPb3FwcEZZLUJJNndvSWRVQWRCQkVXUkxLU09JdlRvdVVLSkRDVEhPdS1EaFhRcEVEVGticHZXUlA0SXNHcXduQlhjNDFqYXZzMXZxcDNaRmRGaEs4R3JVVms2cnJRd014bWhYcGMwaHhLRXJ4ZmpZNjR1N1dzb0JZdFhZcE5NSWhVVzFDdU9Tb1HSAd4BQVVfeXFMTlZYUjYtdEI4OGVnQVNnZVRUcW53WUt1ZkxrajFYanktMFZUamRjTDNkOWcwMEx2RUp1YXJoNk1ETm9mU2NEYkl6RDhsQXpYcV9kMDhXT29xcHBGWS1CSTZ3b0lkVUFkQkJFV1JMS1NPSXZUb3VVS0pEQ1RIT3UtRGhYUXBFRFRrYnB2V1JQNElzR3F3bkJYYzQxamF2czF2cXAzWkZkRmhLOEdyVVZrNnJyUXdNeG1oWHBjMGh4S0VyeGZqWTY0dTdXc29CWXRYWXBOTUloVVcxQ3VPU29R?oc=5",
+        "time": "2026-12-21T03:52+00:00"
       },
       {
-        "title": "Sun Pharma's acquisition pill adds global muscle with Organon buyout",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdGVKTlpqUk85dkFVdjhQUTZhdlRXdTk3Wkw4YmxveTNNc0ZuRkdMbVpyazJCcTVGVEZJMUs5Q3EwaHBYY3IxRzZrVlBBbURhdlhkYnE5cG5UU1JfeFAtNjg4ODdQRDFTdExpTVpmdERXSUtJQzdiZDhZWDFjQ3dpSkVIRm5CaS05ZkhrOG90bktPUngzNlZ4ZVZPLVA2U3B2dnJVRnFxanh6ME4zeTExRjg1enZkRGNPZ19FX2Jtb213ek9xZTd4dDdqbHc5UzVHWkdndUlPMmhWbzNfSjRDeFlvUDNHRmYzTjc4cTdQc0FuS0pIUjNJYnNn0gH_AUFVX3lxTFBXZDBsRlpHLV8xRGhWZDE1d1FPYW1TOGljbFh2T2E2WFZmb1IzazF6aU1CX2t5N09vbjFGQktwV1prR0JhUkY3SjhWSmhVTEdkMlhKcUxLNVNqUXR4aXdoQkdPemNVME4tcVRYaTljLUNpU256cGhWVEFQTnUtWHU5VWE5eW9WMi1nZXVSU3BMN3NwaVFqMXNCWk9URkd1QUE2SEZPOGJEakhfQzBIMktiMUMyb3RIVlpNT09FWlczTzhiS1ljZDBMTWNUbWJYcHV0WDVDOGliWkYydVpTakdIMG5sNktFT1JkOTg3dmVrTFo4VklTMk1SY3JYUVRXRQ?oc=5",
-        "time": "2026-12-20T16:24+00:00"
+        "title": "Stock Market Today Live: Sensex Falls Over 200 Points, Nifty 50 Holds Around 25,600; Dr. Reddy's, IndiGo Top Losers",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWXIxb3JORW5HMVRicHBzMzlhVGNncUlNTkZoWnJwd09VME56MGlWYTd5Z3JUVGQ3OU1yc292U2JpdVZ4SGZaZ2tpSUtTQmNJSDQ3RnZuMmdRX28zQ1VMSndlLThUd2FZdHRvYTdkS3Rua2wtM21JakxsNGduLUNQbDZycWtJRWZ5SlBXLTlCN3pKY1dnZUtzTWpqRVIxNDEzaU9qREEtWGRYQ21sV3UwTGRoMmo3Mm52QUhSSGtXYVFlX0R6c3BBQ0JFbUlxWnk0b0E5TDBJbm1uODFDRC1r0gHnAUFVX3lxTE9jcHY2cEZxSzM5WWZ4cnZUa29ma3BqLTFIS05heFBRNXFsOXdCNFRGNXBqVHZqSmxseVdWZHhEYWRHa0tBSGkxWTB5dklJYUdMWHBOb0NRN3BObXQ1YzNMVUVDN0QtejFNRkxqc0JEUElubVpsZFV3M0hGckE4WGVqVS1yZjZLb1poQVNmSUw1YkZiYlh6QXRkWXVUM0xMMDJZMmdFTHBySkY3TjE0OV9lTXdzQ2tsSmdxLXFsYS0zQzBSbFA0STF1X0xQZlU3YTFpTy1obDkxMS16RC1qMmRlRXJTVEpVWQ?oc=5",
+        "time": "2026-12-21T03:50+00:00"
       },
       {
-        "title": "United States Stock Market Today: Live Indices, Gainers and Losers",
-        "source": "TechGraph",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9RTVFkYkJELU5SRjNPTmFlbHlmeXZfY25QM0tPX0k4c0xBRVZzMEJiQTRiV2NhRFA3NVVBeTBLbjJtWk5TSFIzeVRUWjluUUw4VF80S00xZmhRRnhNVTAzQW5DT0ZOZw?oc=5",
-        "time": "2026-12-20T16:05+00:00"
+        "title": "Sensex 300 points down, Nifty in red despite positive global cues | Business News",
+        "source": "Hindustan Times",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQklGbklSWUowLVRiYmhoNzBlTWUycEk1c1BlZnRnYkZVSVIwM3RMSHp6cXdzcVhyckRPTmVEQ3I5SUoyV3RQcFhDdFpYVE5SYmptQzVvWkxjNzB3a0pVQnFHaG82cWtwUUtfQ0JHWWkxNy1tcnlWT2ZrbEVrQ1IyZ3BET2FlQmpiRm4ydFBuWFp1NW5WWnhRNFFCc0RUdHhaeTQ3MTctZ1VGeWJmSWRjM19vWGNPaHB4MnRsOUtfZm5QcUZ4WnJ6R21tOUdlNEV10gHWAUFVX3lxTFBFQjEtRFRLakpzenlpU0ZwRGFfdUdOenlRLV91LWdFMHBVWHRfeFFrTjdaRkliNXF1b2pvZVE5Z2VNNjdlWm9FNEUzOWVzMDUzRWtSdFNzNEF0Q09oZW9LNlVidzVnWmgxWm5DMFJMWGRRS1lUN0JraHBsaGpIdGdiRDNfanFRZDluMVB3aWRRck96LWJrZDlWZGJFUjgyNmw2WkZEZE1LN1FEUjZEa2JwSmRFaWg4NHl3QzIwNWlScTdjSThBMTd5YzVUUGJyVllQRVp4TVE?oc=5",
+        "time": "2026-12-21T03:49+00:00"
       }
     ]
   },
