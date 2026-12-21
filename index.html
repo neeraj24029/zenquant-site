@@ -80,6 +80,7 @@ footer .legal a{margin-left:20px}
 :root[data-theme="dark"] .hero h1 span{color:var(--gold)}
 .lead{font-size:18px;line-height:28px;color:var(--ink-muted);max-width:46ch;margin:0 0 32px}
 .cta{display:flex;gap:12px;flex-wrap:wrap}
+.hlink{margin:20px 0 0;font-size:14px;line-height:20px;color:var(--ink-muted)}.hlink a{font-weight:600;white-space:nowrap}
 .panel{background:var(--surface-0);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow-2);padding:24px}
 .perf{border-top:3px solid var(--gold)}
 section.s{padding:96px 0}
@@ -93,6 +94,7 @@ section.s{padding:96px 0}
 .tape{border-top:1px solid var(--line);overflow:hidden;white-space:nowrap}
 .tape-in{display:flex;gap:32px;padding:10px 24px;font:13px/20px 'JetBrains Mono',monospace;max-width:1120px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
 .tape-in b{font-family:Inter,sans-serif;font-weight:600;margin-right:8px}
+@media (max-width:520px){.tape-in{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:8px 16px;font-size:12px;line-height:17px;overflow:visible}.tape-in>span{display:grid}.tape-in b{margin:0}}
 .up{color:var(--positive)}.dn{color:var(--negative)}
 .mkts{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
 .mk{padding:16px;min-height:220px}
@@ -189,6 +191,7 @@ section.s{padding:96px 0}
 .contact h2{margin:0 0 8px;font-size:36px;line-height:42px;color:var(--on-brand)}
 .contact p{margin:0;opacity:.9}
 .contact{align-items:flex-start}
+.dm{display:grid;grid-template-columns:1fr 1fr;gap:12px}.cform .dm .btn{justify-self:stretch;text-align:center}.dm .btn:first-child{grid-column:1/-1}
 .contact.mark{background:radial-gradient(circle at 30% 30%,var(--logo-blue),var(--logo-blue-deep))}
 .cform{flex:1 1 340px;display:grid;gap:12px;background:rgba(4,16,40,.35);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:24px}
 .cform label{display:grid;gap:6px;font:600 13px/18px Inter;color:#fff}
@@ -246,7 +249,7 @@ section.s{scroll-margin-top:48px}section.s[style]{scroll-margin-top:136px}
 /* algo solutioning */
 .algo{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
 .algo .intro{margin-bottom:28px}
-.algo-list{list-style:none;margin:8px 0 0;padding:0;border-top:1px solid var(--line)}
+.algo-list{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
 .algo-list li{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--line)}
 .algo-list b{font:600 18px/24px 'Instrument Sans',sans-serif}.algo-list span{color:var(--ink-muted);font-size:15px;line-height:22px}
 .aq{margin-top:24px;padding:32px;border:1px solid var(--line);border-radius:20px;background:var(--surface-0);scroll-margin-top:136px}
@@ -264,7 +267,7 @@ section.s{scroll-margin-top:48px}section.s[style]{scroll-margin-top:136px}
 #aform .hp{position:absolute;left:-9999px}
 .aq-status{margin:12px 0 0;min-height:24px;color:var(--ink-muted)}.aq-status.err{color:var(--negative)}
 .aq-done{padding:8px 0}.aq-done h3{margin:0 0 8px;font-size:28px;line-height:34px}.aq-done p{margin:0;color:var(--ink-muted);max-width:56ch}
-@media (max-width:860px){.algo{grid-template-columns:1fr;gap:32px}.aq{padding:20px}.aq-grid{grid-template-columns:1fr}}
+@media (max-width:860px){.algo{grid-template-columns:1fr;gap:32px}.algo-list{margin-top:8px}.aq{padding:20px}.aq-grid{grid-template-columns:1fr}}
 .aq-priv{margin:0;font-size:13px;line-height:20px;color:var(--ink-subtle)}
 /* process */
 .proc{display:grid;grid-template-columns:280px 1fr;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -318,6 +321,7 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 <h1 class="display">Zen in Mind.<br><span>Quant in Action.</span></h1>
 <p class="lead">Data-driven algorithmic investing with a risk-first approach: systematic, quantitative portfolios built for retail investors.</p>
 <div class="cta"><a class="btn btn-p" href="#contact">Request early access</a><a class="btn btn-s" href="#approach">Our approach</a></div>
+<p class="hlink">Have your own trading rules? <a href="#algo">See algo solutioning →</a></p>
 </div>
 <figure class="hc" id="hc"></figure>
 </div>
@@ -407,7 +411,7 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
 
 <section class="s" id="contact" style="padding-top:0"><div class="wrap">
 <div class="contact mark">
-<div style="flex:1 1 280px"><h2 class="display" style="color:var(--gold)">Zen in Mind. Quant in Action.</h2><p style="color:#fff">Interested in early access or a demo? Get in touch and we'll get back to you.</p>
+<div style="flex:1 1 280px"><h2 class="display" style="color:var(--gold)">Let’s talk.</h2><p style="color:#fff">Interested in early access or a demo? Get in touch and we'll get back to you.</p>
 <p style="color:#fff;margin:28px 0 12px;font-weight:600">Follow ZenQuant</p>
 <div class="social" data-social></div></div>
 <form class="cform" id="cform" novalidate>
@@ -536,7 +540,7 @@ section.s{scroll-margin-top:72px}section.s[style]{scroll-margin-top:128px}
     var alt=document.createElement('div');alt.className='cform';
     alt.innerHTML='<p style="margin:0;color:#fff;font:600 18px/26px Instrument Sans,sans-serif">Message us directly</p>'+
       '<p style="margin:0;color:#fff">For early access or a demo, send ZenQuant a message on Telegram, LinkedIn or Instagram.</p>'+
-      '<div style="display:flex;gap:12px;flex-wrap:wrap">'+
+      '<div class="dm">'+
       '<a class="btn" style="background:var(--gold);color:#0b1020" href="https://t.me/Neeraj240" target="_blank" rel="noopener">Message on Telegram →</a>'+
       '<a class="btn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="https://www.linkedin.com/company/106712615/" target="_blank" rel="noopener">LinkedIn</a>'+
       '<a class="btn" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.6)" href="https://ig.me/m/zenquantventures" target="_blank" rel="noopener">Instagram</a></div>';
