@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-29T03:10+00:00",
+  "updated": "2026-12-30T01:29+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "closed",
-      "open": 25280.8,
-      "close": 25390.65,
-      "prevClose": 25280.4,
-      "change": 110.25,
-      "changePct": 0.44,
+      "open": 25401.3,
+      "close": 25274.85,
+      "prevClose": 25390.65,
+      "change": -115.8,
+      "changePct": -0.46,
       "history": [
-        {
-          "d": "2026-11-26",
-          "c": 25884.5
-        },
         {
           "d": "2026-11-27",
           "c": 25607.2
@@ -101,77 +97,81 @@
         {
           "d": "2026-12-28",
           "c": 25390.65
+        },
+        {
+          "d": "2026-12-29",
+          "c": 25274.85
         }
       ],
-      "monthPct": -1.91,
+      "monthPct": -1.3,
       "gainers": [
         {
-          "symbol": "MAXHEALTH",
-          "name": "Max Healthcare Institute",
-          "close": 1120.4,
-          "changePct": 2.3
+          "symbol": "TRENT",
+          "name": "Trent",
+          "close": 3264.0,
+          "changePct": 1.65
         },
         {
-          "symbol": "DRREDDY",
-          "name": "Dr. Reddy's Laboratories",
-          "close": 1358.5,
-          "changePct": 2.18
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "close": 10437.0,
+          "changePct": 0.94
         },
         {
-          "symbol": "ADANIPORTS",
-          "name": "Adani Ports and Special Economic Zone",
-          "close": 1835.8,
-          "changePct": 2.14
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "close": 2167.5,
+          "changePct": 0.86
         },
         {
-          "symbol": "TECHM",
-          "name": "Tech Mahindra",
-          "close": 904.2,
-          "changePct": 1.52
+          "symbol": "JSWSTEEL",
+          "name": "JSW Steel",
+          "close": 1318.9,
+          "changePct": 0.69
         },
         {
-          "symbol": "BAJFINANCE",
-          "name": "Bajaj Finance",
-          "close": 1089.7,
-          "changePct": 1.37
+          "symbol": "BHARTIARTL",
+          "name": "Bharti Airtel",
+          "close": 1954.0,
+          "changePct": 0.39
         }
       ],
       "losers": [
         {
+          "symbol": "BEL",
+          "name": "Bharat Electronics",
+          "close": 400.0,
+          "changePct": -3.33
+        },
+        {
           "symbol": "TATACONSUM",
           "name": "Tata Consumer Products",
-          "close": 1124.8,
-          "changePct": -1.33
+          "close": 1095.8,
+          "changePct": -2.58
         },
         {
-          "symbol": "SHRIRAMFIN",
-          "name": "Shriram Finance",
-          "close": 862.0,
-          "changePct": -1.18
+          "symbol": "HINDALCO",
+          "name": "Hindalco Industries",
+          "close": 901.7,
+          "changePct": -1.78
         },
         {
-          "symbol": "ADANIENT",
-          "name": "Adani Enterprises",
-          "close": 2263.5,
-          "changePct": -1.02
+          "symbol": "CIPLA",
+          "name": "Cipla",
+          "close": 1513.0,
+          "changePct": -1.68
         },
         {
-          "symbol": "BSE",
-          "name": "BSE",
-          "close": 4222.5,
-          "changePct": -0.67
-        },
-        {
-          "symbol": "MARUTI",
-          "name": "Maruti Suzuki India",
-          "close": 13150.0,
-          "changePct": -0.61
+          "symbol": "SBIN",
+          "name": "State Bank of India",
+          "close": 1085.1,
+          "changePct": -1.52
         }
       ],
       "breadth": {
-        "up": 37,
-        "down": 11,
-        "unchanged": 2,
+        "up": 14,
+        "down": 36,
+        "unchanged": 0,
         "total": 50
       },
       "region": "India",
@@ -402,40 +402,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Pre-Market 29 December 2026: GIFT Nifty Points to a Mildly Positive Start as Global Cues Weigh on Sentiment",
+        "title": "Stock Market Today: Gift Nifty, US Treasury Yields To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 30",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1JtMnFRWTJoQkY3U3VJUnhBWWY1M2EwbEtxRXVCbmRCblZRVE9TZVFiNWZobnFRZU9UamNvTnZiVTVUbVJWc084d3h4THNKVnpjTXlucU9pMUxma3B0TVppRFY4WDJiTE5OUVNkVndscDNGb3N3VTBBVVhBakc1dXpxNTJSc0tHRy1KUVFCdjA4eS1DQng5VTV3enMtZWVTRDRQajVkRjhMelVxdlF4MjJCQXNsV3NRSC1DeFJyMlZROXpkRE9FdFZObGNHclhOLXNfSWdjNjVIV0ViZXdCeUhuMWgtUm4weXBUQ1REQ21IUWZpQm8wWFRoeS1sZ9IBhgJBVV95cUxPWnlYVEVPSmZjdEE2R0xnWHpBN3B3TUx3QVpqYTNZc2tvS1JNUUxKcTdYQ0dZMkF6eWwzTllwNFM5LW52ZEJxbnktWUd2NjkzWTBqQThwWG51WDRUSWNXUDlvRG1BZDZOcnFyQ1l5dzZqd19Xc0o5N2M3YWFST3AzMEticzY4Sy1OVS0yOEI4VWZzVmpIZ3NrSlBTb0ZSWFJyeUVOYVFwcWU4WElSVi1XS3gySUFIYVhfWmZyM0RScnZzV0dXMW5aSnQ5Y2h2eEpOeEl4cHpCblZUdTZMdlhNMGd2eTB2V1RKVVhPS2hQMjI2MnZwZzg2QVBwRGp5VGoyZklqN19R?oc=5",
+        "time": "2026-12-30T01:20+00:00"
+      },
+      {
+        "title": "Sensex and Nifty pre-opening: Trading setup for the day",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSktfQ3RxU0o4X3NZSGxaUzZSNVh5TlRXcTJKbGdjZVhwMG4tWTdLa0xTMERMY2hfSmFzazJCRGRpVDhPQXk4NW82U0Z3ZUlwSDg3OU9rVFpNUFZBZ29lMEgwRXludWtOQ1dkMUdSS1prSzVnS0tyd2JXZlVQaGtVZWx0TmVsSkpzZmp0Nl9vcnoySk1UZERfWU1lQUM1SklieFVjYmFqYXBudC1GejJlajkwUWdsTWVwbXRFdmhjQTBZZko0OGs0?oc=5",
+        "time": "2026-12-30T00:30+00:00"
+      },
+      {
+        "title": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+        "time": "2026-12-29T23:36+00:00"
+      },
+      {
+        "title": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today?",
         "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOQWRlN2piZ0lPYm1RV3NYUktLTlh3Z09wbHlwbHlFbXV2bTM4QUFaanJoQ2RQZHRvbnNEMXA1Vk1tMzk0V2Y0WjlRNlM4YVQ1UWFKeFBsWTFieDZXSUltaXFMcE4xUEhSSUxxMGZOb2djVXRBUXJacHFhOFRwOU1VZW8xSmE2TG1jaGFBMnltdXBXcVdDTmI0MGg5NXJnZEhadVpoUGdWaDdBVXhpT0RqcG53RnNiNkVSMHAxTXRBbVhnMS10NGpOeG1ucnJxMDhXbEM4b1RTeGxRYUNkWjNZ?oc=5",
-        "time": "2026-12-29T02:48+00:00"
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+        "time": "2026-12-29T22:15+00:00"
       },
       {
-        "title": "Nifty below short-term averages, resistance at 25,400; Dec expiry in focus",
+        "title": "ENCUBE ETHICALS LIMITED Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJdnJuUFJfS1JBVlRyZXBaNlRVNGNNdHFlUVJTSlVmbGVSTF91eHFzTEpmZmNTTUlJcmhLYmVrMFZSb05DYmNHRGF3RFgtNlVQOGFSU3hVVUFuallzRUxMSmdOb2J6cTlIaWJpR2ZjWQ?oc=5",
+        "time": "2026-12-29T19:42+00:00"
+      },
+      {
+        "title": "Sebi raises profit bar for SME IPOs, opens QIB route for ineligible firms",
         "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS0JlU2ZTMi1NNHVrTHFwVHEwVzZNWWJPdUVzcDZra3hhZVJ5Y3R3c1ZybS1XSzNHeG93dHhRZnhzZlN2WnJnVUV0WXAtOTAtQjl2SHhBNXR4ZUM4M29zR2ZacWdDMWRfT2lfSDlhRnFoQi1HcFNBWUxRalRhelJ5RFE4TEFCa3phc3RyVS1TdTNWVFBOcE0yN2RxbGlhVXVMNW1jb2J5WVFRQWp6YzFCV1VjcFVKZjRRZER2bXVtX1E3X0R6bkN0VFBzdHEteHNmN1NXZm5uZVDSAd4BQVVfeXFMTmdUNmk3bmJMT3YxX0xBLURYbHM3SGFPMXJLYmJwS1hULTVnQ3VQQUpMSW5YYjRtYUNjNVA0R1VtX0dEby1samVYMjdpd290M2JIWExVQm0tVm5NdFp0b3hfRnQyYzVDUFdDbW4xblZuUjlkc2NfWk1DRXctVmpfcko1MF9FcGw5c0xKZkV0YzJaS1RYeXNYZWFfZG0zYXA0RVVTbGxBekxhemlqaTVHR253YzVTSXVRYWFpdkRVWVYtTWNTVDRma3hWQ3NSWHR1UVdUVDItX1hqeGx1X0tR?oc=5",
-        "time": "2026-12-29T02:29+00:00"
-      },
-      {
-        "title": "Indian shares likely to see muted start as Hormuz attacks lift oil prices",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA?oc=5",
-        "time": "2026-12-29T02:24+00:00"
-      },
-      {
-        "title": "GIFT Nifty up 24 pts; SBI, Bharat Forge, Bandhan Bank, RVNL, Nykaa among top stocks in focus",
-        "source": "Business Today",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQUFdJR0RRd1pObHlVZnlraTdsNzJxRElCRU5JcmJsN1F3WG5PX0VxbFdDR1VKSEpFNFBaMkNMR2RPVUVQX3lNem93cHN3clpvaDFpOG5rend3bDlCbjQ0SHh6Q3RkLThydTlLZG9SbjJmQ3VLaS1VQUxNbG5FZ05HMjNtUllPNEhRRHlKUFRWQzlHV2tzQ2ZzX0lMWGViR1pBci03cDhUOGd2Qk9rYzV2MmxIZTdkSlVZR0JzcmRGdUNibDVOWUtYSDhkazRFUjY3cW9jQ2VMeW9nUDY1RkJObXJ0M1EzM05GZUozUWJWOVhtOUpabTdj0gH8AUFVX3lxTE4zWkhsZjhXVERfZHZJWEJhMG5XMTZXUmR6OU8wYWpWU0h6bWtaLUFhb2MxcVhlSW1LTFp0SUQ0bmpLTDh6UXFPTVl5VnNSSGFiNWV0SzBZNGNxUjMtZy0xdHFGMEFhZUEtc3FLSXZHZVBBR3c5T1lYeDNneFF0aERQc1U1aXdTd0JaV012ODZWTldsSXBXY1ZDYU9KRjV3YTBlbDVLNWdmMGd1YzRRMVNBS3NkbnByaERqcjJtalRpNm1mTzJWeXpvTEFmQ3VlbmM4UldoTjl2bUYxUjJZS3dqdVJKd0pHSmtfWDRfaVVqLUFmQ0diTW5jdTZibQ?oc=5",
-        "time": "2026-12-29T02:20+00:00"
-      },
-      {
-        "title": "Havells, Uno Minda among three stock trading ideas by Geojit's Anand James",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVElzdmVkbF94cTgwellUUVlyU2RJODUxWUhXS09MbGcxemdSNl9FOFdtbm1Pa1NMRFZMU1d1LWRLQjljTkhMWE1zb2V0bkhST0RCd1d3RU81a1hvcTZYVDNBdlgyR3BaRFJiSFgwdWRRZVJOTzZBZWhYdkhOQkNBNVg3ZzdIOVdZSnI5bmpqdGNiZUdyR0pxOHEtdE10bGFfQ1Z4MjV5Q2x3U0s2REJVNjFjZEROQXdRWkcwUW1FeXBQWS1XWXFBNnNqSlhIRDIybXVydTJ6bHFhZklBYnhFSUtDaUptOThYNmfSAe8BQVVfeXFMUG1ldVlEZnlCaDB5YXdTQkhwYW11eXlrVEJYekxxN3dKTHZjQU5DckNxZ2VEaTEzQjlaVExoOU1DQWdLY0lzYVYyaVdhazVfczNMZ3FVdWVzdlJkNDFPSGdqbWlrVTN6WHhBVkRQMGI4WWlMT25aNWRwbGNLX20zRUhESGgwenBMS1R6azNXeG1WSW53dllUbmFUbDlpQXJKeEo0LXFRWXIzQTJrTW9yT1llVWFLUV9yOS00U0RFYkx1VFBUTTFxbFhGTXdscUlUQmtuNmVXSExYdExseFFvS243Q3h3QUlRNlhVdHgtMDA?oc=5",
-        "time": "2026-12-29T02:18+00:00"
-      },
-      {
-        "title": "Asian shares edge higher as traders assess Cuba strike, China AI chip curbs",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRzR2X3dXR25yUW1OWm8yb0hWaUlsWmdYaVloeXVGd0hEVzNpbVFiRmFJdXRIWHB4X0pVQWVmSDV5cGdNODdqZkI2ODRMc3daUndic2pTd0RqVk02U2NIbDNmSERJdTRrNjBuRldDWXE2R2dMaTVTTFhXUUFIdUE5Tm5sRmJCZVo4OFVKVWtDZ1VIaGpCZk9mQk9ENnNsMG5DQWtQZFZQZFVFQnlZM3Z3UXJCOTlKZ3k5eENlOWtJX2Vlei1DTHlQREt2QmdlbVREOVVfaTgwTlnSAd4BQVVfeXFMTzJydjAyT0J4b0FXMDloM2tmN3c4bUJXSEg4U2psdEtZWjc0bG9uMzBFV2owZ1pvNzY1TGtVanRPeW1hbnZtMWgwelhaN3ZFR04yOGpkOGFGTXotNWY3R0N4QzdzaTQzaWNYWjRkcENnZkh3VUVQZnplNnlSbUFxcnE0Y21BZ1dJekpJVHliMkNwbl9MLWM3VFN1dnJSdk5DZU1rZHhaT0xieUMtVnRhTEJ3eWRDZmpXd0pibTBhQ2U2MFdlYURBS3RPdEJYdnVUbWpyclREQWpmcFBzN1dn?oc=5",
-        "time": "2026-12-29T02:05+00:00"
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEpROW1vTDF0ZGZpZWN0Q1lqZjRjemFLTmdYWU9RWU5qZ2tCaE9EYU0tRUk4dUpGS2F1ZWxLcnFlREx5WEUxamJ6NFloNXVCM1NLenJzSW5LS2I1S3JKSTdoQ3g2cE0xMkFPNjVFZEtfczVjbGtUcFJIbHZqamxoR2p4U3czaVBIZTFUamJabExab3dEamhGeVlNaXc3azdLcDJ1TS0xY1NkaERsNlBOenpROEFlRzczYVVhZDZHajhhQ3BiTHRkWElRV0hGWWRncEZRLThn0gHbAUFVX3lxTE5HaTl6eDYxRFlvS3gxNzdFMnNzSW5ic2h3dGFncXgxTkNXVWhHN0gxaUswcXVETWFwTlB0V0tkc2R0b3RLVHFzb1hwVGlJUU9HOUV6X285eHFTWHBJTEQzY2tjc3dIcjZkUDJvbWpUMUQwZU52Q0RZNDlrcERUaGQtXzZVVlc1RTVOanZNNW9nWFo4R29qVFZPQWhiWGQ2aVNfUUw2aE5COUxXSWRqZnBWdHBUa0tmR3YtcFA1S0VWcWRWSFJETUh5ckZfa3pQVS1OMWxDYWdLdnlGSQ?oc=5",
+        "time": "2026-12-29T18:46+00:00"
       }
     ]
   },
