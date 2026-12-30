@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T01:29+00:00",
+  "updated": "2026-12-30T07:58+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -203,18 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "closed",
-      "open": 27814.03,
-      "close": 27924.63,
-      "prevClose": 28003.51,
-      "change": -78.88,
-      "changePct": -0.28,
+      "open": 27864.54,
+      "close": 27755.77,
+      "prevClose": 27924.63,
+      "change": -168.86,
+      "changePct": -0.6,
       "history": [
-        {
-          "d": "2026-11-25",
-          "c": 26046.9
-        },
         {
           "d": "2026-11-27",
           "c": 26726.39
@@ -298,76 +294,80 @@
         {
           "d": "2026-12-28",
           "c": 27924.63
+        },
+        {
+          "d": "2026-12-29",
+          "c": 27755.77
         }
       ],
-      "monthPct": 7.21,
+      "monthPct": 3.85,
       "gainers": [
         {
-          "symbol": "ASML",
-          "name": "ASML Holding",
-          "close": 1402.11,
-          "changePct": 4.28
+          "symbol": "MRNA",
+          "name": "Moderna",
+          "close": 251.0,
+          "changePct": 6.89
         },
         {
-          "symbol": "LRCX",
-          "name": "Lam Research",
-          "close": 185.93,
-          "changePct": 3.84
+          "symbol": "FTNT",
+          "name": "Fortinet",
+          "close": 208.01,
+          "changePct": 2.57
         },
         {
-          "symbol": "TER",
-          "name": "Teradyne",
-          "close": 228.06,
-          "changePct": 3.5
+          "symbol": "CSCO",
+          "name": "Cisco",
+          "close": 134.95,
+          "changePct": 2.08
         },
         {
-          "symbol": "INTC",
-          "name": "Intel",
-          "close": 58.44,
-          "changePct": 2.4
+          "symbol": "ADSK",
+          "name": "Autodesk",
+          "close": 220.18,
+          "changePct": 1.52
         },
         {
-          "symbol": "KLAC",
-          "name": "KLA Corporation",
-          "close": 141.76,
-          "changePct": 2.28
+          "symbol": "PANW",
+          "name": "Palo Alto Networks",
+          "close": 507.71,
+          "changePct": 1.52
         }
       ],
       "losers": [
         {
-          "symbol": "MRNA",
-          "name": "Moderna",
-          "close": 234.82,
-          "changePct": -6.39
+          "symbol": "ALAB",
+          "name": "Astera Labs",
+          "close": 197.75,
+          "changePct": -5.31
         },
         {
-          "symbol": "RKLB",
-          "name": "Rocket Lab",
-          "close": 54.2,
-          "changePct": -3.96
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "close": 712.35,
+          "changePct": -4.54
         },
         {
-          "symbol": "MSTR",
-          "name": "MicroStrategy",
-          "close": 63.6,
-          "changePct": -3.49
+          "symbol": "ARM",
+          "name": "Arm Holdings",
+          "close": 179.79,
+          "changePct": -3.92
         },
         {
-          "symbol": "SHOP",
-          "name": "Shopify",
-          "close": 175.07,
-          "changePct": -2.73
+          "symbol": "TER",
+          "name": "Teradyne",
+          "close": 220.31,
+          "changePct": -3.4
         },
         {
-          "symbol": "CEG",
-          "name": "Constellation Energy",
-          "close": 275.06,
-          "changePct": -1.99
+          "symbol": "NBIS",
+          "name": "Nebius Group",
+          "close": 91.11,
+          "changePct": -2.93
         }
       ],
       "breadth": {
-        "up": 44,
-        "down": 57,
+        "up": 38,
+        "down": 63,
         "unchanged": 0,
         "total": 101
       },
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-29",
+  "complete": "2026-12-30",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Stock Market Today: Gift Nifty, US Treasury Yields To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 30",
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQV1JtMnFRWTJoQkY3U3VJUnhBWWY1M2EwbEtxRXVCbmRCblZRVE9TZVFiNWZobnFRZU9UamNvTnZiVTVUbVJWc084d3h4THNKVnpjTXlucU9pMUxma3B0TVppRFY4WDJiTE5OUVNkVndscDNGb3N3VTBBVVhBakc1dXpxNTJSc0tHRy1KUVFCdjA4eS1DQng5VTV3enMtZWVTRDRQajVkRjhMelVxdlF4MjJCQXNsV3NRSC1DeFJyMlZROXpkRE9FdFZObGNHclhOLXNfSWdjNjVIV0ViZXdCeUhuMWgtUm4weXBUQ1REQ21IUWZpQm8wWFRoeS1sZ9IBhgJBVV95cUxPWnlYVEVPSmZjdEE2R0xnWHpBN3B3TUx3QVpqYTNZc2tvS1JNUUxKcTdYQ0dZMkF6eWwzTllwNFM5LW52ZEJxbnktWUd2NjkzWTBqQThwWG51WDRUSWNXUDlvRG1BZDZOcnFyQ1l5dzZqd19Xc0o5N2M3YWFST3AzMEticzY4Sy1OVS0yOEI4VWZzVmpIZ3NrSlBTb0ZSWFJyeUVOYVFwcWU4WElSVi1XS3gySUFIYVhfWmZyM0RScnZzV0dXMW5aSnQ5Y2h2eEpOeEl4cHpCblZUdTZMdlhNMGd2eTB2V1RKVVhPS2hQMjI2MnZwZzg2QVBwRGp5VGoyZklqN19R?oc=5",
-        "time": "2026-12-30T01:20+00:00"
+        "title": "Noon trade: Sensex, Nifty fall as profit booking hits Indian equities",
+        "source": "BusinessLine",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLUZtZEtuYkNJY056TVRJRmhWM0hCbmk2Y2VJRWpwR2hzVjQwQUlJbGpmTmJnV1p1NGtmQ1BpdEsybWY0Y1Fod1R1VG1RVlVVSVlxQVFISTh1LUk5VmVuNVJ2T2NCdkoycU1wLXhHaXJNR3VwVWRNamRnLXZZMGttN1d6QnN2YzJvWnJocjJ0SDBqQ25wYW1RbGlEc0UySWp5ZVFqVV9FWkREajJaTnU2S2xwNVhwb3VPU3g0cUJvS21YdEJiVkZNbGFCR1BfeHAxOGh4M0NqemN1LWRoaWfSAeQBQVVfeXFMTlc2Sk5pcDY5MjVXRFZoNDhwMHNUVmtUbEVZV2xfX2xiY0ExWWdIZzhjb1dueTl3Y3FKanRXN2NKbG93bW12LUNCY0FFWnFUaTBxWDJsWWo3OHpCbEFLRUJFS2pFclotWWVHbEJTS1p4WkhiYS1JbTRuYTNTcTdoYlE5aFdEWmJVT3o0eXlPcmJzc3JkVGJ4a3hFbWtxV0lrMmV6TmFESW5TUTNmSmlONEY2ajhxS0lvT2N1YWF3RVpMZWVqeEhkNG9HUmJGX2h1blpfbEVPU2t5U0pkN2VnR09XRFZt?oc=5",
+        "time": "2026-12-30T07:43+00:00"
       },
       {
-        "title": "Sensex and Nifty pre-opening: Trading setup for the day",
+        "title": "Indian state oil refiners shift bulk of dollar purchases back to open mkt",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPYlp3WDVud0p6cDNjQW1ETmZPa2ctUjVDaW1Xam9YSGgtaGxiRl82TzEtRXZlSVBSTjhCbmtNVjJ0RlBpZW9yenRSajhORmd5OEJtV2lKUlFfN2M5MUExc3lDbldZUzYxdXFmRlRxd3czRzhFOXRfMVBNZUZLMk5nY2NDdkJMZjZyY1kyOC1HWU5kSHJvNDFYWDB0VDNsZGVwRmZjUVY1VFdqMjZrOFpTU0RxTFVxVTdvaFEyQ2dmczlZbmJRdU9WeFZjNnItYzZkekFVTmwyZ9IB3AFBVV95cUxNbnNkeWpfZk81QkxKN2EtRFYwR2Z5cl9yUHkxczZiYnMtZGhGRzRrNEdJbTZSQk5ma1htcVowazAyYm5kMmlkdW53dTlYTV9sS2dMaVVkZHF4czFQUWNhRjhWaEhWZ1c5c094dnpRZmtDOWN5NmJiajMxd0MtU2pubjBfMHNYM1VqRlJZZmEwLUJlZ3owNktsU3lGdWpTdEJvMGVueGJ6WjQ4dHpBcHhEMVNQNmlsNTZnaWgxMTlMbWRURnBBSHljQS05N2pKLUJOSFg0eUxZRHpYV3VL?oc=5",
+        "time": "2026-12-30T07:39+00:00"
+      },
+      {
+        "title": "Juniper Green Energy shares jump over 5% after signing 300 MW PPA with SJVN",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObmNWYzdnTEFMNHMwMmhxXzB5czZJSWpXWkFsYmFtNUpTZGlnQ0t6WmcyX0R3Z3hkdkduM2ZWNnRmSktCRTJEUzVWVXdvX0pTUHcwSEpiUm1kR2gtSmdxXzd2YjFqMDRLeV9UcUJuQU42WmZnYkdMTjlqYk55M3plMmc0ZV9nR1FydzBpZk8yY2pSZ2lLZXRmQWJuZEJQQlQ1dUlPbWY3VmtyZ1FBdXhtb19XYXlnWS1KU0ZkUGI2ZjdiVVplUjRfaUNVTEFsQ0Mzb05NVER4NU_SAd4BQVVfeXFMUHNhUU5qdllMbzd5NXl3QUQxMU1CWW9TZjlhR0xBc0FHeFpZSS01RmFrek5DdEoxWmhaQ2xKRW1xbzdvREd4aTA4LUhjSTJiRy1NNmxOYUxjWTdCUUpfRF80UlJOcFRCSmFYckJBeUZQbXBJMGh4TVo2TEhHbVlWelc3b1FTQUNPLS1YNDZ0bzBXV3BtLW8telplWGJ1OUVvSE5XS0lnUGVPdDctY2xWMlgtaGw1SVdHZHRnUDBuZFB2Wng1X0RrSENJYnNJVHVEdmpVMlZNNEJXaE9mOXhR?oc=5",
+        "time": "2026-12-30T07:22+00:00"
+      },
+      {
+        "title": "Market recovery doesn't signal new bull phase; be selective: Ajay Garg",
+        "source": "Business Standard",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc19TcGpvY3E3RWhWb3B3eUFjdWtOaVU0TWFFNVA1cVM0VUZhQUU4TlJRTzg4bUxmWFY4RVYxeVVBZHBHc1prRy1XY3RGS0l2N1ZRU3BTVDdlb3ZTODVSd29mRE0tczVQZXdONFB0bGFQZWcxNl9NeHRGSFFLNW5kVjlHRm5IT1lMYURROEF5amZQeU9oRlZVb193NUktS1JvZnRKeWkyTHNOdUxabTUzT3VJSGZVZ3RrcTQxeG1hLXB0WHZ4Z0Z0ZHlteFBlUmoz0gHWAUFVX3lxTFBOek1tUmY3bVlmUE0yMERsRWF6TW9ZR3ZxM0dhQ21BNFAtMDV0ejkyZC1tMXAtMG45SGdFUmc0eXIyTjVWXzBJYlcyVnVJbnFXVDRwaXZGVGhpbGxNQzBLQzhVaHczWElRQUZmbkUyZnVuemh1XzVsa05saUx0ZmE1QmRRbGwwcW9mVnJWQno0Mi1qS25ncUIyVUtMM3laTElWTGctOWJYVXpxME10MVJnUDhxOGNaYkZGVWxyQXAwOWlKaFhuSmFLYklFUUxQRWdzWjNOQkE?oc=5",
+        "time": "2026-12-30T07:07+00:00"
+      },
+      {
+        "title": "Groww shares fall 2% after F&O debut. Check lot size, position limit, other details to bet on the broker",
         "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSktfQ3RxU0o4X3NZSGxaUzZSNVh5TlRXcTJKbGdjZVhwMG4tWTdLa0xTMERMY2hfSmFzazJCRGRpVDhPQXk4NW82U0Z3ZUlwSDg3OU9rVFpNUFZBZ29lMEgwRXludWtOQ1dkMUdSS1prSzVnS0tyd2JXZlVQaGtVZWx0TmVsSkpzZmp0Nl9vcnoySk1UZERfWU1lQUM1SklieFVjYmFqYXBudC1GejJlajkwUWdsTWVwbXRFdmhjQTBZZko0OGs0?oc=5",
-        "time": "2026-12-30T00:30+00:00"
-      },
-      {
-        "title": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
-        "source": "NDTV Profit",
-        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-        "time": "2026-12-29T23:36+00:00"
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTEdOa0ZmY3pfYmVjcVdzek03aFBQbHNZZXNrNXB0X1poU0QyWVNWRzJiRzVwRzRsVTdOejRQOGFIUHhWVHVaajUzS0pHdTBIa3BuSVl1VHpiWWhrRi1fSmN4cTJTNEpUTHkxX0tIQjc4UXVpT0MxTVFveUF1aDR0UVNET18zeC03WlBnLTN5UVJWMl90alRpbnFidmRXMzd1NEFsNHBDVFo0RXZuNWtqR1BCdE1FUlZDVXNObmtmSmx1cXRkNER0UmhmeG9EbzJ6b0lGZUFVY0J2VnRIMnlLbDNmYjJPcldmeUZVUTRJdXpWRFowaFRQMDRaMjVBT2pGTjFn0gGIAkFVX3lxTE53UTcwZXNBTHdveVd1M2RkZ012cVZOYzE3WEJwUlBwY3ZsRDlfU25rZWRpT00yMWh4RW9sSzFibmk0X2NJUU9ldXV3R3YxazNSVXN5T3puZG90WTBQZkNCN2tqb19SSmdpdmo5Y2dNV0N1S1hEZU5iN3o1bkpPZ2g3bkNoLXlLNjF3UXNTT1piOGN3Qi03TEczNlQ1MkhVNHRkRnNWeTRoNHlzWTVuQjZtc3Q1LU9JdWd5OHZLNURleGtZQTQ2WGdIMW9wRGU5TW96QkNhUnFONDR4eWYwWGVWY2p6bjZzSG9QLUdwSXdHbFk0Q1ZEdGVHWkZKdGZPcUtfSzlqaWl1cQ?oc=5",
+        "time": "2026-12-30T07:06+00:00"
       },
       {
         "title": "Sensex Dips Over 500 Points, Nifty 50 Also Slumps: Why is the Stock Market Down Today?",
         "source": "Kotak Neo",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-        "time": "2026-12-29T22:15+00:00"
-      },
-      {
-        "title": "ENCUBE ETHICALS LIMITED Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBJdnJuUFJfS1JBVlRyZXBaNlRVNGNNdHFlUVJTSlVmbGVSTF91eHFzTEpmZmNTTUlJcmhLYmVrMFZSb05DYmNHRGF3RFgtNlVQOGFSU3hVVUFuallzRUxMSmdOb2J6cTlIaWJpR2ZjWQ?oc=5",
-        "time": "2026-12-29T19:42+00:00"
-      },
-      {
-        "title": "Sebi raises profit bar for SME IPOs, opens QIB route for ineligible firms",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWEpROW1vTDF0ZGZpZWN0Q1lqZjRjemFLTmdYWU9RWU5qZ2tCaE9EYU0tRUk4dUpGS2F1ZWxLcnFlREx5WEUxamJ6NFloNXVCM1NLenJzSW5LS2I1S3JKSTdoQ3g2cE0xMkFPNjVFZEtfczVjbGtUcFJIbHZqamxoR2p4U3czaVBIZTFUamJabExab3dEamhGeVlNaXc3azdLcDJ1TS0xY1NkaERsNlBOenpROEFlRzczYVVhZDZHajhhQ3BiTHRkWElRV0hGWWRncEZRLThn0gHbAUFVX3lxTE5HaTl6eDYxRFlvS3gxNzdFMnNzSW5ic2h3dGFncXgxTkNXVWhHN0gxaUswcXVETWFwTlB0V0tkc2R0b3RLVHFzb1hwVGlJUU9HOUV6X285eHFTWHBJTEQzY2tjc3dIcjZkUDJvbWpUMUQwZU52Q0RZNDlrcERUaGQtXzZVVlc1RTVOanZNNW9nWFo4R29qVFZPQWhiWGQ2aVNfUUw2aE5COUxXSWRqZnBWdHBUa0tmR3YtcFA1S0VWcWRWSFJETUh5ckZfa3pQVS1OMWxDYWdLdnlGSQ?oc=5",
-        "time": "2026-12-29T18:46+00:00"
+        "time": "2026-12-30T06:58+00:00"
       }
     ]
   },
