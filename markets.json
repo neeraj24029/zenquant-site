@@ -1,23 +1,19 @@
 {
-  "updated": "2026-12-31T07:59+00:00",
+  "updated": "2027-01-01T01:33+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "closed",
-      "open": 25322.3,
-      "close": 25078.65,
-      "prevClose": 25274.85,
-      "change": -196.2,
-      "changePct": -0.78,
+      "open": 25113.45,
+      "close": 25309.9,
+      "prevClose": 25078.65,
+      "change": 231.25,
+      "changePct": 0.92,
       "history": [
-        {
-          "d": "2026-11-30",
-          "c": 26150.55
-        },
         {
           "d": "2026-12-01",
           "c": 25893.25
@@ -101,76 +97,80 @@
         {
           "d": "2026-12-30",
           "c": 25078.65
+        },
+        {
+          "d": "2026-12-31",
+          "c": 25309.9
         }
       ],
-      "monthPct": -4.1,
+      "monthPct": -2.25,
       "gainers": [
-        {
-          "symbol": "POWERGRID",
-          "name": "Power Grid Corporation of India",
-          "close": 273.7,
-          "changePct": 2.62
-        },
-        {
-          "symbol": "ULTRACEMCO",
-          "name": "UltraTech Cement",
-          "close": 11995.0,
-          "changePct": 2.39
-        },
-        {
-          "symbol": "BAJFINANCE",
-          "name": "Bajaj Finance",
-          "close": 1115.4,
-          "changePct": 2.3
-        },
-        {
-          "symbol": "GRASIM",
-          "name": "Grasim Industries",
-          "close": 3176.0,
-          "changePct": 2.14
-        },
-        {
-          "symbol": "SUNPHARMA",
-          "name": "Sun Pharmaceutical Industries",
-          "close": 2206.2,
-          "changePct": 1.79
-        }
-      ],
-      "losers": [
         {
           "symbol": "BSE",
           "name": "BSE",
-          "close": 3966.0,
-          "changePct": -6.3
+          "close": 4149.9,
+          "changePct": 4.64
         },
         {
-          "symbol": "SHRIRAMFIN",
-          "name": "Shriram Finance",
-          "close": 818.0,
-          "changePct": -4.06
-        },
-        {
-          "symbol": "TATACONSUM",
-          "name": "Tata Consumer Products",
-          "close": 1057.2,
-          "changePct": -3.52
+          "symbol": "BAJAJ-AUTO",
+          "name": "Bajaj Auto",
+          "close": 10840.0,
+          "changePct": 4.23
         },
         {
           "symbol": "HINDALCO",
           "name": "Hindalco Industries",
-          "close": 875.05,
-          "changePct": -2.96
+          "close": 908.95,
+          "changePct": 3.87
         },
         {
-          "symbol": "DRREDDY",
-          "name": "Dr. Reddy's Laboratories",
-          "close": 1324.9,
-          "changePct": -2.44
+          "symbol": "TCS",
+          "name": "Tata Consultancy Services",
+          "close": 2518.9,
+          "changePct": 3.56
+        },
+        {
+          "symbol": "KOTAKBANK",
+          "name": "Kotak Mahindra Bank",
+          "close": 521.7,
+          "changePct": 3.04
+        }
+      ],
+      "losers": [
+        {
+          "symbol": "ULTRACEMCO",
+          "name": "UltraTech Cement",
+          "close": 11590.0,
+          "changePct": -3.38
+        },
+        {
+          "symbol": "SUNPHARMA",
+          "name": "Sun Pharmaceutical Industries",
+          "close": 2136.0,
+          "changePct": -3.18
+        },
+        {
+          "symbol": "GRASIM",
+          "name": "Grasim Industries",
+          "close": 3120.2,
+          "changePct": -1.76
+        },
+        {
+          "symbol": "TITAN",
+          "name": "Titan Company",
+          "close": 4721.0,
+          "changePct": -1.55
+        },
+        {
+          "symbol": "TMPV",
+          "name": "Tata Motors Passenger Vehicles",
+          "close": 246.4,
+          "changePct": -1.22
         }
       ],
       "breadth": {
-        "up": 23,
-        "down": 27,
+        "up": 36,
+        "down": 14,
         "unchanged": 0,
         "total": 50
       },
@@ -402,40 +402,40 @@
     "source": "Google News",
     "items": [
       {
-        "title": "Gold slips after Fed mins; focus on next week's US jobs data: Anup Sahu",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOemxhakpWQVZMRklZbC10Y3dUWTlHQ3U0MDdPOFNfNWJsbVAzUjJwekRvTl9DVDYzeUkxb3ZpVk51NXpvRDFNeUc0Zm1zM2UwME5rTzE5UEtPb3U2SmlDbWpRZTRrWDlhQUtkbDcyR2UwS05UMzBZWlhZVzNLREV2WFpwWmdMZWZRX0NxUXV2QldKaldGTS1NUmxwTndJU3Y3aFRIVkJQSk0zRGZvNGRtTjBrTnRXNTllS3BJaTJtOEdzbmpwczVWbFhXLUtsN01vZzNHeFRB0gHbAUFVX3lxTE0wQktQdjY1anlqb0VtMW5uTmQ3MjZUQmRDdERZcE5sY3VPaWQ5X1FzQW1NSlJiQXdOckVJZG81UXNSQjVqQTJQOS1vM18zR0xVaDB1VUJ4OFEyVEhtVW5UYWJnWTRKVkxybXN6MUE4QnBTY2VNWVR3aGwxbkxQUHpVMGNROWRIdjJINllJS0ZuaS1UVzJJWGJCSUVkZVBZTjRjME1JbXo1WWtxckJvc3ZsOW5fZ0s2d3g5LWpBbDI0MXRWRUJJMFFUaF91OVVZeDE2cjdXMTFObjNBMA?oc=5",
-        "time": "2026-12-31T07:46+00:00"
-      },
-      {
-        "title": "Voltas, Blue Star & other AC stocks fall up to 6%: What's behind the slump?",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdV94WWFpLU1qczB0blpFWS1BSjB2MEpuWFA0bV9TVWl5UXpNbjlMQk1NVGVZcE0yeDlibTBMNXBWQ084N1lpbXBNN3FVb05YcmxaUU1BVXN2VnlRMUtNUVpDQWNaOFBDOUw0QUJRWnRRaHZiR0xhcnNCU3ZkY0J4REhlWjNuRFowdnp1Y1NBel9RNjJmNUU5SUhkZ0NWTlRDZUZpaDJ2Q1hUMHJDUE9pYkE1X2xLMHpObE9wdEwxOXFsbVE5WGZyN2tCQ3hHYmlXaGfSAdcBQVVfeXFMUGVWZURKaHNMaTR1RkFsZWd1MW1Ud2Yxb1RhMHpub1V6dUVSUmFMMU5ESHRLOWVVbkhCQ0IxekZGbDEwQ0RVdlFncTYza1pLUkVSa3pjZ3p0U01GdzRnajdiTnIxVE1OVUl6X29XamlsLW4tUFY2T1g3U21ndzNHbTJGOEdNRnE4N3ZpYS0xbzlOOFlPd0Y1amNpUTlBbzdXcUpCS1FaR3pyb2VHXzdpQ1lZQ2pyNGZ5cjhRdDFlSHM0TUNpMjBvUElyXzFtOG0yaVFGRWNUTTQ?oc=5",
-        "time": "2026-12-31T07:36+00:00"
-      },
-      {
-        "title": "Enviro Infra shares rise 5% after securing ₹170 crore Punjab project",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNT3d5ckxpemVEdlZjSUJtNEg4dXhfa29wckNTbzZvS3V5RzNJbHQ0ZWxlb3RPYnRWeWtsMGpGa0NZbmlPeFZrUHh3VENKWFB6Y1UydXB5NE9GYm9CNDlJcDdlQl9JNmRodGF6c3MwUDJnVVg2Nzl6d0dmcVJhTkZEcE5EX2dfa2RGVl9mejJ3cWY4UmNEazJId2ZxQzFaU1hGZUh6dGszZGVJQS04UTQyRjJFQU5vcmhVZzhzSVVPWkk5RW5taS1GNWwtY09FZ9IB0wFBVV95cUxNdmlMei1RenVjTVBLY2M0c0xNM1ZNNEwzQ3lrOUJCWkNpOHdsUjllNEhnWUdzTnNGYjFZekpxdWk4Z0ZSYWFuSHFNMjNTaTRwMERidkR2eDZsYTB5SXNEZjFJcEJZNjBNUXAzQW9jNk5ISzVMamtiNXhLYjBkZmF3anFZWlFYeFNibE1TRi1fTGU4eUhfRVZxRkF5bHpHNm9DUUpWakhOYUJfM2R1c1lBMXY1UU5kOV9lemRmRk5pTG5UUWMwZ2dleDY4akZNOTItd2NR?oc=5",
-        "time": "2026-12-31T07:32+00:00"
-      },
-      {
         "title": "Cupid Share Price Crashes Around 20% After Rebound as Stock Faces Fresh Selling Pressure Despite Over 250% Gains in 2026",
         "source": "Kotak Neo",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOWFJ3S3JSeTFxTXZLcEhsa3V3bk9qNmk2eDlwWC1mczFCQV9FZVpEc2FGcGUtdVNnMklfS25RLXU5Z25UbXdWMmpFcXdOQWhVZEtFbjRrQXhDZ2FxVG9KV0tpRWU3MEoyQmJvSXRBOW4yd2hvVjBxdFI0X212Q2NsT1M5Z3lfbUVxSTFYbUxhZ0hLWjJoVzhZM0tRWTZFYUZtY2NFczBOY193OXpSczNPM09PWDRNUjJkWHFPTGY0VU1RcVd3MWl6NEVYNk5PanpNUWpyNlNnR0RZTmt0UDJhNzBxbHlaYjcxb2lJOTZ4dVpZUHEyaVFvOVlCTGVKOE4xZWc?oc=5",
-        "time": "2026-12-31T07:18+00:00"
+        "time": "2027-01-01T01:29+00:00"
       },
       {
-        "title": "Tejas Networks shares jump 6% in lacklustre market on $77 million order win",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMHBKUzNuTHVoZVdVdE43V1JYNGQzbGM0dHNmdFVOcjJOVHNicFEyWGFfYjdnYWVEYzVURTB5REV0X1BUS0RWQUpyOE13OEpZYWhWQjFHZjd5bzZpN1FoWGNmMWQ0VDI4UUdZWVF1UmJueHlRRTJZcmk0TWFiSERMcS1LTE1ob1lENS1uUTRBVllsdXQxRGY2N3dnVXBKZnM1cUxoWlUwc3JDOTR2YlhjR2NHUWs2NUZ0ZFFsWXNrQ0t0NFE?oc=5",
-        "time": "2026-12-31T07:15+00:00"
+        "title": "Stock Market Holiday Today: Are BSE And NSE Closed On January 1, 2027?",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbHVBOFNHTS1wcV9CRFpKeEdfWXRueHdoVm5kLTV3VF9OV0FvVzdnMFloZlVjd1VMdDJfTG5RNnBYTmJNNWd3d3Y3V1JnbXlJZzVWOTBzZll0TmFFeHA1QmlSUzQzTjBxWFZrbWk5dUdEUVBQVU04RERYbnhEcFZsNkxvSHNWUGxMS2ZoZGtuWW1ERVUwYkYza0ZxMnIwS3YtTUI5OTFIZkJDbF9IWUE?oc=5",
+        "time": "2027-01-01T01:02+00:00"
       },
       {
-        "title": "Nifty 50 Stays Flat as Crude Oil Concerns and Selling Pressure Weigh on Broader Markets",
-        "source": "Dalal Street Investment Journal",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWTdpYzRiX0N1bHdUQVlwZml0ajJtb2tUbFFOTWc4R1hMOEpkVHUwWGpVdWk2ODh4LWhlNjdCZzBtamZrVmt1WmxaTVVZZWpaODYzT2VnZGJTc2xkQV9Sa3dhTFlNZnVkWWEyT0hKLTlMSUJISWxOOXRRQzJROGtUa3BaWllTd05WcmRZaEl0QzZBTzNTUXpEd192VVFuRkNqQ1JZanE1ZFdnQmM5Rm9qVmxBNy1CZHhqZnVCWDktZ2VUUEtWaGVJX2pXYmFaVlZtR3c?oc=5",
-        "time": "2026-12-31T07:00+00:00"
+        "title": "Sensex Today | Stock Market LIVE Updates: Nifty hopes to start 2027 on a high, aim 25,500",
+        "source": "CNBC TV18",
+        "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNaEtjc1FhRHNZc0F5UTAxLUZIQXdhaXRsU002MUk4TzRjb3V2a3N0TEs3ODI2MTJXNEJzUzFGT2tHWjVQUXJoNkdXSnlFcGN3b3dUNkhaYmNpaG9qWWsxaUlpSU00a0RPbFh2Q3lxVEJpWHJMVzJJT2xtMnZTTzdab0hNdVYtWDQxeXRoeHRwS096aWdNakFUZ29EUWxESHpKaTNid2x6ZnFkWFo3ZG1PWUlaOTBMaHQwZEJ5WkQxN2RvdGp6OGdCSGhzWExGQ0toUzR3WVZWQmlJUkhCejgtNjBRR3VpaEdxamZvUTRfTkRxSHpDN19HMGktMURKZVpUcUg4UkZFdGFVY0RCWVU00gGPAkFVX3lxTE1oS2NzUWFEc1lzQXlRMDEtRkhBd2FpdGxTTTYxSThPNGNvdXZrc3RMSzc4MjYxMlc0QnNTMUZPa0daNVBRcmg2R1dKeUVwY3dvd1Q2SFpiY2lob2pZazFpSWlJTTRrRE9sWHZDeXFUQmlYckxXMklPbG0ydlNPN1pvSE11Vi1YNDF5dGh4dHBLT3ppZ01qQVRnb0RRbERIekppM2J3bHpmcWRYWjdkbU9ZSVo5MExodDBkQnlaRDE3ZG90ano4Z0JIaHNYTEZDS2hTNHdZVlZCaUlSSEJ6OC02MFFHdWloR3FqZm9RNF9ORHFIekM3X0cwaS0xREplWlRxSDhSRkV0YVVjREJZVTQ?oc=5",
+        "time": "2027-01-01T01:02+00:00"
+      },
+      {
+        "title": "Conceptia Technologies IPO Allotment Status: Check Online on Integrated, NSE SME for Live Updates",
+        "source": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYUhycGVGdWdVUXpiM1YxQmt0VXBLR1B3QTdJWlN2cVgzQ1VBWDFTRmdhUEoxWjctVGcyM1NuOEx5enNkZXgyeXIxdjRRZ0hITHNfazViRWFiNkJVTldKUU11SkRVTUNnSUZaUzNPdFBiLXV4cTJFemlZU3dwaUQ1ZGR4OTZycHcyR2pMZWFlNjJVR2lEQm9j?oc=5",
+        "time": "2027-01-01T00:32+00:00"
+      },
+      {
+        "title": "BLS POLYMERS LIMITED Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13Z3pWTjFzMm5IWGVoQTBNczAyRFhSd3J5a2NfZW0wZVZONGZDMkVaRklxVVQtQ1JibnFJMThkNmRzZFdXNk8wTzJkZS1JaFBiMDF1NUVQYmhqOVZxVUZNZ3RVbnNyMzI5TTl3?oc=5",
+        "time": "2026-12-31T21:45+00:00"
+      },
+      {
+        "title": "Nifty REITs & Realty Live | NSE Nifty REITs & Realty Index Today - S&P CNX Nifty REITs & Realty",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aV0Q1a09kU0M1UkNXTkdKbUJmZTVTeGcyLXVuREFDQmRKZGVwSDBWTl9CTUU2dFh1NmxuZXp2OXVheU1hUDBYVlVjV3FmNFdpdGNuWTZuclVqVTA1eUZKRkFaakY2bzctMEgzQmtqQm4xbFFCNVNrME1fU01EUQ?oc=5",
+        "time": "2026-12-31T21:08+00:00"
       }
     ]
   },
