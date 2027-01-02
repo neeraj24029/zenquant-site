@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T22:52+00:00",
+  "updated": "2027-01-02T01:29+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
@@ -203,18 +203,14 @@
       "name": "Nasdaq-100",
       "market": "Nasdaq · US",
       "currency": "USD",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "status": "closed",
-      "open": 27832.73,
-      "close": 27555.18,
-      "prevClose": 27755.77,
-      "change": -200.59,
-      "changePct": -0.72,
+      "open": 27521.29,
+      "close": 27264.36,
+      "prevClose": 27555.18,
+      "change": -290.82,
+      "changePct": -1.06,
       "history": [
-        {
-          "d": "2026-11-30",
-          "c": 27065.43
-        },
         {
           "d": "2026-12-01",
           "c": 27523.77
@@ -298,76 +294,80 @@
         {
           "d": "2026-12-30",
           "c": 27555.18
+        },
+        {
+          "d": "2026-12-31",
+          "c": 27264.36
         }
       ],
-      "monthPct": 1.81,
+      "monthPct": -0.94,
       "gainers": [
         {
-          "symbol": "DDOG",
-          "name": "Datadog",
-          "close": 202.44,
-          "changePct": 3.79
+          "symbol": "MSTR",
+          "name": "MicroStrategy",
+          "close": 64.1,
+          "changePct": 2.69
         },
         {
-          "symbol": "MRNA",
-          "name": "Moderna",
-          "close": 259.88,
-          "changePct": 3.54
+          "symbol": "ADSK",
+          "name": "Autodesk",
+          "close": 218.45,
+          "changePct": 1.05
         },
         {
-          "symbol": "CRWD",
-          "name": "CrowdStrike",
-          "close": 272.1,
-          "changePct": 3.41
+          "symbol": "MELI",
+          "name": "Mercado Libre",
+          "close": 1478.85,
+          "changePct": 0.94
         },
         {
-          "symbol": "FTNT",
-          "name": "Fortinet",
-          "close": 214.82,
-          "changePct": 3.27
+          "symbol": "SPCX",
+          "name": "SpaceX",
+          "close": 152.34,
+          "changePct": 0.89
         },
         {
-          "symbol": "PANW",
-          "name": "Palo Alto Networks",
-          "close": 522.92,
-          "changePct": 3.0
+          "symbol": "CPRT",
+          "name": "Copart",
+          "close": 33.93,
+          "changePct": 0.8
         }
       ],
       "losers": [
         {
+          "symbol": "ANT",
+          "name": "Anthropic",
+          "close": 144.7,
+          "changePct": -5.65
+        },
+        {
+          "symbol": "MDLN",
+          "name": "Medline Inc.",
+          "close": 39.29,
+          "changePct": -3.23
+        },
+        {
+          "symbol": "RKLB",
+          "name": "Rocket Lab",
+          "close": 51.95,
+          "changePct": -2.82
+        },
+        {
+          "symbol": "MU",
+          "name": "Micron Technology",
+          "close": 680.03,
+          "changePct": -2.61
+        },
+        {
           "symbol": "NBIS",
           "name": "Nebius Group",
-          "close": 88.2,
-          "changePct": -3.19
-        },
-        {
-          "symbol": "LRCX",
-          "name": "Lam Research",
-          "close": 175.84,
-          "changePct": -2.97
-        },
-        {
-          "symbol": "CEG",
-          "name": "Constellation Energy",
-          "close": 270.99,
-          "changePct": -2.81
-        },
-        {
-          "symbol": "NVDA",
-          "name": "Nvidia",
-          "close": 136.67,
-          "changePct": -2.46
-        },
-        {
-          "symbol": "CDNS",
-          "name": "Cadence Design Systems",
-          "close": 272.15,
-          "changePct": -2.46
+          "close": 85.94,
+          "changePct": -2.56
         }
       ],
       "breadth": {
-        "up": 18,
-        "down": 83,
+        "up": 13,
+        "down": 88,
         "unchanged": 0,
         "total": 101
       },
@@ -402,10 +402,28 @@
     "source": "Google News",
     "items": [
       {
+        "title": "Your Weekend Brew: The year Dalal Street broke its 10-yr winning streak & what 2027 holds",
+        "source": "The Financial Express",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk5vRDlrNEgxbzNyTWF2bE1JZHZpUEFiT2xOQnBibDBqRkNjWFhCT21Ba25HR1BXSGNqS1lxcDZTWmhaZk85TGpldmo2SnY5NUFnRVFQbXYyYzFZOWdON3Z4LV9QOEJXTm9fQXBGM0ktMmhPaEU3azJUaGt1TkY5STVsWnZxNC12c2VqcndQX0dfMThXdDJ0NGY1WjBJRFVoLVBxaUxMSmN0bFphaGx6SnhzUWtVMllLZDhnalVWeURySXl0a3UyYkJtaVFDUFZMMXRibjhB0gHcAUFVX3lxTE44MkZTZDNaMTZqSnJLdVAzTnVQYUdKcXh0VW5RVnpqUWM4V0haRzV1VXl1N1AwRHNBdFoxclYzd3ZPQ1NfazBJeEdtR1lxWk5mWEdTOFhrV2c1WUx3a2hTd1NnUnhSSkp0ZnRnektiY01tTDRFakFfQ1Q0ZzJSbTFDV20tOHlNc1pEMlJPTmpzY1FxN2VPaEFxSDlJeWNkWDhGUUE0bFVfbzVTZ0VuNV9nUXhOUm9RRUNMbzJkSUVQNXlxbjhjWVpENkVRTUlsU2Y3aFJEck1nbTdjbUI?oc=5",
+        "time": "2027-01-02T00:30+00:00"
+      },
+      {
+        "title": "VEDANT POLY FABS LIMITED Share Price - Live NSE: VPFL Stock Price & Chart",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTkhYNDhtQmpGVU9hTU1hYkQ2XzJDYnNjZ3hVWHJZdE93c3BvQUNXV2l1Wm1IbEs3bHB6TTg5QlN2UnBOWDNPb2NRRTZ2Wms3ZGFFZUh2MGZqVm9PWHp5VW04ZWdTR0EzTGZaUlBISEE?oc=5",
+        "time": "2027-01-02T00:06+00:00"
+      },
+      {
         "title": "Milky Mist Dairy Food Limited Share Price",
         "source": "Upstox",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZXgtZjU3dWl1RnQ3TDhTSmUySkl2V0tHSFdYRUx3VDM2UmtNbnlRMEZueEJlRDNYZV9qd3dhODZ6YlVMWDcwZkpwdkVVcXlMZENPMUlNUzZQSjNlMEFJRnhjc3V3YTlyczhOaDRSVQ?oc=5",
         "time": "2027-01-01T20:52+00:00"
+      },
+      {
+        "title": "MAHANADI COALFIELDS LTD Share Price",
+        "source": "Upstox",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbzVtVHlHdDFtTVVTWWJzMHA2dmZTbEVQZkdYdzNWV2d0RWdPaVpzbWdNWm53MFRYTkJvZFcwaUJ3ZU5NZ0JBOVBmS3Zack5RTUlaUEI2cFI5dkhROWtuWHg3N0FEZmVRNl9tbWdNTQ?oc=5",
+        "time": "2027-01-01T20:38+00:00"
       },
       {
         "title": "NSE to introduce futures contracts on Bharat Bond Index",
@@ -414,28 +432,10 @@
         "time": "2027-01-01T19:47+00:00"
       },
       {
-        "title": "SBI FUNDS MANAGEMENT LTD Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iR3N0X3ZRWmNrR0l0TFpyRkl1R1JfamY0Y1VkdnBsQmxIRWtjNWxPWlhhVElkY01BdlhmNnZNcktvRWdZMmtReWNVTTFmOVotUXp0QkxyTTBjN2gyWTdTVWh1bmtyMU9oMF9OYlpIZUg?oc=5",
-        "time": "2027-01-01T19:38+00:00"
-      },
-      {
-        "title": "Is Market Open Today? NSE and BSE Trade as Usual on 1 January 2027 While US Markets Stay Shut for New Year",
-        "source": "Kotak Neo",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPeHdsQU9tblZ4WTBITkZyZW5zdkhvbTJLRzdpcENuVXUzUTV4MU9rN0p3ZE54bTVRZFBOa0VWV1huZ2NRUl80ak9reThxdEc0UWRfODFCQVQ2cnRjVGtzUUdMd2liRVFUMjZ4YnZLZF84M0k?oc=5",
-        "time": "2027-01-01T18:26+00:00"
-      },
-      {
-        "title": "Royal Chain, Shreejikrupa Project secures Sebi's approval for IPO",
-        "source": "Business Standard",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaC1GcFFZZHNfai1FWlE5N25EX2gwNERmSGJPY0EtMVV1Y3RxWHhCSDJwMFo0b3JMS1U5dWNfRGxMOEJFRDJHb2dCZkRjWUF0ME12eEVBUFdySkUweThhdDFSRnp3LWpoaVU5RWtHal84VnVpSUFaaGJzMHlINnhuaTF1dW5BTFZvVWxnakVTbDZhU0tfdHlNeTh2YTNmQ1p2SlhEdmhKMzlsUm5HQ3Vvajl0UjNBNVRvUm5BS0hyQ1p5M3J5bFJxSk9yONIB0AFBVV95cUxPNlpHV1lQMUdLMk9xUnd1Sk1UeEtUOE9PYV9TVGwwaWtHNFVqMkhLNWZrY2hBaWdTZkgzMnFDT19GVG84T3FxOEJtQjc2WEMtdzNnRkQxQ0lsZkhUcWRUVG0wamlwZzA3MDBQZGN2R1hJVEZzSHRIdGI0QTc4TGNMRmp4ZWRxMDFJajFNTGZ1QmNlMVREaGJUemlhZUV4UEVJN1ItQ0F4ZWMwSWg1NHRQSGRORGcySVVpYWVYbkYta0tzSWhlUkxJVHVPRllfeGRx?oc=5",
-        "time": "2027-01-01T17:54+00:00"
-      },
-      {
-        "title": "SFC ENVIRONMENTAL TECH L Share Price - Live NSE: SFCTECH Stock Price & Chart",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50MThlNEJFTWM1bnQzeWJaZ2dvYXlqUVNueXFsbUM3cHh2S0xnMjVhUms1ZkN4Y1ZUVEJfOWNHbjE4Q0F1aTZmVkdURGhORlVhbE9EWkw2SzNWSWdaRll4N1AxWWhWdG5ZR2RxUUR0bW0?oc=5",
-        "time": "2027-01-01T17:23+00:00"
+        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
+        "source": "The Economic Times",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+        "time": "2027-01-01T18:27+00:00"
       }
     ]
   },
