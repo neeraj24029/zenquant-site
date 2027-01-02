@@ -1,23 +1,19 @@
 {
-  "updated": "2027-01-02T01:29+00:00",
+  "updated": "2027-01-02T07:46+00:00",
   "source": "NSE and Nasdaq official end-of-day data",
   "markets": [
     {
       "name": "NIFTY 50",
       "market": "NSE · India",
       "currency": "INR",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "status": "closed",
-      "open": 25113.45,
-      "close": 25309.9,
-      "prevClose": 25078.65,
-      "change": 231.25,
-      "changePct": 0.92,
+      "open": 25206.3,
+      "close": 25275.5,
+      "prevClose": 25309.9,
+      "change": -34.4,
+      "changePct": -0.14,
       "history": [
-        {
-          "d": "2026-12-01",
-          "c": 25893.25
-        },
         {
           "d": "2026-12-02",
           "c": 25670.0
@@ -101,82 +97,85 @@
         {
           "d": "2026-12-31",
           "c": 25309.9
+        },
+        {
+          "d": "2027-01-01",
+          "c": 25275.5
         }
       ],
-      "monthPct": -2.25,
+      "monthPct": -1.54,
       "gainers": [
         {
-          "symbol": "BSE",
-          "name": "BSE",
-          "close": 4149.9,
-          "changePct": 4.64
+          "symbol": "EICHERMOT",
+          "name": "Eicher Motors",
+          "close": 8846.0,
+          "changePct": 4.25
         },
         {
-          "symbol": "BAJAJ-AUTO",
-          "name": "Bajaj Auto",
-          "close": 10840.0,
-          "changePct": 4.23
+          "symbol": "NESTLEIND",
+          "name": "Nestle India",
+          "close": 1310.0,
+          "changePct": 2.04
         },
         {
-          "symbol": "HINDALCO",
-          "name": "Hindalco Industries",
-          "close": 908.95,
-          "changePct": 3.87
+          "symbol": "AXISBANK",
+          "name": "Axis Bank",
+          "close": 1423.2,
+          "changePct": 1.53
         },
         {
-          "symbol": "TCS",
-          "name": "Tata Consultancy Services",
-          "close": 2518.9,
-          "changePct": 3.56
+          "symbol": "TRENT",
+          "name": "Trent",
+          "close": 3423.0,
+          "changePct": 1.33
         },
         {
-          "symbol": "KOTAKBANK",
-          "name": "Kotak Mahindra Bank",
-          "close": 521.7,
-          "changePct": 3.04
+          "symbol": "MARUTI",
+          "name": "Maruti Suzuki India",
+          "close": 13000.0,
+          "changePct": 0.95
         }
       ],
       "losers": [
         {
-          "symbol": "ULTRACEMCO",
-          "name": "UltraTech Cement",
-          "close": 11590.0,
-          "changePct": -3.38
+          "symbol": "SBILIFE",
+          "name": "SBI Life Insurance Company",
+          "close": 1677.7,
+          "changePct": -2.74
         },
         {
-          "symbol": "SUNPHARMA",
-          "name": "Sun Pharmaceutical Industries",
-          "close": 2136.0,
-          "changePct": -3.18
+          "symbol": "ADANIPORTS",
+          "name": "Adani Ports and Special Economic Zone",
+          "close": 1817.9,
+          "changePct": -2.16
         },
         {
-          "symbol": "GRASIM",
-          "name": "Grasim Industries",
-          "close": 3120.2,
-          "changePct": -1.76
+          "symbol": "CIPLA",
+          "name": "Cipla",
+          "close": 1482.1,
+          "changePct": -1.74
         },
         {
-          "symbol": "TITAN",
-          "name": "Titan Company",
-          "close": 4721.0,
-          "changePct": -1.55
+          "symbol": "INDIGO",
+          "name": "InterGlobe Aviation",
+          "close": 5300.0,
+          "changePct": -1.58
         },
         {
-          "symbol": "TMPV",
-          "name": "Tata Motors Passenger Vehicles",
-          "close": 246.4,
-          "changePct": -1.22
+          "symbol": "MAXHEALTH",
+          "name": "Max Healthcare Institute",
+          "close": 1100.0,
+          "changePct": -1.42
         }
       ],
       "breadth": {
-        "up": 36,
-        "down": 14,
-        "unchanged": 0,
+        "up": 21,
+        "down": 28,
+        "unchanged": 1,
         "total": 50
       },
       "region": "India",
       "ends": {
-        "2016-12": 8185.8,
         "2017-12": 10530.7,
         "2018-12": 10862.55,
         "2019-12": 12168.45,
@@ -196,7 +195,8 @@
         "2026-08": 24080.4,
         "2026-09": 22620.45,
         "2026-10": 23053.1,
-        "2026-11": 26150.55
+        "2026-11": 26150.55,
+        "2026-12": 25309.9
       }
     },
     {
@@ -397,45 +397,45 @@
       }
     }
   ],
-  "complete": "2026-12-31",
+  "complete": "2027-01-02",
   "news": {
     "source": "Google News",
     "items": [
       {
-        "title": "Your Weekend Brew: The year Dalal Street broke its 10-yr winning streak & what 2027 holds",
-        "source": "The Financial Express",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRk5vRDlrNEgxbzNyTWF2bE1JZHZpUEFiT2xOQnBibDBqRkNjWFhCT21Ba25HR1BXSGNqS1lxcDZTWmhaZk85TGpldmo2SnY5NUFnRVFQbXYyYzFZOWdON3Z4LV9QOEJXTm9fQXBGM0ktMmhPaEU3azJUaGt1TkY5STVsWnZxNC12c2VqcndQX0dfMThXdDJ0NGY1WjBJRFVoLVBxaUxMSmN0bFphaGx6SnhzUWtVMllLZDhnalVWeURySXl0a3UyYkJtaVFDUFZMMXRibjhB0gHcAUFVX3lxTE44MkZTZDNaMTZqSnJLdVAzTnVQYUdKcXh0VW5RVnpqUWM4V0haRzV1VXl1N1AwRHNBdFoxclYzd3ZPQ1NfazBJeEdtR1lxWk5mWEdTOFhrV2c1WUx3a2hTd1NnUnhSSkp0ZnRnektiY01tTDRFakFfQ1Q0ZzJSbTFDV20tOHlNc1pEMlJPTmpzY1FxN2VPaEFxSDlJeWNkWDhGUUE0bFVfbzVTZ0VuNV9nUXhOUm9RRUNMbzJkSUVQNXlxbjhjWVpENkVRTUlsU2Y3aFJEck1nbTdjbUI?oc=5",
-        "time": "2027-01-02T00:30+00:00"
+        "title": "NSE Q3 Results 2027 date: Board meeting schedule announced; will shareholders get first dividend after IPO?",
+        "source": "Livemint",
+        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQjA4SXFKX01PMmlPbTZSLU5OLTlnUDlpLS0wREhmUlJlZkhvMjhoVE1saG1UXzdSWll4TlY4aXhtdEtRVk82LXhMWmFWZDRhN211TG1uTE1kazFvVzdEZVV1MVBzZldFNHZPeWoxTVJIWUcxcHFYRjJzQkhodE1laktQbUpESUNoSjFzeXBaNG1GYnVQRmhxS1E3LXVCSDhwX0RLeUZiQlpPdml3aU9EMW9zdWtuMTdKa1JkNmlGMFRORzVNTVN3SGVfcDdDbktaY2gxM0N5X3BNZ2FtcXVSbEIyV0dGWFpRaUZhVmRzekxUYS1ZQUdZVjhiZU96RW1JYUlsV0NFMnhaUdIBigJBVV95cUxPQjA4SXFKX01PMmlPbTZSLU5OLTlnUDlpLS0wREhmUlJlZkhvMjhoVE1saG1UXzdSWll4TlY4aXhtdEtRVk82LXhMWmFWZDRhN211TG1uTE1kazFvVzdEZVV1MVBzZldFNHZPeWoxTVJIWUcxcHFYRjJzQkhodE1laktQbUpESUNoSjFzeXBaNG1GYnVQRmhxS1E3LXVCSDhwX0RLeUZiQlpPdml3aU9EMW9zdWtuMTdKa1JkNmlGMFRORzVNTVN3SGVfcDdDbktaY2gxM0N5X3BNZ2FtcXVSbEIyV0dGWFpRaUZhVmRzekxUYS1ZQUdZVjhiZU96RW1JYUlsV0NFMnhaUQ?oc=5",
+        "time": "2027-01-02T07:06+00:00"
       },
       {
-        "title": "VEDANT POLY FABS LIMITED Share Price - Live NSE: VPFL Stock Price & Chart",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTkhYNDhtQmpGVU9hTU1hYkQ2XzJDYnNjZ3hVWHJZdE93c3BvQUNXV2l1Wm1IbEs3bHB6TTg5QlN2UnBOWDNPb2NRRTZ2Wms3ZGFFZUh2MGZqVm9PWHp5VW04ZWdTR0EzTGZaUlBISEE?oc=5",
-        "time": "2027-01-02T00:06+00:00"
+        "title": "Sensex Vs S&P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates?",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGdSZktmckg5UUFLRVo5R0wtaDJ4M1JaaUViNzl1RWJGenNpTGNGUHNMOVNoOHRNNnpoeU10bGRrSFVkMHF6bFo1aEdXZ0o5UGpidmlzeXpCN0ZsYkhVZU8yay1yS0lVck9IYmNGYklmSU1rNGs4dFZWODJlSjVzekJhc2ROZG44NjdNcNIBlAFBVV95cUxOaTJqQm9WQ196QzR4dUMySTRFS1loVXhxd2IzWDFyZUt5YmNCT29wZnlHVnNqTlhsZll0YXQzOTJod0pySURsaG54VmVDQUotUzVfVWs2WmxjYWpablRnN0JodWI2VVJOTDVXb051OExLTkpQWE9vSzRiR1BIclY5T1NaSFRtT2ZMQ2ZwUzlPdmJvajVo?oc=5",
+        "time": "2027-01-02T06:12+00:00"
       },
       {
-        "title": "Milky Mist Dairy Food Limited Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBXZXgtZjU3dWl1RnQ3TDhTSmUySkl2V0tHSFdYRUx3VDM2UmtNbnlRMEZueEJlRDNYZV9qd3dhODZ6YlVMWDcwZkpwdkVVcXlMZENPMUlNUzZQSjNlMEFJRnhjc3V3YTlyczhOaDRSVQ?oc=5",
-        "time": "2027-01-01T20:52+00:00"
+        "title": "US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027?",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEU2LTR5QnR4ZHNIV2dvWVBEcklianp4a0N6SXlxaXhiaGJPaEpNODlNWkl5V1Q5TldtLU1BNmRrQUhIUXNvdng2c1dhQ281SnNJd2VFZ1BmWVYwZVZsWkUzdm1QN0ozYzVkd3ZoaUkySkNGRzlURjhvSmhLZ19GRmdYbE9Dc3FxQ3N1VXlreWVJeE0yR05uMkNRRWpXRjljRFNJNktGVnkzVzViNTBCU2JaZVVCRi1RNm5ZbVNzLURwS1dEZFlDNDFjX0NPQ3pvcElkemV30gHeAUFVX3lxTE83SWNvZFlRYVZXMi1jaDhTREJDOU9FNVdjbjNNZUlrOTNFTVROMU4yZ2EtbU9tTGhqUjdhVS1CM0M4RzJMNURSVEZrUG9HUko5dFNoaGZCSHRUb3FKUzVmeXZhNnRVS3dPYUc1MlBJaTN6Vzk3VjNLV0NpM29tZGlrTlJNbngyZFBheTJxcWpIbWlCYm9JWlp0Vjl6My1WbDJ2V1FjV3I4dnI2MU9vWVNWRXdrWm1IUmp4M2JCUDM0bUhOeFNxTjV6MlMxbE1KY2VVOHRWRFBIRUk0ZDN0dw?oc=5",
+        "time": "2027-01-02T05:34+00:00"
       },
       {
-        "title": "MAHANADI COALFIELDS LTD Share Price",
-        "source": "Upstox",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5QbzVtVHlHdDFtTVVTWWJzMHA2dmZTbEVQZkdYdzNWV2d0RWdPaVpzbWdNWm53MFRYTkJvZFcwaUJ3ZU5NZ0JBOVBmS3Zack5RTUlaUEI2cFI5dkhROWtuWHg3N0FEZmVRNl9tbWdNTQ?oc=5",
-        "time": "2027-01-01T20:38+00:00"
+        "title": "INDIA VIX Stock Price, India VIX Market Indices, India VIX Price, Stock Performance & Comparison",
+        "source": "Moneycontrol.com",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxeUVHdTFQTm14bW5VMU1Fc3dSV3NWYXNscUNWM0YzelRRNEZwR1BIbDR4N0pfZ0FHcnBDQ1RoanFqcTZpdDRIZXd1UkMxYVMwME5RVklOV1FERzY3aUY1dUgxOW90U0p6ZDQ5TTF3?oc=5",
+        "time": "2027-01-02T05:31+00:00"
       },
       {
-        "title": "NSE to introduce futures contracts on Bharat Bond Index",
-        "source": "Magzter",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQekpZZFNtaXpqOGZPV0ZnRFhlUE41azU0Y1c3eXF5SUQ4cEd0ZlhnMlZYUkF4alR4eEthQ3lVdUh2ckUxVUUzc1MtQkNHOUdPaEJvRUJwdlV4cG0yaVJ0dWFEcWFVXzRHNHhZMWdFSkNQVzF6b3FCT0Y0cUpaZnRzdGdrN1NPVUFvTXg4dkYxZFhaN21Wam11YTdpYzgwZWFpdVZ1cS16a1hfU2dsQm9yWndFdzllUQ?oc=5",
-        "time": "2027-01-01T19:47+00:00"
+        "title": "NDTV Profit Live TV: Watch Business News & Stock Market Live",
+        "source": "NDTV Profit",
+        "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+        "time": "2027-01-02T05:27+00:00"
       },
       {
-        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-        "time": "2027-01-01T18:27+00:00"
+        "title": "FII DII Activity Turns Negative on Day One of 2027 as Both Investor Groups Sell ₹1,899 Crore in Indian Equities",
+        "source": "Kotak Neo",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZFlCdnowdkZ1SUxfSHpKYXhhWUdtRkEwc2pPZ3ZoNnlpSXcyeXlBVjlGM01CYklONGxSbFp5TjN4NnJZOHdza2FpSEFWQXZ3WVQycWVuMm9uVENXN1EwSnVuclpocm5ZeTlXLU1vZ2syVC1GVFM3WTJiU2U0LWpwZTczZTNUZG85NGROUVdsZE9waTE4eWh6dXVVUDR1NVp6RWkzeUZIX1NlNWtvTzh1UjVBYzUyM1JNZFhYUHozdF9ScVEteWc0T3dabEhkcE4tUTdzWmRVVkxZTjlGTUxGeG03dXU5dw?oc=5",
+        "time": "2027-01-02T05:13+00:00"
       }
     ]
   },
